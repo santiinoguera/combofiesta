@@ -1,0 +1,240 @@
+# Catálogo React Bits (variante JavaScript + Tailwind)
+
+Nombre del componente → archivo `registry/<Nombre>-JS-TW.json`.
+
+
+## Animaciones de texto (33)
+
+- **ASCIIText** — Waving ASCII text that tilts toward the pointer, scrambles on hover and ripples on click. _(deps: ninguna)_
+- **BlurText** — Text starts blurred then crisply resolves for a soft-focus reveal effect. _(deps: motion@^12.23.12)_
+- **CircularText** — Layouts characters around a circle with optional rotation animation. _(deps: motion@^12.23.12)_
+- **CountUp** — Animated number counter supporting formatting and decimals. _(deps: motion@^12.23.12)_
+- **CurvedLoop** — Flowing looping text path along a customizable curve with drag interaction. _(deps: ninguna)_
+- **DecryptedText** — Hacker-style decryption cycling random glyphs until resolving to real text. _(deps: motion@^12.23.12)_
+- **DepthText** — Layered extruded type with parallax that shifts against the pointer. _(deps: ninguna)_
+- **EchoText** — Ghosted copies trail behind the text and settle into a single word. _(deps: ninguna)_
+- **FallingText** — Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place. _(deps: matter-js@^0.20.0)_
+- **FoldText** — Lines unfold into place like creased paper opening flat. _(deps: gsap@^3.13.0)_
+- **FuzzyText** — Vibrating fuzzy text with controllable hover intensity. _(deps: ninguna)_
+- **GlitchText** — RGB split and distortion glitch effect with jitter effects. _(deps: ninguna)_
+- **GradientText** — Living gradients inside your text: a sliding sweep, a drifting mesh or a swinging conic fan. _(deps: ninguna)_
+- **MaskedHeading** — A headline with a drifting colour mesh or image showing through, revealed word by word. _(deps: gsap@^3.13.0)_
+- **ParticleText** — Text assembles from drifting particles that scatter and reform on demand. _(deps: ninguna)_
+- **RotatingText** — Cycles through multiple phrases with 3D rotate / flip transitions. _(deps: motion@^12.23.12)_
+- **ScrambledText** — Detects cursor position and applies a distortion effect to text. _(deps: gsap@^3.13.0)_
+- **ScrollFloat** — Text gently floats / parallax shifts on scroll. _(deps: gsap@^3.13.0)_
+- **ScrollReveal** — Text gently unblurs and reveals on scroll. _(deps: gsap@^3.13.0)_
+- **ScrollVelocity** — Text marquee animatio - speed and distortion scale with user's scroll velocity. _(deps: motion@^12.23.12)_
+- **ShinyText** — A sheen of light that sweeps across text, from soft bands to chrome-like reflections. _(deps: ninguna)_
+- **Shuffle** — Animated text reveal where characters shuffle before settling. _(deps: gsap@^3.13.0, @gsap/react@^2.1.2)_
+- **SplitFlapText** — Mechanical split-flap departure board that clacks through to each new phrase. _(deps: ninguna)_
+- **SplitText** — Splits text into characters / words for staggered entrance animation. _(deps: gsap@^3.13.0, @gsap/react@^2.1.2)_
+- **StrokeText** — Outlined letterforms draw themselves on, then flood with fill. _(deps: gsap@^3.13.0)_
+- **TechText** — A wordmark whose letters turn into dashed vector paths under the cursor. _(deps: ninguna)_
+- **TextCursor** — Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters. _(deps: ninguna)_
+- **TextLoop** — A seamless text marquee that flows along curved SVG paths. _(deps: gsap@^3.13.0)_
+- **TextPressure** — Characters scale / warp interactively based on pointer pressure zone. _(deps: ninguna)_
+- **TextType** — Typewriter effect with blinking cursor and adjustable typing cadence. _(deps: gsap@^3.13.0)_
+- **TrueFocus** — Applies dynamic blur / clarity based over a series of words in order. _(deps: motion@^12.23.12)_
+- **VariableProximity** — Letter styling changes continuously with pointer distance mapping. _(deps: ninguna)_
+- **WarpText** — WebGL warp that bends and refracts the text around the pointer. _(deps: ogl@^1.0.11)_
+
+## Animaciones (39)
+
+- **AnimatedContent** — Wrapper that reveals its content on scroll with slides, blur, 3D tilts, soft wipes and staggered children. _(deps: gsap@^3.13.0)_
+- **BlobCursor** — Liquid metal blob cursor that stretches, sloshes and bursts into droplets, in chrome, jelly, pearl or ink. _(deps: three@^0.180.0)_
+- **ClickSpark** — Bursts of sparks at every click, as dashes, comets, dots or stars, that can spill around buttons. _(deps: ninguna)_
+- **Crosshair** — Crosshair cursor with live coordinates that locks onto links and buttons and measures them. _(deps: ninguna)_
+- **CrystalizedBall** — A glass ball with a crackling electric rim and glowing dust that swirls with the cursor. _(deps: ogl@^1.0.11)_
+- **Cubes** — A grid of outlined 3D cubes that turn to face the cursor, spin when swept and ripple on click. _(deps: ninguna)_
+- **CursorGrid** — A crisp grid whose cells light up and fade behind the cursor, with grid styles, tiles and click pulses. _(deps: ninguna)_
+- **DitherVeil** — A 1-bit dithered photo the cursor burns through to full colour, knitting back cell by cell. _(deps: ogl@^1.0.11)_
+- **ElasticMesh** — Turns text or any logo into a puffy inflated shape you can press, poke and stretch like jelly. _(deps: ninguna)_
+- **ElectricBorder** — Wraps any element in crackling strands of current that surge near the cursor and leap off in sparks. _(deps: ninguna)_
+- **ElectricLogo** — Turns any logo into a living lightning outline, with arcs that leap off its edges. _(deps: ogl@^1.0.11)_
+- **FadeContent** — Wrapper that fades content in on scroll, plain or out of focus, from washed-out gray, or through grain, mist and pixel blocks. _(deps: gsap@^3.13.0)_
+- **GhostCursor** — A ghost of glowing smoke that floats after the cursor and curls away as it rises. _(deps: ninguna)_
+- **GlareHover** — A glossy light streak that sweeps across any element in the direction the cursor moves. _(deps: ninguna)_
+- **GlowCursor** — Light that pours from the cursor, drifts softly through the air and cools as it fades. _(deps: ninguna)_
+- **GradualBlur** — Progressive edge blur for headers, footers, captions and carousels, with an optional fade to color that hides at the ends of a scroll. _(deps: ninguna)_
+- **HalftoneReveal** — A halftone print of an image whose dots swell into the real photo under the cursor. _(deps: ninguna)_
+- **ImageTrail** — Cursor-based image trail with several built-in variants. _(deps: gsap@^3.13.0)_
+- **LaserFlow** — A beam of light that splashes onto your content and pours over its corners. _(deps: ninguna)_
+- **LogoLoop** — Continuously looping marquee of brand or tech logos with seamless repeat and hover pause. _(deps: ninguna)_
+- **Magnet** — Elements magnetically ease toward the cursor then settle back with spring physics. _(deps: ninguna)_
+- **MetaBalls** — Liquid metaballs that merge, stretch and pinch apart, with a cursor blob that pushes through them. _(deps: ninguna)_
+- **MetallicPaint** — Liquid chrome that flows over your logo or text, adapted from Paper's Liquid Metal shader. _(deps: ninguna)_
+- **NeonLogo** — Turns any logo or word into a neon heat map that melts open under the cursor. _(deps: ninguna)_
+- **Noise** — Film grain overlay for photos and pages, from fine 35mm grain to dust, paper and TV static. _(deps: ninguna)_
+- **OrbitImages** — SVG Path customizable orbiting images effect _(deps: ninguna)_
+- **PixelSwap** — New content builds in pixel by pixel in a springy wave that starts wherever the cursor enters. _(deps: ninguna)_
+- **PixelTrail** — Glossy pixels melt into a fluid goo trail behind the cursor, with color shifts and drips. _(deps: ninguna)_
+- **PixelTransition** — Retro pixel dissolve that covers a card in solid pixels, swaps the content underneath and clears again. _(deps: ninguna)_
+- **Ribbons** — Springy ribbons that trail the cursor, in lens, comet or even shapes with an optional wave. _(deps: ninguna)_
+- **RippleDistortion** — Pointer-driven water displacement that warps content and leaves a decaying wake. _(deps: ogl@^1.0.11)_
+- **ScrollExpand** — A rounded media frame that grows to full bleed as it scrolls through the viewport. _(deps: ninguna)_
+- **ShapeBlur** — A crisp logo or shape that drifts out of focus under the pointer like a camera lens. _(deps: ninguna)_
+- **SplashCursor** — A fluid simulation that trails the cursor in swirling ink and bursts into a splash on click. _(deps: ninguna)_
+- **StarBorder** — A twinkling star that travels the exact outline of any button, pill or card, trailing light and stardust. _(deps: ninguna)_
+- **StickerPeel** — A die-cut sticker you can peel at any edge, drag, throw and swing, in gloss, matte or holographic finishes. _(deps: ninguna)_
+- **Strands** — Spectral strands that twist inside a frosted glass orb and swell into a smooth bulge where they come together, like the new Siri. _(deps: ninguna)_
+- **SwarmCursor** — A liquid swarm of particles that flows after the cursor, curls into eddies and pours around hovered buttons. _(deps: ninguna)_
+- **TargetCursor** — A reticle cursor whose corner brackets snap around targets, matching their shape. _(deps: react-dom@^19.0.0)_
+
+## Componentes (48)
+
+- **AccordionGallery** — Panels expand on hover or focus, revealing parallax imagery and captions. _(deps: gsap@^3.13.0)_
+- **AnimatedList** — A scrolling list whose rows spring into view, with a gliding selection and arrow keys. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **BorderGlow** — Glowing mesh-gradient border that follows cursor direction and intensifies near edges. _(deps: ninguna)_
+- **BounceCards** — A fan of photo cards that bounce in, then spread apart and straighten the one you hover. _(deps: ninguna)_
+- **BubbleMenu** — Floating circular expanding menu with staggered item reveal. _(deps: gsap@^3.13.0)_
+- **CardNav** — A navigation bar that springs open into a row of cards, each with its own links. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **CardSwap** — A 3D stack of cards that sends the front card to the back on a timer, or when you fling it. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **Carousel** — Swipeable cards for feature tours, stories and galleries, with five transitions and an autoplay timer. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **ChromaGrid** — A grid of grayscale photo cards where a spotlight follows the cursor and brings back color. _(deps: ninguna)_
+- **CircularCarousel** — A 3D ring of images with bendable cards, momentum drag, snapping and click to focus. _(deps: ninguna)_
+- **CircularGallery** — A curved image gallery you can drag, scroll or tab through, with cards that open to the full image. _(deps: ninguna)_
+- **Counter** — An odometer-style number whose digits roll to every new value, with currency, separators and locales. _(deps: ninguna)_
+- **CurvedInput** — Arc-bent input bar with text, caret and submit button all following the curve. _(deps: ninguna)_
+- **DecayCard** — An image card that tears and melts as the pointer moves, then pulls itself back together. _(deps: ninguna)_
+- **DepthCarousel** — Cards recede into depth on a 3D rail, with drag, keyboard and auto-advance. _(deps: gsap@^3.13.0)_
+- **Dock** — macOS style dock with smooth magnification, launch bounce, badges and context menus. _(deps: react-dom@^19.0.0)_
+- **DomeGallery** — Immersive 3D dome gallery projecting images on a hemispheric surface. _(deps: @use-gesture/react@^10.2.27)_
+- **DriftWall** — An endless perspective wall of tiles drifting past, lifting on hover. _(deps: ninguna)_
+- **ElasticSlider** — A slider that grows under your cursor and stretches like rubber when pulled past either end, then springs back. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **FlexCarousel** — An infinite image row that flows through invisible liquid glass at its edges. _(deps: ogl@^1.0.11)_
+- **FlowingMenu** — A full-height menu with a liquid band that glides between rows and reveals a scrolling marquee of each item. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **FluidGlass** — A 3D glass object that refracts your headline, image or video, follows the cursor and melts between shapes. _(deps: ninguna)_
+- **FlyingPosters** — 3D posters that twist and flip as you scroll or drag through an endless column. _(deps: ninguna)_
+- **Folder** — Folder that drops its flap open or swings open like a book, with pages you can pick. _(deps: ninguna)_
+- **GlassIcons** — Liquid glass icons that bend the color behind them, for app grids, docks and social links. _(deps: ninguna)_
+- **GlassSurface** — Apple-style liquid glass that bends what is behind it, in a rounded panel or any logo shape. _(deps: ninguna)_
+- **GooeyNav** — A navigation bar whose active pill breaks into goo that flows over to the item you pick. _(deps: ninguna)_
+- **HoloCard** — Collectible trading card with a real holographic foil and glitter that sparkles as it tilts. _(deps: ninguna)_
+- **InfiniteMenu** — A draggable sphere of image tiles that snaps the nearest one forward and shows its title. _(deps: ninguna)_
+- **InfiniteSpiral** — An endlessly looping 3D helix of images with adjustable motion, depth and spacing. _(deps: ninguna)_
+- **Lanyard** — Swinging 3D badge on a stretchy woven band that you can drag, throw or click to flip. _(deps: three@^0.180.0)_
+- **LineSidebar** — Static list navigation with a cursor-proximity effect that shifts and highlights nearby items. _(deps: ninguna)_
+- **MagicBento** — A bento grid of feature cards with live artwork, edge light that follows the cursor and a click wave. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **Masonry** — A masonry gallery that springs into place, reflows as it resizes and opens images in a lightbox. _(deps: react-dom@^19.0.0, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **ModelViewer** — A product-style 3D model viewer that frames itself and floats over a soft shadow. _(deps: @react-three/fiber@^9.3.0, @react-three/drei@^10.7.4, three@^0.180.0)_
+- **MorphSlider** — WebGL slider that melts between images with a displacement transition. _(deps: ogl@^1.0.11, gsap@^3.13.0)_
+- **OptionWheel** — Curved option picker that spins with scroll, drag or arrow keys, tilting items away. _(deps: ninguna)_
+- **PillNav** — A pill navigation bar where a fill rises through each link as its label rolls over, with a sliding active dot. _(deps: ninguna)_
+- **PixelCard** — A card that fills with twinkling pixels on hover, rippling out from the center or the cursor. _(deps: ninguna)_
+- **ProfileCard** — A framed profile card that tilts toward the cursor, with holographic foil shining through a tiled pattern. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **ReflectiveCard** — A metal ID card that reflects your camera or a looping video and catches the light as it tilts. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **ScrollStack** — Cards pin and stack as you scroll, settling back into a dimmed deck with smooth, jitter-free motion. _(deps: ninguna)_
+- **SpecularButton** — Glass button whose edge catches the light, with a highlight that glides toward the cursor. _(deps: ninguna)_
+- **SpotlightCard** — Card lit by a soft spotlight that follows the pointer, catches its edge and reaches nearby cards. _(deps: ninguna)_
+- **Stack** — Pile of cards you can drag, flick or click through, with thrown cards tucking underneath. _(deps: motion@^12.23.12)_
+- **StaggeredMenu** — Menu with staggered item animations and smooth transitions on open/close. _(deps: gsap@^3.13.0)_
+- **Stepper** — A multi-step flow with a gliding step indicator, spring transitions and horizontal or vertical layouts. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **TiltedCard** — A 3D card that tilts toward the cursor, with glare, a soft shadow, floating layers and a flip side. _(deps: ninguna)_
+
+## Fondos (66)
+
+- **AcidSquares** — A rolling field of glossy squares that ripples under two drifting colored lights. _(deps: ninguna)_
+- **AeroShards** — Silk ribbons of thick glass shards streaming on layered depths among survey markers, catching light along their edges. _(deps: vgpu@^0.3.1)_
+- **Antigravity** — A field of particles that lifts into a glowing ring around the cursor and bursts outward on click. _(deps: ninguna)_
+- **Aurora** — A soft, calm aurora that flows across the top of the page and drifts toward the cursor. _(deps: ninguna)_
+- **Balatro** — The swirling Balatro paint shader, with crisp pixels, a cursor that stirs the paint and click whirlpools. _(deps: ninguna)_
+- **Ballpit** — A soft-lit pit of physics balls you can shove with the cursor, grab, throw and blast apart. _(deps: ninguna)_
+- **Beams** — Glossy ribbons that ripple in the dark and catch the light, which follows your cursor. _(deps: ninguna)_
+- **CRTWarp** — A blocky plasma glowing on a curved CRT, with real scanlines, a phosphor mask, afterglow and a power-on intro. _(deps: ninguna)_
+- **ColorBends** — Vibrant color bends with smooth flowing animation. _(deps: three@^0.180.0)_
+- **DarkVeil** — A silky veil of light that drifts in the dark and bends around the cursor. _(deps: ninguna)_
+- **Dither** — Retro dithered waves with Bayer, halftone, line and noise patterns, palettes and cursor trails. _(deps: ninguna)_
+- **DotField** — A gradient dot field seen through a lens that follows the cursor, magnifying, pinching or swirling the dots. _(deps: ninguna)_
+- **DotGrid** — A springy dot grid that the cursor flicks and drags through like jelly, with click shockwaves. _(deps: ninguna)_
+- **EvilEye** — Procedural evil eye shader with animated iris, slit pupil, and fiery outer glow. _(deps: ogl@^1.0.11)_
+- **FaultyTerminal** — A flickering CRT terminal of glowing glyphs, with phosphor trails under the cursor and glitches on click. _(deps: ninguna)_
+- **Ferrofluid** — A glossy sea of magnetic fluid where swells of spikes roll in and the cursor raises a crown. _(deps: ninguna)_
+- **FloatingLines** — Ribbons of fine glowing lines that drift in waves, part around the cursor and curl when clicked. _(deps: ninguna)_
+- **FluxLines** — Glowing flux lines tracing a churning magnetic fluid. The cursor magnet reveals and curls them. _(deps: ninguna)_
+- **Galaxy** — Endless flight through a twinkling starfield with warp jumps, cursor repulsion and star palettes. _(deps: ninguna)_
+- **GhostFibers** — Layered ribbons of fine glowing fibers that twist, fold and drift through soft depth of field. _(deps: ninguna)_
+- **GradientASCII** — Soft gradient glows drawn in ASCII characters that scramble under the cursor. _(deps: ninguna)_
+- **GradientBlinds** — Satin gradient blinds lit by a spotlight that follows the cursor, swaying and turning toward the light. _(deps: ninguna)_
+- **GradientWaves** — Lit satin waves rolling in from a hazy horizon, with a light that follows the cursor and swells on click. _(deps: ninguna)_
+- **Grainient** — Flowing grainy gradients you can stir with the cursor. _(deps: ninguna)_
+- **GridDistortion** — Image background that breaks into a grid of blocks under the cursor and settles back into place. _(deps: ninguna)_
+- **GridMotion** — A tilted wall of drifting tiles that slides with the pointer and lights up where it rests. _(deps: ninguna)_
+- **GridScan** — A 3D grid room swept by a scanning light that follows your view. _(deps: ninguna)_
+- **HoloMosaic** — Holographic tiles that split light into sweeping color as it moves, with glitter, a flip-in intro and click waves. _(deps: ninguna)_
+- **Hyperspeed** — Night highway of glowing light trails on a winding road that warps into hyperspace while you hold. _(deps: three@^0.180.0)_
+- **Iridescence** — Liquid iridescent surface with shifting folds that you can stir with the cursor. _(deps: ninguna)_
+- **LetterGlitch** — A calm field of letters that flicker, scramble and glitch in color, stirred by the cursor and torn by clicks. _(deps: ninguna)_
+- **LightPillar** — A swirling pillar of light that ignites on load, leans toward the cursor and surges on click. _(deps: ninguna)_
+- **LightRays** — Volumetric light rays from any edge, with source glow and haze. The cursor steers the beam and casts a shadow. _(deps: ninguna)_
+- **LightTunnel** — A swirling fibre-optic tunnel where comets of light race into depth, steered by the cursor. _(deps: ninguna)_
+- **Lightfall** — Streaks of light falling down a curved tunnel, bending around the cursor and stretching into warp trails on hold. _(deps: ninguna)_
+- **Lightning** — Crackling, branching lightning that bends toward the cursor and strikes wherever you click. _(deps: ninguna)_
+- **LineWaves** — Fine lines that flow in silky waves while a band of light drifts through them. _(deps: ninguna)_
+- **LiquidChrome** — Soft ribbons of liquid chrome that swirl through a dark pool, ripple under the cursor and catch the light as it moves. _(deps: ninguna)_
+- **LiquidEther** — A glowing liquid that swirls under the cursor, colored by how fast it flows. _(deps: ninguna)_
+- **MagicRings** — Glowing rings that pulse outward in a wave, swell toward the cursor and flare on click. _(deps: ninguna)_
+- **MagnetLines** — A field of magnetic lines that swing toward the cursor, ripple outward and spin with every click. _(deps: ninguna)_
+- **MicroSlats** — A wall of tiny slats that becomes a rolling sea in perspective, with glinting crests. _(deps: ogl@^1.0.11)_
+- **MoltenMetal** — Swirling caustic filaments with white-hot cores that heat up under the cursor and flare on click. _(deps: ninguna)_
+- **NeonGlyphs** — A deep field of glowing neon glyphs floating through a 3D plane, with bloom and a color-split edge fade. _(deps: ninguna)_
+- **Orb** — A glowing ring of swirling color that breathes, trails an orbiting light and reaches toward the cursor. _(deps: ninguna)_
+- **Particles** — A drifting 3D field of particles with glow, twinkle, constellation lines and cursor interaction. _(deps: ninguna)_
+- **PatternWaves** — A lit halftone surface of dots, lines or glyphs that moves like draped silk. _(deps: ogl@^1.0.11)_
+- **PixelBlast** — Dithered pixel clouds that drift, shimmer and light up under the cursor, with ripples, shapes and a perspective floor. _(deps: ninguna)_
+- **PixelSnow** — Pixel-art snowflakes drifting down in layers of depth, brushed aside by the cursor. _(deps: ninguna)_
+- **Plasma** — Folds of satin light twisting slowly through the dark, turning to follow the cursor. _(deps: ninguna)_
+- **PlasmaWave** — Two ribbons of plasma curling through each other, with soft glow and white-hot cores. _(deps: ninguna)_
+- **Prism** — Rotating prism of glowing spectral light with configurable shape, colors and motion. _(deps: ninguna)_
+- **PrismaticBurst** — A burst of prismatic light rays that leans toward the cursor and sends a wave of light outward on click. _(deps: ninguna)_
+- **Radar** — A radar scope whose sweep leaves a phosphor afterglow and picks up moving contacts. _(deps: ninguna)_
+- **RippleGrid** — A crisp grid that ripples like water, bending and lighting up as waves pass through it. _(deps: ninguna)_
+- **Scanner** — Glowing interference lines swept by a scan beam, with a CRT finish, cursor lensing and click pings. _(deps: ninguna)_
+- **ShapeGrid** — A drifting grid of shapes that lights up under the cursor, with perspective tilt and rainbow trails. _(deps: ninguna)_
+- **ShapeWaves** — A field of triangles, circles and squares that brighten and grow along rolling waves. _(deps: vgpu@^0.3.1)_
+- **SideRays** — Shafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor. _(deps: ninguna)_
+- **Silk** — Flowing satin folds with glossy highlights that turn toward the cursor and ripple on click. _(deps: ninguna)_
+- **SlicedWaves** — Waves of colored light sliced into glowing bars, seen in depth with a focus that follows the cursor. _(deps: ninguna)_
+- **SoftAurora** — Soft aurora borealis shader with 3D Perlin noise and cosine gradient palettes. _(deps: ninguna)_
+- **Threads** — Flowing threads that fray apart and part around the cursor, from fine silk to contour lines. _(deps: ninguna)_
+- **Topography** — A 3D landscape drawn in glowing contour lines that rises under the cursor, with light pulses on click. _(deps: ninguna)_
+- **Waves** — Dense flowing lines that sway like silk, bend around the cursor and spring back into place. _(deps: ninguna)_
+- **WebThreads** — Glowing threads woven through luminous pinch points that light up under the cursor and carry light on click. _(deps: ninguna)_
+
+## Micro-interacciones (35)
+
+- **BellToggle** — Pill toggle where a press rings the bell, crossfades the label and unfurls the pill. _(deps: motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **BranchedMenu** — Collapsible menu that branches each section from a trunk and traces a line to your pick. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **CallChip** — Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **CodeSlots** — One-time code input whose digits spring into their slots, with paste and SMS autofill. _(deps: motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **CometDial** — Tick-ring dial you flick by angle, with a comet that streaks behind the lit head. _(deps: motion@^12.23.12)_
+- **DodgeField** — Wrapper that makes any child dodge the pointer until it relents and glides home. _(deps: motion@^12.23.12)_
+- **FlipCard** — Two-faced card that flips in 3D on a click, drag or flick and settles on a spring. _(deps: motion@^12.23.12)_
+- **FlyingButton** — Button that fires its thrusters on hover, lifts off on a WebGL smoke plume and lands back in its own cloud. _(deps: ninguna)_
+- **FolderFloat** — Folder whose notes spring out into a floating cloud when it opens on hover or press. _(deps: matter-js@^0.20.0)_
+- **FuseButton** — Action button whose done state carries an undo on a burning fuse. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **GlideSelect** — Select chip whose menu pops from its corner and whose highlight glides between rows. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **HoldButton** — Hold-to-confirm button whose liquid fill rises while pressed and snaps back if you let go. _(deps: ninguna)_
+- **JellyRadio** — Radio group of chips where the chosen one swells and barges its neighbours outward. _(deps: motion@^12.23.12)_
+- **LatticeLoader** — Agent status row with a lattice of cells that brighten in a wave beside a live stopwatch. _(deps: ninguna)_
+- **PaperCrumple** — An image that crumples into a textured 3D sheet while you hold and drag it. _(deps: three@^0.180.0)_
+- **PeekRating** — Star rating that lifts a wave of stars up to the pointer, then commits with a pop on click. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **PromptBar** — Chat composer with @ sources, / commands, a model picker, dictation and attachments. _(deps: motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **PulseHeart** — Like button that contracts to a dot, flips colour and pulses back as the count ticks over. _(deps: @hugeicons/core-free-icons@^4.3.3)_
+- **RefineFrame** — Media frame that steps an image through generation stages without any layout shift. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **RubberSegment** — Segmented control whose rubber thumb stretches across the gap and squashes into place. _(deps: motion@^12.23.12)_
+- **ScrubField** — Number chip you drag to scrub, with rubber-band limits and click to type. _(deps: motion@^12.23.12)_
+- **Shredder** — A list with a paper shredder at the bottom that cuts dragged rows into curling strips. _(deps: react-dom@^19.0.0)_
+- **SlideCommit** — Slide-to-confirm handle that spins while your action runs and unfurls into a done pill. _(deps: motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **SlingButton** — Send button you pull back like a slingshot and release to fire. _(deps: motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **SloshGauge** — Tank gauge whose liquid chases the value, tilts as it moves and splashes when it fills. _(deps: ninguna)_
+- **SpringCheck** — Checkbox row where one spring fills the box, draws the tick and strikes through the label. _(deps: motion@^12.23.12, @hugeicons/core-free-icons@^4.3.3)_
+- **SquishSwitch** — Switch whose thumb stretches with speed and squashes against the end when you flick it. _(deps: motion@^12.23.12)_
+- **StatusMark** — Agent task status glyph that morphs from an idle ring to a progress arc, then a check. _(deps: motion@^12.23.12)_
+- **SwipeRow** — List row that swipes open to reveal actions and deletes on a full swipe. _(deps: motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **SwipeToast** — Toast that swipes down to dismiss and burns a thin fuse for its remaining time. _(deps: motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **TearTicket** — Ticket whose perforated stub tears off by hand, fibre by fibre, and drops away. _(deps: motion@^12.23.12)_
+- **ThoughtLine** — Reasoning trace header with a live clock that folds its steps into one line when done. _(deps: motion@^12.23.12, @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **VoicePill** — Mic button that swells into a capsule of live equalizer bars and a timer while recording. _(deps: @hugeicons/react@^1.1.10, @hugeicons/core-free-icons@^4.3.3)_
+- **WakeSlider** — Thumbless range slider of thin bars where drag speed raises a wake behind the handle. _(deps: motion@^12.23.12)_
+- **WarmTooltip** — Tooltip group where the first label waits, then its siblings open instantly while warm. _(deps: react-dom@^19.0.0, motion@^12.23.12)_
