@@ -11,6 +11,9 @@ const {
   description = 'Tienda FLUID: calzado, indumentaria y accesorios para skate, surf, snowboard y longboard. Nike SB, Vans, adidas, DC Shoes, Rip Curl, Volcom y más. Regalos de Navidad 2026.',
 } = Astro.props;
 
+/** Modo demo (PUBLIC_DEMO=1): no indexable y con aviso visible. */
+const demo = import.meta.env.PUBLIC_DEMO === '1';
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Store',
@@ -31,6 +34,7 @@ const jsonLd = {
     <meta name="description" content={description} />
     <meta name="theme-color" content="#060708" />
     <link rel="canonical" href={SITE_URL} />
+    {demo && <meta name="robots" content="noindex, nofollow" />}
     <link rel="icon" href="https://www.fluid.com.ar/stores/img/favicon.ico" />
     <link rel="preconnect" href="https://www.digitalsport.com.ar" crossorigin />
     <link rel="dns-prefetch" href="https://www.digitalsport.com.ar" />
@@ -41,11 +45,12 @@ const jsonLd = {
     <meta property="og:description" content={description} />
     <meta property="og:url" content={SITE_URL} />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    {!demo && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     <script is:inline>document.documentElement.classList.add('js')</script>
   </head>
   <body>
     <a class="skip-link" href="#main">Saltar al contenido</a>
+    {demo && <div class="demo-flag" role="note">Demo de rediseño · no es la tienda oficial · las compras se hacen en la tienda FLUID real</div>}
     <slot />
     <script>
       import '../scripts/main.js';

@@ -1,0 +1,13 @@
+# Demo del rediseño. La versión definitiva se compila sin PUBLIC_DEMO.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  PUBLIC_DEMO = "1"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

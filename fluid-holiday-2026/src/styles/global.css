@@ -2036,3 +2036,17 @@ button {
 .brands__item.is-missing .brands__name {
   display: block;
 }
+
+/* Aviso del modo demo */
+.demo-flag {
+  position: relative;
+  z-index: 70;
+  padding: 8px var(--gutter);
+  background: var(--ice);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+}
