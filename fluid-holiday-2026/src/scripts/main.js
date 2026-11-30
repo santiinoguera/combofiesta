@@ -308,10 +308,7 @@ function initMotion() {
     });
   });
 
-  if (finePointer) {
-    initPointerEffects();
-    initCursor();
-  }
+  if (finePointer) initPointerEffects();
   initSnow();
 }
 
@@ -353,23 +350,113 @@ function initPointerEffects() {
   }
 }
 
-/* Cursor personalizado: punto que crece en links y muestra "Ver" en productos */
+/* Cursor personalizado: punto celeste + anillo con inercia que crece en links
+   y muestra "Ver" en productos. Funciona también con movimiento reducido
+   (sin estela ni inercia). */
 function initCursor() {
-  const cursor = $('[data-cursor-el]');
-  if (!cursor) return;
-  const xTo = gsap.quickTo(cursor, 'x', { duration: 0.25, ease: 'power3.out' });
-  const yTo = gsap.quickTo(cursor, 'y', { duration: 0.25, ease: 'power3.out' });
+  const ring = $('[data-cursor-el]');
+  const dot = $('[data-cursor-dot]');
+  if (!ring || !dot) return;
+  document.documentElement.classList.add('has-cursor');
+  const lag = reduceMotion ? 0 : 0.35;
+  const ringX = gsap.quickTo(ring, 'x', { duration: lag, ease: 'power3.out' });
+  const ringY = gsap.quickTo(ring, 'y', { duration: lag, ease: 'power3.out' });
+  const show = (on) => [ring, dot].forEach((el) => el.classList.toggle('is-visible', on));
   document.addEventListener('pointermove', (e) => {
     if (e.pointerType !== 'mouse') return;
-    cursor.classList.add('is-visible');
-    xTo(e.clientX);
-    yTo(e.clientY);
+    show(true);
+    gsap.set(dot, { x: e.clientX, y: e.clientY });
+    ringX(e.clientX);
+    ringY(e.clientY);
     const view = e.target.closest?.('[data-cursor="view"]');
-    const link = !view && e.target.closest?.('a, button, select, [role="tab"]');
-    cursor.classList.toggle('is-view', Boolean(view));
-    cursor.classList.toggle('is-link', Boolean(link));
+    const link = !view && e.target.closest?.('a, button, select, label, [role="tab"]');
+    ring.classList.toggle('is-view', Boolean(view));
+    ring.classList.toggle('is-link', Boolean(link));
   }, { passive: true });
-  document.addEventListener('pointerleave', () => cursor.classList.remove('is-visible'));
+  document.addEventListener('pointerdown', () => ring.classList.add('is-down'));
+  document.addEventListener('pointerup', () => ring.classList.remove('is-down'));
+  document.documentElement.addEventListener('pointerleave', () => show(false));
+  if (!reduceMotion) initCursorTrail();
+}
+
+/* Estela celeste: una cinta que sigue al mouse, se afina y se desvanece */
+function initCursorTrail() {
+  const canvas = document.createElement('canvas');
+  canvas.className = 'cursor-trail';
+  canvas.setAttribute('aria-hidden', 'true');
+  document.body.append(canvas);
+  const ctx = canvas.getContext('2d');
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const LIFE = 700; // ms que dura cada punto de la estela
+  let points = [];
+  let raf = 0;
+
+  const resize = () => {
+    canvas.width = innerWidth * dpr;
+    canvas.height = innerHeight * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  };
+  resize();
+  window.addEventListener('resize', resize);
+
+  const draw = (now) => {
+    points = points.filter((p) => now - p.t < LIFE);
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    if (points.length > 1) {
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      for (let i = 1; i < points.length; i++) {
+        const a = points[i - 1];
+        const b = points[i];
+        const life = 1 - (now - b.t) / LIFE; // 1 = recién dibujado
+        const k = life * life;
+        // halo
+        ctx.strokeStyle = `rgba(53, 168, 224, ${0.22 * k})`;
+        ctx.lineWidth = 22 * k + 2;
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.lineTo(b.x, b.y);
+        ctx.stroke();
+        // núcleo celeste FLUID (se lee sobre fondos claros y oscuros)
+        ctx.strokeStyle = `rgba(28, 150, 214, ${0.95 * k})`;
+        ctx.lineWidth = 7 * k + 0.6;
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.lineTo(b.x, b.y);
+        ctx.stroke();
+        // brillo blanco que recorre la estela
+        const shimmer = 0.55 + 0.45 * Math.sin(now / 80 - i * 0.5);
+        ctx.strokeStyle = `rgba(235, 248, 255, ${0.85 * k * shimmer})`;
+        ctx.lineWidth = 2 * k + 0.3;
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.lineTo(b.x, b.y);
+        ctx.stroke();
+      }
+      // chispas sueltas en la cola
+      for (const p of points) {
+        if (!p.spark) continue;
+        const k = 1 - (now - p.t) / LIFE;
+        ctx.fillStyle = `rgba(53, 168, 224, ${k})`;
+        ctx.beginPath();
+        ctx.arc(p.x + p.dx * (1 - k) * 24, p.y + p.dy * (1 - k) * 24, 1.6 * k + 0.3, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+    raf = points.length ? requestAnimationFrame(draw) : 0; // se detiene cuando no hay movimiento
+  };
+
+  document.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    const evts = e.getCoalescedEvents?.() ?? [e];
+    const now = performance.now();
+    for (const ev of evts) {
+      const ang = Math.random() * Math.PI * 2;
+      points.push({ x: ev.clientX, y: ev.clientY, t: now, spark: Math.random() < 0.12, dx: Math.cos(ang), dy: Math.sin(ang) });
+    }
+    if (points.length > 120) points = points.slice(-120);
+    if (!raf) raf = requestAnimationFrame(draw);
+  }, { passive: true });
 }
 
 /* Nieve muy sutil, sólo en el hero, pausada fuera de pantalla */
@@ -441,6 +528,7 @@ initHeroPicker();
 initTabs();
 initCatalog();
 initAnchors();
+if (finePointer) initCursor();
 
 if (!reduceMotion) {
   try {
