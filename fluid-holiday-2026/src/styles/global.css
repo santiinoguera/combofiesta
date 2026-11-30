@@ -1903,10 +1903,9 @@ html.has-cursor * {
   height: 100%;
   pointer-events: none;
 }
-@media not all and (hover: hover) and (pointer: fine) {
+@media not all and (any-pointer: fine) {
   .cursor,
-  .cursor-dot,
-  .cursor-trail {
+  .cursor-dot {
     display: none;
   }
 }

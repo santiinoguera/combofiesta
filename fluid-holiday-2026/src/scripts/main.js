@@ -12,7 +12,8 @@ gsap.registerPlugin(ScrollTrigger);
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+// "any-": notebooks con pantalla táctil también tienen mouse/touchpad
+const finePointer = window.matchMedia('(any-hover: hover) and (any-pointer: fine)').matches;
 const isSmall = window.matchMedia('(max-width: 899px)').matches;
 
 let lenis = null;
@@ -357,13 +358,16 @@ function initCursor() {
   const ring = $('[data-cursor-el]');
   const dot = $('[data-cursor-dot]');
   if (!ring || !dot) return;
-  document.documentElement.classList.add('has-cursor');
   const lag = reduceMotion ? 0 : 0.35;
   const ringX = gsap.quickTo(ring, 'x', { duration: lag, ease: 'power3.out' });
   const ringY = gsap.quickTo(ring, 'y', { duration: lag, ease: 'power3.out' });
-  const show = (on) => [ring, dot].forEach((el) => el.classList.toggle('is-visible', on));
+  const show = (on) => {
+    [ring, dot].forEach((el) => el.classList.toggle('is-visible', on));
+    // la flecha del sistema se oculta sólo cuando el cursor propio está visible
+    document.documentElement.classList.toggle('has-cursor', on);
+  };
   document.addEventListener('pointermove', (e) => {
-    if (e.pointerType !== 'mouse') return;
+    if (e.pointerType === 'touch') return show(false);
     show(true);
     gsap.set(dot, { x: e.clientX, y: e.clientY });
     ringX(e.clientX);
@@ -376,7 +380,6 @@ function initCursor() {
   document.addEventListener('pointerdown', () => ring.classList.add('is-down'));
   document.addEventListener('pointerup', () => ring.classList.remove('is-down'));
   document.documentElement.addEventListener('pointerleave', () => show(false));
-  if (!reduceMotion) initCursorTrail();
 }
 
 /* Estela celeste: una cinta que sigue al mouse, se afina y se desvanece */
@@ -408,6 +411,7 @@ function initCursorTrail() {
       for (let i = 1; i < points.length; i++) {
         const a = points[i - 1];
         const b = points[i];
+        if (b.start) continue; // corte entre trazos
         const life = 1 - (now - b.t) / LIFE; // 1 = recién dibujado
         const k = life * life;
         // halo
@@ -446,17 +450,32 @@ function initCursorTrail() {
     raf = points.length ? requestAnimationFrame(draw) : 0; // se detiene cuando no hay movimiento
   };
 
-  document.addEventListener('pointermove', (e) => {
-    if (e.pointerType !== 'mouse') return;
-    const evts = e.getCoalescedEvents?.() ?? [e];
-    const now = performance.now();
-    for (const ev of evts) {
-      const ang = Math.random() * Math.PI * 2;
-      points.push({ x: ev.clientX, y: ev.clientY, t: now, spark: Math.random() < 0.12, dx: Math.cos(ang), dy: Math.sin(ang) });
-    }
+  let newStroke = false;
+  const add = (x, y, now) => {
+    const ang = Math.random() * Math.PI * 2;
+    const start = newStroke;
+    newStroke = false;
+    points.push({ x, y, t: now, start, spark: Math.random() < 0.12, dx: Math.cos(ang), dy: Math.sin(ang) });
+  };
+  const kick = () => {
     if (points.length > 120) points = points.slice(-120);
     if (!raf) raf = requestAnimationFrame(draw);
+  };
+  // Mouse, lápiz y touch (antes de que empiece el scroll)
+  document.addEventListener('pointermove', (e) => {
+    const now = performance.now();
+    for (const ev of e.getCoalescedEvents?.() ?? [e]) add(ev.clientX, ev.clientY, now);
+    kick();
   }, { passive: true });
+  // En celulares: la estela sigue al dedo también mientras se scrollea
+  document.addEventListener('touchmove', (e) => {
+    const t = e.touches[0];
+    if (!t) return;
+    add(t.clientX, t.clientY, performance.now());
+    kick();
+  }, { passive: true });
+  // Cada toque empieza un trazo nuevo (no se une con el anterior)
+  document.addEventListener('touchstart', () => (newStroke = true), { passive: true });
 }
 
 /* Nieve muy sutil, sólo en el hero, pausada fuera de pantalla */
@@ -529,6 +548,8 @@ initTabs();
 initCatalog();
 initAnchors();
 if (finePointer) initCursor();
+// La estela funciona con mouse y con el dedo; se apaga con "reducir movimiento"
+if (!reduceMotion) initCursorTrail();
 
 if (!reduceMotion) {
   try {
