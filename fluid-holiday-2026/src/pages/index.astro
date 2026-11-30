@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import TopBar from '../components/TopBar.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Marquee from '../components/Marquee.astro';
+import ChristmasSelection from '../components/ChristmasSelection.astro';
+import GiftBanner from '../components/GiftBanner.astro';
+import Categories from '../components/Categories.astro';
+import Catalog from '../components/Catalog.astro';
+import Campaigns from '../components/Campaigns.astro';
+import Footer from '../components/Footer.astro';
+import { products } from '../data/catalog.js';
+const brands = [...new Set(products.map((p) => p.brandName))];
+---
+<Base>
+  <TopBar />
+  <Header />
+  <main id="main">
+    <Hero />
+    <Marquee variant="chrome" items={['La selección navideña', 'Edición Navidad 2026', 'Skate', 'Surf', 'Urbano', 'Regalá el verano']} speed="40s" />
+    <ChristmasSelection />
+    <GiftBanner />
+    <Categories />
+    <Marquee items={brands} reverse speed="50s" />
+    <Catalog />
+    <Campaigns />
+  </main>
+  <Footer />
+</Base>

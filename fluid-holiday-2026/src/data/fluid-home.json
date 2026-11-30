@@ -1,0 +1,1286 @@
+{
+ "source": "https://www.fluid.com.ar/",
+ "syncedAt": "2026-11-30T05:12:57.028Z",
+ "info": {
+  "email": "undefined",
+  "phone": "011-52188166",
+  "twitter": "https://twitter.com/FLUIDSTORE",
+  "facebook": "https://www.facebook.com/FLUIDWEB",
+  "instagram": "https://www.instagram.com/fluidweb/?hl=es",
+  "schedule_days": "Lunes A Viernes",
+  "schedule_hours": "DE 9:00 A 17:30 HS"
+ },
+ "afip": "https://servicios1.afip.gov.ar/clavefiscal/qr/mobilePublicInfo.aspx?req=e1ttZXRob2Q9Z2V0UHVibGljSW5mb11bcGVyc29uYT0yMDA1NDEwMDYwNV1bdGlwb2RvbWljaWxpbz0wXVtzZWN1ZW5jaWE9MF1bdXJsPWh0dHA6Ly93d3cuc3BvcnQ3OC5jb21dfQ==",
+ "links": [
+  {
+   "href": "/pages/quienes-somos-1/",
+   "text": "Sobre Nosotros"
+  },
+  {
+   "href": "https://www.digitalsport.com.ar/fluid/pages/como-comprar-2/",
+   "text": "¿Cómo Comprar?"
+  },
+  {
+   "href": "https://www.digitalsport.com.ar/fluid/pages/medios-pago-3/",
+   "text": "Medios de Pago"
+  },
+  {
+   "href": "https://www.digitalsport.com.ar/fluid/pages/costos-envio-12/",
+   "text": "Costos de Envío"
+  },
+  {
+   "href": "https://www.digitalsport.com.ar/fluid/pages/preguntas-frecuentes-13/",
+   "text": "Preguntas Frecuentes"
+  },
+  {
+   "href": "/stores/contact.php",
+   "text": "CONTACTANOS"
+  },
+  {
+   "href": "https://forms.gle/bW7CDrQZvw2UQtsT9",
+   "text": "DEJANOS TU CV"
+  }
+ ],
+ "sections": [
+  {
+   "type": "banners",
+   "id": "w_1065-578",
+   "layout": "grid",
+   "banners": [
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/prods/?",
+     "image": "https://www.digitalsport.com.ar/files/banners/e030ab2f4fd4ff1c2141c99699d48cf2.jpg",
+     "mobile": "https://www.digitalsport.com.ar/files/banners/e52d48886a5ae98244f6a1d23428709c.jpg",
+     "alt": "FLUID"
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/primavera-fluid/",
+     "image": "https://www.digitalsport.com.ar/files/banners/8a69287ee497e6973e77967430f63b09.jpg",
+     "mobile": "https://www.digitalsport.com.ar/files/banners/e276cbd61cbcfdfcf40043c5d3b96050.jpg",
+     "alt": "PRIMAVERA FLUID"
+    }
+   ]
+  },
+  {
+   "type": "banners",
+   "id": "w_1070-686",
+   "layout": "slider",
+   "banners": [
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/prods/?",
+     "image": "https://www.digitalsport.com.ar/files/banners/8f6adbec02e3ee7b37fe4bb5477d2ea0.jpg",
+     "mobile": "https://www.digitalsport.com.ar/files/banners/f77df31ca672a5d5fd10dbb118b8c13d.jpg",
+     "alt": "SUCURSALES FLUID"
+    }
+   ]
+  },
+  {
+   "type": "products",
+   "id": "w_1061-643",
+   "title": "DESTACADOS",
+   "products": [
+    {
+     "id": "759658",
+     "sku": "CU1271112081",
+     "title": "ZAPATILLAS PURE",
+     "brand": "dc shoes",
+     "price": 150000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $12500",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-pure-dc-shoes-759658/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aa8600b4a1b6-759658-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aa8600b4a1b6-759658-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa8600d2f86e-759658-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa8600eef09f-759658-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa86010a8a01-759658-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/149961244.png"
+    },
+    {
+     "id": "770042",
+     "sku": "VN000Z7SZX1",
+     "title": "ZAPATILLAS SKATE OLD SKOOL WAFFLECUP MALIGNO",
+     "brand": "vans",
+     "price": 198999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $16584",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-skate-old-skool-wafflecup-maligno-vans-770042/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aa8407843ffd-770042-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aa8407843ffd-770042-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa8407ac8953-770042-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa8407d5bd03-770042-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa84080dcdfb-770042-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/555745503.png"
+    },
+    {
+     "id": "769926",
+     "sku": "VN000EE6GDY",
+     "title": "ZAPATILLAS KNU SKOOL",
+     "brand": "vans",
+     "price": 199999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $16667",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-knu-skool-vans-769926/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aaad6cd5a1b5-769926-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aaad6cd5a1b5-769926-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aaad6cf90377-769926-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aaad6d1bf5f6-769926-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aaad6d421bb7-769926-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/555745503.png"
+    },
+    {
+     "id": "741098",
+     "sku": "VN000V74BWT",
+     "title": "ZAPATILLAS SKATE ROWAN Z3",
+     "brand": "vans",
+     "price": 198999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $16584",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-skate-rowan-z3-vans-741098/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ada17b4587a0-741098-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ada17b4587a0-741098-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ada17b654b93-741098-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ada17b830b77-741098-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ada17ba3c3f8-741098-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/555745503.png"
+    },
+    {
+     "id": "740418",
+     "sku": "D3EBLK/WHT/BLK",
+     "title": "ZAPATILLAS D3 E",
+     "brand": "OSIRIS",
+     "price": 199999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $16667",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-d3-e-osiris-740418/",
+     "image": "https://www.digitalsport.com.ar/files/products/6abcf735e2bf2-740418-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6abcf735e2bf2-740418-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abcf737f0f8d-740418-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abcf73a1e538-740418-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abcf73c18a9c-740418-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/734829094.png"
+    },
+    {
+     "id": "775012",
+     "sku": "IO9846400",
+     "title": "ZAPATILLAS NIKE SB ZOOM TENNIS CLASSIC X RASSVET",
+     "brand": "nike",
+     "price": 239999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $20000",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-nike-sb-zoom-tennis-classic-x-rassvet-nike-775012/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aec295092335-775012-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aec295092335-775012-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec29521cc54-775012-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec29539b33f-775012-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec295518cbe-775012-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/344195147.png"
+    },
+    {
+     "id": "722242",
+     "sku": "KJ0281",
+     "title": "ZAPATILLAS ALOHA SUPER",
+     "brand": "adidas",
+     "price": 148999,
+     "oldPrice": 190000,
+     "discount": "-22%",
+     "dues": "12 CUOTAS DE $12417",
+     "freeShipping": false,
+     "tags": [
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-aloha-super-adidas-722242/",
+     "image": "https://www.digitalsport.com.ar/files/products/6adfead2a3b14-722242-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6adfead2a3b14-722242-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfead449abc-722242-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfead616195-722242-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfead7cb834-722242-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/2069557087.png"
+    },
+    {
+     "id": "719156",
+     "sku": "HF3704003",
+     "title": "ZAPATILLAS SB DUNK LOW PRO",
+     "brand": "nike",
+     "price": 249999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $20834",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-sb-dunk-low-pro-nike-719156/",
+     "image": "https://www.digitalsport.com.ar/files/products/6af8064ed84c2-719156-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6af8064ed84c2-719156-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af8065069d1a-719156-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af80651df40e-719156-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af806536df41-719156-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/344195147.png"
+    },
+    {
+     "id": "707031",
+     "sku": "IO2304600",
+     "title": "ZAPATILLAS NIKE SB DUNK LOW PRO ISO",
+     "brand": "nike",
+     "price": 249999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $20834",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-nike-sb-dunk-low-pro-iso-nike-707031/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aa584e9d26f0-707031-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aa584e9d26f0-707031-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa584eb96c57-707031-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa584ed42a9f-707031-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa584eef24f5-707031-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/344195147.png"
+    },
+    {
+     "id": "707026",
+     "sku": "IB6208200",
+     "title": "ZAPATILLAS NIKE SB DUNK LOW X DASHAWN JORDAN",
+     "brand": "nike",
+     "price": 289999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $24167",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-nike-sb-dunk-low-x-dashawn-jordan-nike-707026/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ada165b11f71-707026-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ada165b11f71-707026-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ada165d06c3f-707026-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ada165ed5f04-707026-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ada1660cd788-707026-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/344195147.png"
+    },
+    {
+     "id": "621620",
+     "sku": "F35539",
+     "title": "CHINELAS ADILETTE AQUA",
+     "brand": "adidas",
+     "price": 54999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $4584",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/chinelas-adilette-aqua-adidas-621620/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a85e35326b56-621620-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a85e35326b56-621620-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/66da44f324e7d-621620-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/66da44f42fb2d-621620-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/66da44f67b219-621620-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1180348754.png"
+    },
+    {
+     "id": "759609",
+     "sku": "CU1271112009",
+     "title": "ZAPATILLAS STAG",
+     "brand": "dc shoes",
+     "price": 160000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $13334",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-stag-dc-shoes-759609/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a62aa4cbb6cb-759609-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a62aa4cbb6cb-759609-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a62aa4ec8ab0-759609-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a62aa50d899c-759609-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a62aa52e98f4-759609-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/149961244.png"
+    },
+    {
+     "id": "759570",
+     "sku": "CU1262112110",
+     "title": "ZAPATILLAS ASCEND S",
+     "brand": "dc shoes",
+     "price": 148999,
+     "oldPrice": 220000,
+     "discount": "-32%",
+     "dues": "12 CUOTAS DE $12417",
+     "freeShipping": false,
+     "tags": [
+      "ULTIMAS UNIDADES",
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-ascend-s-dc-shoes-759570/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a43f6a445542-759570-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a43f6a445542-759570-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a43f6a62f316-759570-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a43f6a82cd8a-759570-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a43f6aa10a59-759570-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/149961244.png"
+    },
+    {
+     "id": "740441",
+     "sku": "D32001BLK/DIA",
+     "title": "ZAPATILLAS D3 2001",
+     "brand": "OSIRIS",
+     "price": 229999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $19167",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-d3-2001-osiris-740441/",
+     "image": "https://www.digitalsport.com.ar/files/products/6abcf7632fb26-740441-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6abcf7632fb26-740441-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abcf76533828-740441-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abcf767551d2-740441-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abcf769422cd-740441-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/734829094.png"
+    },
+    {
+     "id": "719157",
+     "sku": "IR1888700",
+     "title": "ZAPATILLAS NIKE SB DUNK LOW PRO MUNI FAST PASS",
+     "brand": "nike",
+     "price": 228999,
+     "oldPrice": 280000,
+     "discount": "-18%",
+     "dues": "12 CUOTAS DE $19084",
+     "freeShipping": true,
+     "tags": [
+      "BLACKFRIDAY",
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-nike-sb-dunk-low-pro-muni-fast-pass-nike-719157/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a8ef27b3b2d0-719157-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a8ef27b3b2d0-719157-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a8ef27d4bef3-719157-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a8ef27f58470-719157-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a8ef281558c3-719157-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/344195147.png"
+    },
+    {
+     "id": "719148",
+     "sku": "HM8517100",
+     "title": "ZAPATILLAS NIKE SB AIR FORCE 1 LOW LIGHT OREWOOD BROWN AND PINK FOAM",
+     "brand": "nike",
+     "price": 249999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $20834",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-nike-sb-air-force-1-low-light-orewood-brown-and-pink-foam-nike-719148/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aec28cd54f0e-719148-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aec28cd54f0e-719148-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec28ced0721-719148-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec28d0630a8-719148-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec28d1e4e49-719148-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/344195147.png"
+    },
+    {
+     "id": "707030",
+     "sku": "HQ1625200",
+     "title": "ZAPATILLAS NIKE SB DUNK LOW PRO",
+     "brand": "nike",
+     "price": 249999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $20834",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-nike-sb-dunk-low-pro-nike-707030/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aa3a67d7efe7-707030-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aa3a67d7efe7-707030-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa3a67f7beef-707030-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa3a68159710-707030-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa3a68337056-707030-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/344195147.png"
+    },
+    {
+     "id": "683952",
+     "sku": "40447204",
+     "title": "ZAPATILLAS SKT PRO 180",
+     "brand": "puma",
+     "price": 179999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $15000",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-skt-pro-180-puma-683952/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a55190bce96b-683952-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a55190bce96b-683952-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a55190e02e30-683952-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a55190fe2100-683952-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a551911e0adc-683952-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1704474121.png"
+    },
+    {
+     "id": "683265",
+     "sku": "40049707",
+     "title": "ZAPATILLAS PARK LIFESTYLE SK8",
+     "brand": "puma",
+     "price": 108999,
+     "oldPrice": 140000,
+     "discount": "-22%",
+     "dues": "12 CUOTAS DE $9084",
+     "freeShipping": false,
+     "tags": [
+      "BLACKFRIDAY",
+      "SUSTENTABLE",
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-park-lifestyle-sk8-puma-683265/",
+     "image": "https://www.digitalsport.com.ar/files/products/696259e38b0bc-683265-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/696259e38b0bc-683265-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/696259e46d2b5-683265-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/696259e54a7ff-683265-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/696259e631398-683265-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1704474121.png"
+    },
+    {
+     "id": "620885",
+     "sku": "FD4691001",
+     "title": "ZAPATILLAS SB VERTEBRAE",
+     "brand": "nike",
+     "price": 189999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $15834",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-sb-vertebrae-nike-620885/",
+     "image": "https://www.digitalsport.com.ar/files/products/66d778630a9aa-620885-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/66d778630a9aa-620885-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/66d77863c31fa-620885-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/66d778648a289-620885-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/66d778655ba5a-620885-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/344195147.png"
+    },
+    {
+     "id": "451911",
+     "sku": "B75806",
+     "title": "ZAPATILLAS SAMBA OG",
+     "brand": "adidas",
+     "price": 209999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $17500",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-samba-og-adidas-451911/",
+     "image": "https://www.digitalsport.com.ar/files/products/67bf02b014749-451911-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/67bf02b014749-451911-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/67bf02b13b3a1-451911-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/67bf02b4c70da-451911-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/67bf02b3a5a48-451911-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1262054110.png"
+    },
+    {
+     "id": "422256",
+     "sku": "156999C",
+     "title": "BOTAS CHUCK TAYLOR ALL STAR HI",
+     "brand": "converse",
+     "price": 119999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $10000",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/botas-chuck-taylor-all-star-hi-converse-422256/",
+     "image": "https://www.digitalsport.com.ar/files/products/67b48fa95dfd2-422256-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/67b48fa95dfd2-422256-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/67b48faa7abc0-422256-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/67b48fabae60b-422256-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/67b48facd222f-422256-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/202994531.png"
+    },
+    {
+     "id": "431986",
+     "sku": "157197C",
+     "title": "BOTAS CHUCK TAYLOR ALL STAR",
+     "brand": "converse",
+     "price": 119999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $10000",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/botas-chuck-taylor-all-star-converse-431986/",
+     "image": "https://www.digitalsport.com.ar/files/products/67b48fd1bb81e-431986-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/67b48fd1bb81e-431986-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/67b48fd30cb21-431986-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/67b48fd485722-431986-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/67b48fd619aec-431986-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/202994531.png"
+    },
+    {
+     "id": "761026",
+     "sku": "3271113001",
+     "title": "OJOTAS ROUND LOGO",
+     "brand": "roxy",
+     "price": 50000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $4167",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/ojotas-round-logo-roxy-761026/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ab3da29ec8ec-761026-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ab3da29ec8ec-761026-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab3da2361d30-761026-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab3da25186ce-761026-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab3da26acd45-761026-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/702435799.png"
+    },
+    {
+     "id": "761025",
+     "sku": "3271113010",
+     "title": "CHINELAS SLIPPY II",
+     "brand": "roxy",
+     "price": 60000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $5000",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/chinelas-slippy-ii-roxy-761025/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ab3da3e9e1b6-761025-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ab3da3e9e1b6-761025-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab3da37e8a04-761025-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab3da399feed-761025-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab3da3b474d9-761025-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/702435799.png"
+    },
+    {
+     "id": "761024",
+     "sku": "3271113008",
+     "title": "CHINELAS SLIPPY II",
+     "brand": "roxy",
+     "price": 60000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $5000",
+     "freeShipping": false,
+     "tags": [
+      "SUSTENTABLE"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/chinelas-slippy-ii-roxy-761024/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aa85ef9c565a-761024-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aa85ef9c565a-761024-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa85ef277fc7-761024-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa85ef44d0da-761024-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa85ef6218de-761024-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/702435799.png"
+    },
+    {
+     "id": "761023",
+     "sku": "3271113009",
+     "title": "CHINELAS SLIPPY II",
+     "brand": "roxy",
+     "price": 60000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $5000",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/chinelas-slippy-ii-roxy-761023/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ab3da325dc89-761023-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ab3da325dc89-761023-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab3da2ba6873-761023-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab3da2d48555-761023-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab3da2f0d1a4-761023-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/702435799.png"
+    },
+    {
+     "id": "758724",
+     "sku": "RZ010122",
+     "title": "ZAPATILLAS ANDREUSS",
+     "brand": "rusty",
+     "price": 58999,
+     "oldPrice": 80000,
+     "discount": "-26%",
+     "dues": "12 CUOTAS DE $4917",
+     "freeShipping": false,
+     "tags": [
+      "ULTIMAS UNIDADES",
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-andreuss-rusty-758724/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a7df8e64d36f-758724-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a7df8e64d36f-758724-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a7df8e845476-758724-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a7df8ea3a7be-758724-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a7df8ec4a698-758724-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/789609437.png"
+    },
+    {
+     "id": "758498",
+     "sku": "KH7384",
+     "title": "ZAPATILLAS GLENBURN X THRASHER X ARGENTINA",
+     "brand": "adidas",
+     "price": 148999,
+     "oldPrice": 180000,
+     "discount": "-17%",
+     "dues": "12 CUOTAS DE $12417",
+     "freeShipping": false,
+     "tags": [
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zapatillas-glenburn-x-thrasher-x-argentina-adidas-758498/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a1d95419f35a-758498-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a1d95419f35a-758498-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a1d95450c198-758498-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a1d95477e476-758498-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a1d954a7e982-758498-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/2069557087.png"
+    },
+    {
+     "id": "757682",
+     "sku": "110164WK",
+     "title": "ZUECOS CROCBAND",
+     "brand": "crocs",
+     "price": 74999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $6250",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/zuecos-crocband-crocs-757682/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a2093b12c59f-757682-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a2093b12c59f-757682-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a2093b2ce3c8-757682-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a2093b46e2ae-757682-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a2093b626ec5-757682-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/566830486.png"
+    }
+   ]
+  },
+  {
+   "type": "banners",
+   "id": "w_1073-243",
+   "layout": "grid",
+   "banners": [
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/promociones-bancarias-fluid/",
+     "image": "https://www.digitalsport.com.ar/files/banners/2a2ae038b3fcebaf3cf34e20d09f960d.jpg",
+     "mobile": "https://www.digitalsport.com.ar/files/banners/cdda7e7964efc204902afeb71f4327fa.jpg",
+     "alt": "BANCOS FLUID"
+    }
+   ]
+  },
+  {
+   "type": "banners",
+   "id": "w_1063-659",
+   "layout": "slider",
+   "banners": [
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/hardware/",
+     "image": "https://www.digitalsport.com.ar/files/banners/80cd9cce30447595082082c835f4fc95.png",
+     "mobile": null,
+     "alt": "FLUID W BUZOS"
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/remeras-musculosas/?sort=position%20asc&category[1]=2",
+     "image": "https://www.digitalsport.com.ar/files/banners/038efaf27780ada4901ab5f6c078c715.png",
+     "mobile": null,
+     "alt": "FLUID W REMERAS"
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/prods/?category[1]=2&category[2]=64",
+     "image": "https://www.digitalsport.com.ar/files/banners/aa4bc671acccc064d8be34e3e8ab35d4.png",
+     "mobile": null,
+     "alt": "FLUID W CAMPERAS"
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/prods/?category[1]=1",
+     "image": "https://www.digitalsport.com.ar/files/banners/5287cb460eceff59a319d1f0395fb3fe.png",
+     "mobile": null,
+     "alt": "SHOES"
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/ojotas-sandalias/",
+     "image": "https://www.digitalsport.com.ar/files/banners/f2247416441bed53347d8326eb300220.png",
+     "mobile": null,
+     "alt": "OJOTAS"
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/prods/?category[1]=13&category[2]=84",
+     "image": "https://www.digitalsport.com.ar/files/banners/8b683c31b6fb0664f6f3b9b83286b278.png",
+     "mobile": null,
+     "alt": "FLUID WEB BACKPACK"
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/prods/?category[1]=13&category[2]=87",
+     "image": "https://www.digitalsport.com.ar/files/banners/ee914866144d987318411c61ed5f5354.png",
+     "mobile": null,
+     "alt": "FLUID WEB GORRAS"
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/prods/?category[1]=2&category[2]=78&category[3]=79",
+     "image": "https://www.digitalsport.com.ar/files/banners/46db2526ab2cab600d7e09fd9e376788.png",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/fluid/prods/?category[1]=2&category[2]=68&gender=1",
+     "image": "https://www.digitalsport.com.ar/files/banners/8cb23ee923228d4e5c327e769293ddd0.png",
+     "mobile": null,
+     "alt": "SHORT BAÑO"
+    }
+   ]
+  },
+  {
+   "type": "products",
+   "id": "w_1064-11",
+   "title": null,
+   "products": [
+    {
+     "id": "761836",
+     "sku": "29177006J",
+     "title": "REMERA SCRIPT LOGO",
+     "brand": "element",
+     "price": 50000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $4167",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-script-logo-element-761836/",
+     "image": "https://www.digitalsport.com.ar/files/products/6af7a2f8d13cb-761836-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6af7a2f8d13cb-761836-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af7a2fa71393-761836-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af7a2fc1c3c1-761836-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1540765950.png"
+    },
+    {
+     "id": "761344",
+     "sku": "4271102068",
+     "title": "REMERA UNCUFF",
+     "brand": "RVCA",
+     "price": 50000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $4167",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-uncuff-rvca-761344/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ab4046887629-761344-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ab4046887629-761344-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab404696ef5c-761344-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab4046a51cbc-761344-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1252356656.png"
+    },
+    {
+     "id": "761108",
+     "sku": "3271102037",
+     "title": "REMERA HANGLOOSE CORPO",
+     "brand": "roxy",
+     "price": 45000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $3750",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-hangloose-corpo-roxy-761108/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aff29c1cde27-761108-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aff29c1cde27-761108-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aff29c36ec96-761108-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/702435799.png"
+    },
+    {
+     "id": "761005",
+     "sku": "3271101026",
+     "title": "MALLA HALEIWA PLUNGE",
+     "brand": "roxy",
+     "price": 80000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $6667",
+     "freeShipping": false,
+     "tags": [
+      "SUSTENTABLE"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/malla-haleiwa-plunge-roxy-761005/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aa18f4c4915b-761005-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aa18f4c4915b-761005-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa18f4a390c2-761005-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa18f4e5fb84-761005-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aa18f50649c2-761005-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/702435799.png"
+    },
+    {
+     "id": "760984",
+     "sku": "3271102023",
+     "title": "REMERA SEA YOU LATER",
+     "brand": "roxy",
+     "price": 35000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $2917",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-sea-you-later-roxy-760984/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a87695d813c1-760984-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a87695d813c1-760984-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a87695f5cabb-760984-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a8769611a42e-760984-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a87696302f88-760984-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/702435799.png"
+    },
+    {
+     "id": "759940",
+     "sku": "1271102076",
+     "title": "REMERA NO SKATEBOARD ALLOW",
+     "brand": "dc shoes",
+     "price": 60000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $5000",
+     "freeShipping": false,
+     "tags": [
+      "SUSTENTABLE"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-no-skateboard-allow-dc-shoes-759940/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a70ffa7b130d-759940-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a70ffa7b130d-759940-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a70ffa3e4780-759940-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a70ffa5c0c6d-759940-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a70ffa98cdfd-759940-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/149961244.png"
+    },
+    {
+     "id": "759185",
+     "sku": "25MRUA2733BLACK",
+     "title": "VESTIDO HALTER IT UP ROUGHED MINI",
+     "brand": "rusty",
+     "price": 79999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $6667",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/vestido-halter-it-up-roughed-mini-rusty-759185/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ac7a0a3c5da1-759185-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ac7a0a3c5da1-759185-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac7a0a5ddc42-759185-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac7a0a7e3c40-759185-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/789609437.png"
+    },
+    {
+     "id": "759169",
+     "sku": "00MRUA2724WHITE",
+     "title": "REMERA WAVERS TIDE OVERSIZE",
+     "brand": "rusty",
+     "price": 46999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $3917",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-wavers-tide-oversize-rusty-759169/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ac55f7b2dbf6-759169-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ac55f7b2dbf6-759169-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac55f7d557cc-759169-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac55f7f72d19-759169-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac55f81b45a7-759169-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/789609437.png"
+    },
+    {
+     "id": "760371",
+     "sku": "2271102122",
+     "title": "REMERA RETRO MOOD",
+     "brand": "quiksilver",
+     "price": 40000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $3334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-retro-mood-quiksilver-760371/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a8617d991ecb-760371-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a8617d991ecb-760371-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a8617dbc4040-760371-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a8617dddaba9-760371-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1427169313.png"
+    },
+    {
+     "id": "770125",
+     "sku": "551927",
+     "title": "BIKINI EDGE",
+     "brand": "sweet victorian",
+     "price": 98699,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $8225",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/bikini-edge-sweet-victorian-770125/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad8c3e11355f-770125-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad8c3e11355f-770125-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad8c3e2d0231-770125-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad8c9025c501-770125-280x280.jpg"
+     ],
+     "brandLogo": null
+    },
+    {
+     "id": "774257",
+     "sku": "031215H36",
+     "title": "REMERA HOKUSAI",
+     "brand": "This is BP",
+     "price": 37999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $3167",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-hokusai-this-is-bp-774257/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ae10f0f21f37-774257-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ae10f0f21f37-774257-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae10f114d103-774257-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae10f13794d9-774257-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1284014289.png"
+    },
+    {
+     "id": "765031",
+     "sku": "V3265Q5",
+     "title": "MUSCULOSA RACE RIBB",
+     "brand": "rip curl",
+     "price": 24999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $2084",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/musculosa-race-ribb-rip-curl-765031/",
+     "image": "https://www.digitalsport.com.ar/files/products/6adfec972df99-765031-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6adfec972df99-765031-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfec993f70e-765031-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfec9b7cbfe-765031-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1658025579.png"
+    },
+    {
+     "id": "764813",
+     "sku": "V1717Q8",
+     "title": "BERMUDA JEAN BAGGY BOXYc",
+     "brand": "rip curl",
+     "price": 99999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $8334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/bermuda-jean-baggy-boxyc-rip-curl-764813/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ab61c2e78eab-764813-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ab61c2e78eab-764813-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab61c30443e5-764813-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab61c31e217f-764813-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1658025579.png"
+    },
+    {
+     "id": "763945",
+     "sku": "V2265Q2",
+     "title": "VESTIDO LIVED IN BADDIE",
+     "brand": "volcom",
+     "price": 89999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $7500",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/vestido-lived-in-baddie-volcom-763945/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad169c6aecd3-763945-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad169c6aecd3-763945-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad169c8ccd82-763945-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad169cac4077-763945-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad169ccb6ee1-763945-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/2065668227.png"
+    },
+    {
+     "id": "763856",
+     "sku": "V3713Q2",
+     "title": "REMERA RLX PROCCES PRINT",
+     "brand": "volcom",
+     "price": 44999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $3750",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-rlx-procces-print-volcom-763856/",
+     "image": "https://www.digitalsport.com.ar/files/products/6adbf68080708-763856-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6adbf68080708-763856-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adbf6818a5b4-763856-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adbf682cac5e-763856-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/2065668227.png"
+    },
+    {
+     "id": "763802",
+     "sku": "V1681Q5",
+     "title": "BERMUDA STRAIGHT 21 CHINO",
+     "brand": "volcom",
+     "price": 79999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $6667",
+     "freeShipping": false,
+     "tags": [
+      "SUSTENTABLE"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/bermuda-straight-21-chino-volcom-763802/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ae479e07d4ff-763802-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ae479e07d4ff-763802-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae479e2965d1-763802-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae479e495b06-763802-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae479e653e1d-763802-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/2065668227.png"
+    },
+    {
+     "id": "763476",
+     "sku": "V27LALVESTIDO04",
+     "title": "VESTIDO MORLEY LARGO",
+     "brand": "lala",
+     "price": 54999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $4584",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/vestido-morley-largo-lala-763476/",
+     "image": "https://www.digitalsport.com.ar/files/products/6af83f1856767-763476-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6af83f1856767-763476-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af83f1920482-763476-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af83f19e1ed8-763476-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/180473727.png"
+    },
+    {
+     "id": "762968",
+     "sku": "V223908VWDR",
+     "title": "VESTIDO PARTY PACK",
+     "brand": "rip curl",
+     "price": 149999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $12500",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/vestido-party-pack-rip-curl-762968/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a98bac8d458a-762968-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a98bac8d458a-762968-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a98bacb3a656-762968-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a98bacda4724-762968-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a98bad00f616-762968-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1658025579.png"
+    },
+    {
+     "id": "746553",
+     "sku": "HSP25MMWS01859235",
+     "title": "BERMUDA HIBRIDO PHANTOM HEATHER 20",
+     "brand": "hurley",
+     "price": 114999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $9584",
+     "freeShipping": false,
+     "tags": [
+      "SUSTENTABLE"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/bermuda-hibrido-phantom-heather-20-hurley-746553/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ae28c3115ae6-746553-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ae28c3115ae6-746553-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae28c33433a6-746553-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae28c354f2c5-746553-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/2024892722.png"
+    },
+    {
+     "id": "774454",
+     "sku": "FOA40916802E",
+     "title": "REMERA ELLIPSE",
+     "brand": "oakley",
+     "price": 39999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $3334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-ellipse-oakley-774454/",
+     "image": "https://www.digitalsport.com.ar/files/products/6afdd8b27fa49-774454-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6afdd8b27fa49-774454-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afdd8b40e646-774454-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afdd8b5a0e5f-774454-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/37367488.png"
+    },
+    {
+     "id": "723430",
+     "sku": "KS4338",
+     "title": "REMERA SKATEBOARDING X TEMPLE OF SKATE CURB",
+     "brand": "adidas",
+     "price": 63999,
+     "oldPrice": 75000,
+     "discount": "-15%",
+     "dues": "12 CUOTAS DE $5334",
+     "freeShipping": false,
+     "tags": [
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-skateboarding-x-temple-of-skate-curb-adidas-723430/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a9f5087d2b87-723430-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a9f5087d2b87-723430-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a9f508a0315c-723430-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a9f508c20dbc-723430-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a9f508e12a7e-723430-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/2069557087.png"
+    },
+    {
+     "id": "735522",
+     "sku": "ELYZT00656J",
+     "title": "REMERA TIMBER HERMIT SS",
+     "brand": "element",
+     "price": 50000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "12 CUOTAS DE $4167",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/fluid/prod/remera-timber-hermit-ss-element-735522/",
+     "image": "https://www.digitalsport.com.ar/files/products/6abe3cf80c622-735522-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6abe3cf80c622-735522-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abe3cf671db3-735522-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abe3cf9a3e7e-735522-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abe3cfb525e2-735522-280x280.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1540765950.png"
+    }
+   ]
+  },
+  {
+   "type": "banners",
+   "id": "w_1071-706",
+   "layout": "carousel",
+   "banners": [
+    {
+     "href": "http://www.athletescard.com.ar/",
+     "image": "https://www.digitalsport.com.ar/files/banners/f76011cff0b7e75c2d6d3a34c31b1795.jpg",
+     "mobile": null,
+     "alt": "FLUID ATH CARD"
+    }
+   ]
+  }
+ ]
+}

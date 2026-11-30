@@ -1,0 +1,48 @@
+---
+import ProductCard from './ProductCard.astro';
+import Arrow from './Arrow.astro';
+import { products, FILTERS, STORE_URL } from '../data/catalog.js';
+const counts = Object.fromEntries(
+  FILTERS.map((f) => [f.id, f.id === 'all' ? products.length : f.id === 'sale' ? products.filter((p) => p.onSale).length : products.filter((p) => p.category === f.id).length]),
+);
+const filters = FILTERS.filter((f) => counts[f.id] > 0);
+---
+<section class="section" id="catalogo" aria-labelledby="catalog-title" data-catalog>
+  <div class="wrap">
+    <div class="rule" data-reveal><b>03</b> Catálogo · Destacados de la tienda</div>
+    <div class="section__head">
+      <h2 class="display section__title" id="catalog-title" data-split>
+        <span class="line"><span>Tu próximo</span></span>
+        <span class="line"><span><span class="outline">favorito</span>.</span></span>
+      </h2>
+      <a class="btn btn--ghost" href={STORE_URL}>Ver todo en la tienda <span class="btn__icon"><Arrow /></span></a>
+    </div>
+
+    <div class="catalog__bar">
+      <div class="tabs" role="group" aria-label="Filtrar por categoría">
+        {filters.map((f, i) => (
+          <button class="tab" type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-filter={f.id}>
+            {f.label}<span class="count">{counts[f.id]}</span>
+          </button>
+        ))}
+      </div>
+      <label class="select">
+        <span class="sr-only">Ordenar</span>
+        <select data-sort>
+          <option value="featured">Destacados</option>
+          <option value="asc">Menor precio</option>
+          <option value="desc">Mayor precio</option>
+        </select>
+      </label>
+    </div>
+    <p class="catalog__status" aria-live="polite" data-status>{products.length} productos</p>
+
+    <div class="grid" data-grid>
+      {products.map((p, i) => <ProductCard product={p} eager={false} />)}
+    </div>
+    <p class="catalog__empty" hidden data-empty>No hay productos en esta categoría por ahora.</p>
+    <div class="catalog__more">
+      <button class="btn btn--ghost" type="button" data-more>Ver más productos <span class="btn__icon">+</span></button>
+    </div>
+  </div>
+</section>

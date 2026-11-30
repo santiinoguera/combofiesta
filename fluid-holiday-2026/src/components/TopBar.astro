@@ -1,0 +1,22 @@
+---
+import { pages, info } from '../data/catalog.js';
+const items = [
+  { text: 'FLUID · Edición Navidad 2026', href: '#christmas' },
+  { text: 'Medios de pago', href: pages.payments },
+  { text: 'Promociones bancarias', href: pages.bankPromos },
+  { text: 'Costos de envío', href: pages.shipping },
+  { text: `Atención ${info.phone} · ${info.scheduleDays} ${info.scheduleHours}`.toLowerCase(), href: `tel:${info.phone.replace(/\D/g, '')}` },
+  { text: '¿Cómo comprar?', href: pages.howToBuy },
+];
+---
+<div class="topbar" role="region" aria-label="Información comercial">
+  <div class="topbar__track">
+    {[0, 1].map((n) => (
+      <div class="topbar__group" aria-hidden={n === 1 ? 'true' : undefined}>
+        {items.map((it) => (
+          <a href={it.href} tabindex={n === 1 ? -1 : undefined}><span class="topbar__dot"></span>{it.text}</a>
+        ))}
+      </div>
+    ))}
+  </div>
+</div>

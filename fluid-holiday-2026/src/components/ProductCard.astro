@@ -1,0 +1,58 @@
+---
+/**
+ * Tarjeta premium de producto. Precio, cuotas, etiquetas y link de compra
+ * vienen sin cambios de la tienda real (DigitalSport / FLUID).
+ */
+import Arrow from './Arrow.astro';
+const { product: p, feature = false, eager = false, headingLevel = 3 } = Astro.props;
+const H = `h${headingLevel}`;
+const tagClass = (t) =>
+  ({ SUSTENTABLE: 'tag--eco', 'ULTIMAS UNIDADES': 'tag--last', Oferta: 'tag--sale' })[t] ?? '';
+---
+<article
+  class:list={['card', { 'card--feature': feature, 'has-alt': p.hoverImage }]}
+  data-stage={p.stage}
+  data-category={p.category}
+  data-price={p.price}
+  data-sale={p.onSale ? '1' : '0'}
+  data-card
+>
+  <a class="card__media" href={p.href} tabindex="-1" aria-hidden="true" data-cursor="view">
+    <span class="card__fallback">{p.brandName}</span>
+    <img
+      class="card__img card__img--main"
+      src={p.image}
+      alt=""
+      width="280"
+      height="280"
+      loading={eager ? 'eager' : 'lazy'}
+      decoding="async"
+      fetchpriority={eager ? 'high' : undefined}
+      data-img
+    />
+    {p.hoverImage && (
+      <img class="card__img card__img--alt" src={p.hoverImage} alt="" width="280" height="280" loading="lazy" decoding="async" />
+    )}
+    <div class="card__tags">
+      {p.discount && <span class="tag tag--sale">{p.discount}</span>}
+      {p.badges.map((t) => <span class={`tag ${tagClass(t)}`}>{t.toLowerCase() === 'blackfriday' ? 'Black Friday' : t}</span>)}
+    </div>
+    <span class="card__brand">{p.brandName}</span>
+  </a>
+  <div class="card__body">
+    <span class="card__type">{p.typeLabel} · {p.brandName}</span>
+    <H class="card__name"><span class="sr-only">{p.typeLabel} </span>{p.name}</H>
+    <div class="card__prices">
+      <span class="card__price"><span class="sr-only">Precio: </span>{p.priceLabel}</span>
+      {p.oldPriceLabel && <s class="card__old"><span class="sr-only">Antes: </span>{p.oldPriceLabel}</s>}
+      {p.discount && <span class="card__off">{p.discount}</span>}
+    </div>
+    <div class="card__meta">
+      {p.duesLabel && <span>{p.duesLabel}</span>}
+      {p.freeShipping && <span class="card__ship">Envío gratis</span>}
+    </div>
+    <a class="card__cta" href={p.href} aria-label={`Comprar ${p.typeLabel} ${p.name} de ${p.brandName}, ${p.priceLabel}`}>
+      Comprar <span class="btn__icon"><Arrow size={12} /></span>
+    </a>
+  </div>
+</article>

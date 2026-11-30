@@ -1,0 +1,43 @@
+---
+import Arrow from './Arrow.astro';
+import { STORE_URL, categories, pages, info } from '../data/catalog.js';
+const menu = [
+  { label: 'Selección navideña', href: '#christmas', note: 'Regalos' },
+  { label: 'Catálogo', href: '#catalogo', note: 'Destacados' },
+  ...categories.filter((c) => c.alt).map((c) => ({ label: c.label, href: c.href, note: c.index })),
+];
+---
+<header class="header" data-header>
+  <div class="wrap header__inner">
+    <div class="header__left">
+      <button class="pill menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-btn>
+        <span class="menu-btn__lines" aria-hidden="true"><i></i><i></i></span>
+        <span>Menú</span>
+      </button>
+      <nav class="header__nav" aria-label="Principal">
+        <a href="#christmas">Regalos</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#catalogo">Catálogo</a>
+      </nav>
+    </div>
+    <a href="/" class="wordmark" aria-label="FLUID, inicio">FLUID<sup>®26</sup></a>
+    <div class="header__right">
+      <a class="pill" href={STORE_URL}>Tienda <Arrow size={12} /></a>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" data-menu aria-label="Menú" role="dialog" aria-modal="true">
+  <ul class="menu__list">
+    {menu.map((m) => (
+      <li><a href={m.href} data-menu-link><small>{m.note}</small>{m.label}</a></li>
+    ))}
+  </ul>
+  <div class="menu__foot">
+    <a href={STORE_URL}>Ir a la tienda ↗</a>
+    <a href={pages.payments}>Medios de pago</a>
+    <a href={pages.shipping}>Envíos</a>
+    <a href={pages.faq}>Preguntas frecuentes</a>
+    <a href={`tel:${info.phone.replace(/\D/g, '')}`}>{info.phone}</a>
+  </div>
+</div>

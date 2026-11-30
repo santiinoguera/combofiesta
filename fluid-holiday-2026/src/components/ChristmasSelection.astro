@@ -1,0 +1,45 @@
+---
+import ProductCard from './ProductCard.astro';
+import Arrow from './Arrow.astro';
+import { christmasSelection, budgets, STORE_URL } from '../data/catalog.js';
+const [feature, ...rest] = christmasSelection;
+---
+<section class="section xmas" id="christmas" aria-labelledby="xmas-title">
+  <div class="wrap">
+    <div class="rule" data-reveal><b>01</b> La selección navideña</div>
+    <div class="section__head">
+      <h2 class="display xmas__title" id="xmas-title" data-split>
+        <span class="line"><span>La selección</span></span>
+        <span class="line"><span class="chrome-text">navideña</span></span>
+      </h2>
+      <p class="section__intro" data-reveal>Una selección de la tienda pensada para regalar: clásicos del skate, remeras de surf y lo que no puede faltar este verano.</p>
+    </div>
+
+    <div class="xmas__grid">
+      {feature && <ProductCard product={feature} feature eager />}
+      {rest.map((p) => <ProductCard product={p} />)}
+    </div>
+
+    <div class="budget" aria-labelledby="budget-title">
+      <div class="section__head" style="margin-bottom:24px">
+        <h3 class="display" id="budget-title" style="font-size:clamp(40px,6vw,96px)" data-split>
+          <span class="line"><span>Regalos por</span></span>
+          <span class="line"><span class="chrome-text">presupuesto</span></span>
+        </h3>
+        <a class="btn btn--ghost" href={STORE_URL}>Ver toda la tienda <span class="btn__icon"><Arrow /></span></a>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Presupuesto">
+        {budgets.map((b, i) => (
+          <button class="tab" role="tab" id={`tab-${b.id}`} aria-controls={`panel-${b.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-tab>
+            {b.label}<span class="count">{b.items.length}</span>
+          </button>
+        ))}
+      </div>
+      {budgets.map((b, i) => (
+        <div class="rail" role="tabpanel" id={`panel-${b.id}`} aria-labelledby={`tab-${b.id}`} hidden={i !== 0} tabindex="0">
+          {b.items.map((p) => <ProductCard product={p} headingLevel={4} />)}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

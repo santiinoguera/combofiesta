@@ -1,0 +1,22 @@
+---
+import { campaigns } from '../data/catalog.js';
+const label = (alt) => alt.replace(/\s*FLUID\s*/g, ' ').trim() || 'FLUID';
+---
+{campaigns.length > 0 && (
+  <section class="section" style="padding-top:0" aria-labelledby="campaigns-title">
+    <div class="wrap">
+      <div class="rule" data-reveal><b>04</b> <span id="campaigns-title">Campañas y beneficios</span></div>
+      <div class="campaigns">
+        {campaigns.map((b, i) => (
+          <a class:list={['campaign', { 'campaign--wide': i === 0 }]} href={b.href} data-reveal>
+            <span class="campaign__ghost" aria-hidden="true">{label(b.alt)}</span>
+            <picture>
+              {b.mobile && <source media="(max-width: 951px)" srcset={b.mobile} />}
+              <img src={b.image} alt={b.alt || 'Campaña FLUID'} loading="lazy" decoding="async" data-img />
+            </picture>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

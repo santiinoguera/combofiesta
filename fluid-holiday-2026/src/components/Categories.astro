@@ -1,0 +1,31 @@
+---
+import Arrow from './Arrow.astro';
+import { categories } from '../data/catalog.js';
+---
+<section class="section" id="categorias" aria-labelledby="cats-title">
+  <div class="wrap">
+    <div class="rule" data-reveal><b>02</b> Comprá por categoría</div>
+    <div class="section__head">
+      <h2 class="display section__title" id="cats-title" data-split>
+        <span class="line"><span>Encontrá</span></span>
+        <span class="line"><span class="outline">lo tuyo.</span></span>
+      </h2>
+      <p class="section__intro" data-reveal>Todas las categorías de la tienda FLUID, a un toque.</p>
+    </div>
+    <div class="cats">
+      {categories.map((c) => (
+        <a class="cat" href={c.href} data-reveal data-cursor="view">
+          <span class="cat__ghost" aria-hidden="true">{c.label}</span>
+          {c.image && <img src={c.image} alt="" loading="lazy" decoding="async" data-parallax-img />}
+          <span class="cat__label">
+            <span>
+              <span class="cat__index">{c.index}</span>
+              <span class="cat__name" style="display:block">{c.label}</span>
+            </span>
+            <span class="cat__arrow" aria-hidden="true"><Arrow /></span>
+          </span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

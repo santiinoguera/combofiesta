@@ -1,0 +1,18 @@
+---
+import Arrow from './Arrow.astro';
+import { STORE_URL } from '../data/catalog.js';
+---
+<section class="wrap" aria-labelledby="gift-title" style="padding-block:clamp(16px,3vw,40px)">
+  <div class="gift" data-reveal>
+    <span class="gift__lights" aria-hidden="true"></span>
+    <span class="eyebrow" style="color:#2a2e35">Edición Navidad 2026</span>
+    <h2 class="display gift__title" id="gift-title" data-split>
+      <span class="line"><span>Regalá</span></span>
+      <span class="line"><span class="outline">el verano.</span></span>
+    </h2>
+    <div class="gift__foot">
+      <p>Skate, surf y calle, de las marcas que mueven la tabla. Encontrá el regalo en la tienda FLUID y pagalo con tus medios de pago de siempre.</p>
+      <a class="btn btn--dark" href={STORE_URL} data-magnetic>Ir a la tienda <span class="btn__icon"><Arrow /></span></a>
+    </div>
+  </div>
+</section>
