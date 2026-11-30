@@ -154,6 +154,10 @@ button {
 }
 
 .chrome-text {
+  /* el degradé también cubre tildes y la Ñ */
+  display: inline-block;
+  padding-top: 0.16em;
+  margin-top: -0.16em;
   background: var(--chrome);
   background-size: 200% 100%;
   -webkit-background-clip: text;
@@ -1886,4 +1890,149 @@ button {
   .hero__snow {
     display: none;
   }
+}
+
+/* ---------- Imágenes reales: logo, logos de marca y galería ---------- */
+
+.brandmark {
+  display: inline-grid;
+  place-items: center;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--ink);
+}
+.brandmark img {
+  height: 26px;
+  width: auto;
+  max-width: 140px;
+  object-fit: contain;
+}
+.brandmark__text {
+  display: none;
+}
+.brandmark.is-missing {
+  background: none;
+  color: var(--paper);
+}
+.brandmark.is-missing .brandmark__text {
+  display: inline-flex;
+}
+.brandmark.is-missing img {
+  display: none;
+}
+.brandmark--lg {
+  height: auto;
+  padding: 18px 28px;
+  border-radius: var(--radius);
+}
+.brandmark--lg img {
+  height: 56px;
+  max-width: 260px;
+}
+.footer__logo {
+  margin-top: clamp(40px, 5vw, 64px);
+}
+
+.card__logo {
+  position: absolute;
+  z-index: 2;
+  right: 12px;
+  bottom: 10px;
+  height: 26px;
+  width: auto;
+  max-width: 70px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  opacity: 0.85;
+}
+.card__thumbs {
+  display: flex;
+  gap: 6px;
+  margin-block: 2px 2px;
+}
+.card__thumb {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--paper);
+  opacity: 0.55;
+  outline: 1.5px solid transparent;
+  outline-offset: 2px;
+  transition: opacity 0.25s, outline-color 0.25s;
+}
+.card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: multiply;
+}
+.card__thumb:hover,
+.card__thumb[aria-pressed='true'] {
+  opacity: 1;
+}
+.card__thumb[aria-pressed='true'] {
+  outline-color: var(--ice);
+}
+@media (max-width: 559px) {
+  .card__thumb {
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+  }
+  .card__thumbs {
+    gap: 4px;
+  }
+  .card__logo {
+    height: 18px;
+    right: 8px;
+  }
+}
+
+.brands {
+  overflow: hidden;
+  border-block: 1px solid rgba(255, 255, 255, 0.1);
+  padding-block: 18px;
+}
+.brands__track {
+  display: flex;
+  width: max-content;
+  animation: marquee 60s linear infinite;
+}
+.brands:hover .brands__track {
+  animation-play-state: paused;
+}
+.brands__group {
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 0 12px 0 0;
+  list-style: none;
+}
+.brands__item {
+  display: grid;
+  place-items: center;
+  width: 150px;
+  height: 76px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: var(--paper);
+}
+.brands__item img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.brands__name {
+  display: none;
+  font-family: var(--display);
+  text-transform: uppercase;
+  color: var(--ink);
+  font-size: 20px;
+}
+.brands__item.is-missing .brands__name {
+  display: block;
 }

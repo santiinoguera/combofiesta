@@ -54,7 +54,7 @@ const heroData = heroProducts.map((p) => ({
             <div class="spot__switch" role="group" aria-label="Elegir producto destacado">
               {heroProducts.map((p, i) => (
                 <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-hero-pick={i} aria-label={`${p.typeLabel} ${p.name}`}>
-                  <img src={p.image} alt="" width="44" height="44" loading="lazy" />
+                  <img src={p.gallery[0]?.thumb ?? p.image} alt="" width="44" height="44" loading="lazy" />
                 </button>
               ))}
             </div>

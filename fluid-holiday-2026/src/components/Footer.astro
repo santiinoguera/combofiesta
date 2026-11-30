@@ -1,5 +1,5 @@
 ---
-import { info, pages, STORE_URL } from '../data/catalog.js';
+import { info, pages, STORE_URL, logo } from '../data/catalog.js';
 const tel = info.phone.replace(/\D/g, '');
 const cap = (s) => s.toLowerCase().replace(/^\w/, (c) => c.toUpperCase());
 ---
@@ -40,6 +40,7 @@ const cap = (s) => s.toLowerCase().replace(/^\w/, (c) => c.toUpperCase());
         </div>
       </div>
     </div>
+    <div class="footer__logo"><span class="brandmark brandmark--lg"><img src={logo} alt="FLUID" loading="lazy" /><span class="wordmark brandmark__text" aria-hidden="true">FLUID</span></span></div>
     <p class="footer__mark" aria-hidden="true">FLUID</p>
   </div>
   <div class="wrap footer__legal">

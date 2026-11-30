@@ -38,9 +38,19 @@ const tagClass = (t) =>
       {p.badges.map((t) => <span class={`tag ${tagClass(t)}`}>{t.toLowerCase() === 'blackfriday' ? 'Black Friday' : t}</span>)}
     </div>
     <span class="card__brand">{p.brandName}</span>
+    {p.brandLogo && <img class="card__logo" src={p.brandLogo} alt="" loading="lazy" decoding="async" />}
   </a>
   <div class="card__body">
     <span class="card__type">{p.typeLabel} · {p.brandName}</span>
+    {p.gallery.length > 1 && (
+      <div class="card__thumbs" role="group" aria-label={`Fotos de ${p.name}`}>
+        {p.gallery.map((g, i) => (
+          <button type="button" class="card__thumb" aria-pressed={i === 0 ? 'true' : 'false'} aria-label={`Ver foto ${i + 1} de ${p.gallery.length}`} data-photo={g.src}>
+            <img src={g.thumb} alt="" width="80" height="80" loading="lazy" decoding="async" />
+          </button>
+        ))}
+      </div>
+    )}
     <H class="card__name"><span class="sr-only">{p.typeLabel} </span>{p.name}</H>
     <div class="card__prices">
       <span class="card__price"><span class="sr-only">Precio: </span>{p.priceLabel}</span>

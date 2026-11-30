@@ -10,8 +10,7 @@ import Categories from '../components/Categories.astro';
 import Catalog from '../components/Catalog.astro';
 import Campaigns from '../components/Campaigns.astro';
 import Footer from '../components/Footer.astro';
-import { products } from '../data/catalog.js';
-const brands = [...new Set(products.map((p) => p.brandName))];
+import BrandLogos from '../components/BrandLogos.astro';
 ---
 <Base>
   <TopBar />
@@ -19,12 +18,12 @@ const brands = [...new Set(products.map((p) => p.brandName))];
   <main id="main">
     <Hero />
     <Marquee variant="chrome" items={['La selección navideña', 'Edición Navidad 2026', 'Skate', 'Surf', 'Urbano', 'Regalá el verano']} speed="40s" />
+    <Campaigns />
     <ChristmasSelection />
     <GiftBanner />
     <Categories />
-    <Marquee items={brands} reverse speed="50s" />
+    <BrandLogos />
     <Catalog />
-    <Campaigns />
   </main>
   <Footer />
 </Base>

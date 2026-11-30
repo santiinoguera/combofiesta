@@ -19,13 +19,32 @@ let lenis = null;
 
 /* ---------- Fotos que no cargan: fondo tipográfico en lugar de un ícono roto ---------- */
 function markMissing(img) {
-  const host = img.closest('.card__media, .cat, .campaign');
+  // Un logo de marca o una miniatura que falla sólo se oculta
+  if (img.classList.contains('card__logo')) return (img.style.display = 'none');
+  const thumb = img.closest('.card__thumb');
+  if (thumb) return (thumb.style.display = 'none');
+  const host = img.closest('.card__media, .cat, .campaign, .brandmark, .brands__item');
   if (host) host.classList.add('is-missing');
   img.style.visibility = 'hidden';
 }
 function initImageFallbacks() {
   document.addEventListener('error', (e) => e.target instanceof HTMLImageElement && markMissing(e.target), true);
   $$('img').forEach((img) => img.complete && img.naturalWidth === 0 && img.getAttribute('src') && markMissing(img));
+}
+
+/* ---------- Galería de cada tarjeta: todas las fotos del producto ---------- */
+function initGalleries() {
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-photo]');
+    if (!btn) return;
+    const card = btn.closest('[data-card]');
+    const main = card.querySelector('.card__img--main');
+    card.classList.remove('has-alt', 'is-missing');
+    card.querySelector('.card__media')?.classList.remove('is-missing');
+    main.style.visibility = '';
+    main.src = btn.dataset.photo;
+    card.querySelectorAll('[data-photo]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+  });
 }
 
 /* ---------- Header: se oculta al bajar, vuelve al subir ---------- */
@@ -415,6 +434,7 @@ function initSnow() {
 
 /* ---------- Arranque ---------- */
 initImageFallbacks();
+initGalleries();
 initHeader();
 initMenu();
 initHeroPicker();

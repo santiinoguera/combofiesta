@@ -1,0 +1,20 @@
+---
+/** Cinta con los logos reales de las marcas (los mismos que usa la tienda). */
+import { brandLogos } from '../data/catalog.js';
+---
+{brandLogos.length > 0 && (
+  <section class="brands" aria-label="Marcas">
+    <div class="brands__track">
+      {[0, 1].map((n) => (
+        <ul class="brands__group" aria-hidden={n === 1 ? 'true' : undefined}>
+          {brandLogos.map((b) => (
+            <li class="brands__item" title={b.name}>
+              <img src={b.src} alt={n === 0 ? b.name : ''} loading="lazy" decoding="async" />
+              <span class="brands__name">{b.name}</span>
+            </li>
+          ))}
+        </ul>
+      ))}
+    </div>
+  </section>
+)}

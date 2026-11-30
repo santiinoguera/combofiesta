@@ -1,6 +1,6 @@
 ---
 import Arrow from './Arrow.astro';
-import { STORE_URL, categories, pages, info } from '../data/catalog.js';
+import { STORE_URL, categories, pages, info, logo } from '../data/catalog.js';
 const menu = [
   { label: 'Selección navideña', href: '#christmas', note: 'Regalos' },
   { label: 'Catálogo', href: '#catalogo', note: 'Destacados' },
@@ -20,7 +20,10 @@ const menu = [
         <a href="#catalogo">Catálogo</a>
       </nav>
     </div>
-    <a href="/" class="wordmark" aria-label="FLUID, inicio">FLUID<sup>®26</sup></a>
+    <a href="/" class="brandmark" aria-label="FLUID, inicio">
+      <img src={logo} alt="FLUID" height="28" decoding="async" fetchpriority="high" />
+      <span class="wordmark brandmark__text" aria-hidden="true">FLUID</span>
+    </a>
     <div class="header__right">
       <a class="pill" href={STORE_URL}>Tienda <Arrow size={12} /></a>
     </div>

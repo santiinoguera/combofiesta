@@ -3,9 +3,9 @@ import { campaigns } from '../data/catalog.js';
 const label = (alt) => alt.replace(/\s*FLUID\s*/g, ' ').trim() || 'FLUID';
 ---
 {campaigns.length > 0 && (
-  <section class="section" style="padding-top:0" aria-labelledby="campaigns-title">
+  <section class="section" style="padding-bottom:0" aria-labelledby="campaigns-title">
     <div class="wrap">
-      <div class="rule" data-reveal><b>04</b> <span id="campaigns-title">Campañas y beneficios</span></div>
+      <div class="rule" data-reveal><b>00</b> <span id="campaigns-title">Campañas y beneficios</span></div>
       <div class="campaigns">
         {campaigns.map((b, i) => (
           <a class:list={['campaign', { 'campaign--wide': i === 0 }]} href={b.href} data-reveal>

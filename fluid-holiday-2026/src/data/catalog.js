@@ -8,6 +8,8 @@ import home from './fluid-home.json';
 
 export const STORE_URL = 'https://www.digitalsport.com.ar/fluid';
 export const SITE_URL = 'https://www.fluid.com.ar/';
+/** Logo oficial de FLUID, tal como lo publica la web. */
+export const logo = home.logo ?? 'https://www.digitalsport.com.ar/files/stores/a9afedb63ccc534494f8dbdfc00b65e5.png';
 
 export const info = {
   phone: home.info?.phone ?? '011-52188166',
@@ -44,6 +46,7 @@ const TYPES = [
   ['REMERA', 'Remera', 'tees'],
   ['MUSCULOSA', 'Musculosa', 'tees'],
   ['BERMUDA', 'Bermuda', 'bottoms'],
+  ['SHORT BAÑO', 'Short de baño', 'swim'],
   ['SHORT', 'Short', 'bottoms'],
   ['VESTIDO', 'Vestido', 'dresses'],
   ['MALLA', 'Malla', 'swim'],
@@ -97,6 +100,8 @@ function toProduct(p, group) {
     badges: p.tags.filter((t) => t !== 'Oferta' || !p.discount),
     stage: STAGES[hash(p.brand.toLowerCase()) % STAGES.length],
     hoverImage: p.images.find((src) => src !== p.image) ?? null,
+    // Todas las fotos del producto con su miniatura de 80×80
+    gallery: p.images.map((src, i) => ({ src, thumb: p.thumbs?.[i] ?? src })),
   };
 }
 
@@ -159,5 +164,8 @@ export const categories = (bannerSections.find((s) => s.banners.length > 4)?.ban
 
 /** Banners de campaña y beneficios publicados hoy en fluid.com.ar (no las categorías). */
 export const campaigns = allBanners.filter((b) => !categories.some((c) => c.href === b.href && c.image === b.image));
+
+/** Logos de todas las marcas presentes (uno por marca). */
+export const brandLogos = [...new Map(products.filter((p) => p.brandLogo).map((p) => [p.brandLogo, { src: p.brandLogo, name: p.brandName }])).values()];
 
 export const syncedAt = home.syncedAt;

@@ -16,7 +16,9 @@ import { fileURLToPath } from 'node:url';
 const SOURCE = 'https://www.fluid.com.ar/';
 const OUT = fileURLToPath(new URL('../src/data/fluid-home.json', import.meta.url));
 const soft = process.argv.includes('--soft');
-const fileArg = process.argv.slice(2).find((a) => !a.startsWith('--'));
+const fileArgs = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+/** Horas que se conserva un producto que dejó de aparecer en la portada. */
+const KEEP_HOURS = Number(process.env.FLUID_SYNC_KEEP_HOURS ?? 24);
 
 const decode = (s = '') =>
   s
@@ -33,7 +35,7 @@ const pick = (re, s, i = 1) => {
   return m ? m[i] : null;
 };
 
-export function parseHome(html) {
+export function parseHome(html, seenAt = new Date().toISOString()) {
   const widgets = html.split(/(?=<div class="widget )/).slice(1);
   const sections = [];
   for (const w of widgets) {
@@ -42,12 +44,13 @@ export function parseHome(html) {
     if (kind === 'products') {
       const products = [];
       const re =
-        /<a class="product" href="([^"]+)" productid="(\d+)"\s+data-sku="([^"]*)" data-title="([^"]*)" data-price="([^"]*)"\s+data-brand="([^"]*)">([\s\S]*?)<\/a>/g;
+        /<a class="product" href="([^"]+)" productid="(\d+)"\s+data-sku="([^"]*)" data-title="(.*?)"\s+data-price="([^"]*)"\s+data-brand="([^"]*)">([\s\S]*?)<\/a>/g;
       let m;
       while ((m = re.exec(w))) {
         const [, href, id, sku, title, price, brand, body] = m;
         const old = pick(/precio_antes">[^<]*<span>\$(\d+)/, body);
         products.push({
+          seenAt,
           id,
           sku,
           title: decode(title).trim(),
@@ -61,6 +64,7 @@ export function parseHome(html) {
           href: decode(href),
           image: pick(/class="img" data-src="([^"]+)"/, body),
           images: [...body.matchAll(/big="([^"]+)"/g)].map((t) => t[1]),
+          thumbs: [...body.matchAll(/thumb="([^"]+)"/g)].map((t) => t[1]),
           brandLogo: pick(/class="brand_logo" src="([^"]+)"/, body),
         });
       }
@@ -88,19 +92,64 @@ export function parseHome(html) {
   const footer = [...html.matchAll(/<a [^>]*href="([^"]+)"[^>]*>([^<]{2,})<\/a>/g)]
     .filter(([, , t]) => t.trim())
     .map(([, href, text]) => ({ href: decode(href), text: decode(text).trim() }));
+  const logo = pick(/id="logo"[^>]*url\(([^)]+)\)/, html);
   const afip = pick(/href="(https:\/\/servicios1\.afip\.gov\.ar[^"]+)"/, html);
-  return { source: SOURCE, syncedAt: new Date().toISOString(), info, afip, links: footer, sections };
+  return { source: SOURCE, syncedAt: new Date().toISOString(), info, logo, afip, links: footer, sections };
 }
+
+/**
+ * La portada de FLUID rota productos en cada carga. Se lee varias veces y se
+ * unen los resultados (por ID de producto) para no perder ninguna foto.
+ */
+function merge(base, next) {
+  // Los IDs de widget cambian en cada carga: se emparejan por posición y tipo.
+  next.sections.forEach((sec, i) => {
+    const prev = base.sections[i]?.type === sec.type ? base.sections[i] : null;
+    if (!prev) return base.sections.push(sec);
+    if (sec.type === 'products') {
+      for (const p of sec.products) {
+        const i = prev.products.findIndex((q) => q.id === p.id);
+        if (i === -1) prev.products.push(p);
+        else if ((p.seenAt ?? '') >= (prev.products[i].seenAt ?? '')) prev.products[i] = p; // manda la lectura más reciente
+      }
+    } else {
+      for (const b of sec.banners) {
+        if (!prev.banners.some((q) => q.href === b.href && q.image === b.image)) prev.banners.push(b);
+      }
+    }
+  });
+  return base;
+}
+
+const PASSES = Number(process.env.FLUID_SYNC_PASSES ?? 1);
+const fetchHome = () =>
+  fetch(SOURCE, { headers: { 'User-Agent': 'fluid-site-sync/1.0' } }).then((r) => {
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return r.text();
+  });
 
 async function main() {
   try {
-    const html = fileArg
-      ? await readFile(fileArg, 'utf8')
-      : await fetch(SOURCE, { headers: { 'User-Agent': 'fluid-site-sync/1.0' } }).then((r) => {
-          if (!r.ok) throw new Error(`HTTP ${r.status}`);
-          return r.text();
-        });
-    const data = parseHome(html);
+    // 1) lecturas nuevas (web o archivos HTML guardados)
+    let fresh;
+    const pages = fileArgs.length
+      ? await Promise.all(fileArgs.map(async (f) => parseHome(await readFile(f, 'utf8'))))
+      : await (async () => {
+          const out = [];
+          for (let i = 0; i < PASSES; i++) out.push(parseHome(await fetchHome()));
+          return out;
+        })();
+    for (const page of pages) fresh = fresh ? merge(fresh, page) : page;
+
+    // 2) se suman los productos vistos en sincronizaciones anteriores (< KEEP_HOURS)
+    let data = fresh;
+    try {
+      const prev = JSON.parse(await readFile(OUT, 'utf8'));
+      const limit = new Date(Date.now() - KEEP_HOURS * 3600e3).toISOString();
+      for (const sec of prev.sections) if (sec.products) sec.products = sec.products.filter((p) => (p.seenAt ?? prev.syncedAt) >= limit);
+      data = merge(prev, fresh);
+      Object.assign(data, { syncedAt: fresh.syncedAt, info: fresh.info, logo: fresh.logo, afip: fresh.afip, links: fresh.links });
+    } catch {}
     const count = data.sections.reduce((n, s) => n + (s.products?.length ?? 0), 0);
     if (!count) throw new Error('No se encontraron productos: cambió el HTML de la portada.');
     await writeFile(OUT, JSON.stringify(data, null, 1) + '\n');
