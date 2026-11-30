@@ -8,6 +8,7 @@ export default function CartButton({ className = '' }) {
     <button
       type="button"
       onClick={openCart}
+      data-cart-target
       aria-label={`Abrir carrito, ${count} ${count === 1 ? 'producto' : 'productos'}`}
       className={`relative grid size-11 place-items-center rounded-full bg-rojo text-white shadow-[0_10px_24px_-10px_rgb(229_57_69/0.7)] transition-transform hover:scale-105 ${className}`}
     >

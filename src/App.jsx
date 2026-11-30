@@ -11,6 +11,7 @@ import About from './components/About'
 import Footer from './components/Footer'
 import FloatingWhatsApp from './components/FloatingWhatsApp'
 import CartDrawer from './components/CartDrawer'
+import CinematicMotion from './components/CinematicMotion'
 import { CartProvider } from './cart/CartContext'
 import { useEffect } from 'react'
 import { installHashLinks } from './lib/scrollToHash'
@@ -40,6 +41,7 @@ export default function App() {
       <Footer />
       <FloatingWhatsApp />
       <CartDrawer />
+      <CinematicMotion />
     </CartProvider>
   )
 }

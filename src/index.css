@@ -151,9 +151,15 @@
     opacity: 1;
     transform: none;
   }
+  /* El ícono rebota cuando llega la foto que "vuela" al carrito (ver lib/motion.js). */
+  [data-cart-target] .animate-cart-bump { animation-delay: 0.45s; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .animate-spin-slow, .animate-float, .animate-wiggle, .btn-shine::after, .promo-ribbon::after { animation: none !important; }
   .animate-marquee { animation-duration: 90s !important; }
 }
+
+/* Demo cinematográfica: máscaras para el texto palabra por palabra */
+.cine-mask { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.cine-word { display: inline-block; }

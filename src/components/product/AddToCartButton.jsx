@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useCart, toCartItem } from '../../cart/CartContext'
 import { formatPrice } from '../../lib/format'
 import { CartIcon, CheckIcon } from '../Icons'
+import { flyToCart } from '../../lib/motion'
 
 /**
  * Botón "Agregar al carrito". Muestra la cantidad y el precio elegidos
@@ -16,7 +17,8 @@ export default function AddToCartButton({ combo, selection, count = 1, compact =
   const { tier, addons = [] } = selection
   const total = tier ? (tier.price + addons.reduce((n, a) => n + a.price, 0)) * count : null
 
-  const onClick = () => {
+  const onClick = (e) => {
+    flyToCart(e.currentTarget)
     add(toCartItem(combo, selection), count)
     setDone(true)
     clearTimeout(timer.current)
