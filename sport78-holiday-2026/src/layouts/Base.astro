@@ -1,0 +1,59 @@
+---
+import '@fontsource/anton/400.css';
+import '@fontsource-variable/inter-tight';
+import '@fontsource/jetbrains-mono/400.css';
+import '@fontsource/jetbrains-mono/500.css';
+import '../styles/global.css';
+import { info, SITE_URL, STORE_URL, brand } from '../data/catalog.js';
+
+const {
+  title = brand.seoTitle,
+  description = brand.seoDescription,
+} = Astro.props;
+
+/** Modo demo (PUBLIC_DEMO=1): no indexable y con aviso visible. */
+const demo = import.meta.env.PUBLIC_DEMO === '1';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Store',
+  name: brand.name,
+  url: SITE_URL,
+  description,
+  telephone: info.phone,
+  sameAs: [info.instagram, info.facebook, info.twitter].filter(Boolean),
+  potentialAction: { '@type': 'ViewAction', target: STORE_URL },
+};
+---
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#060708" />
+    <link rel="canonical" href={SITE_URL} />
+    {demo && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="icon" href={brand.favicon} />
+    <style is:inline set:html={`html:root{--ice:${brand.accent}}`}></style>
+    {brand.imageHosts.map((h) => <link rel="preconnect" href={h} crossorigin />)}
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content={brand.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={SITE_URL} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {!demo && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <script is:inline>document.documentElement.classList.add('js')</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    {demo && <div class="demo-flag" role="note">Demo de rediseño · no es la tienda oficial · {`las compras se hacen en la tienda ${brand.name} real`}</div>}
+    <slot />
+    <script>
+      import '../scripts/main.js';
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1097 @@
+{
+ "source": "https://www.sport78.com/",
+ "syncedAt": "2026-12-10T18:02:31.373Z",
+ "info": {
+  "email": "undefined",
+  "phone": "011-52188166",
+  "twitter": "https://twitter.com/Sport78_Rosario",
+  "facebook": "https://www.facebook.com/sport78/",
+  "instagram": "https://www.instagram.com/sport78_rosario/",
+  "schedule_days": "Lunes A Viernes",
+  "schedule_hours": "DE 9:00 A 17:30 HS"
+ },
+ "logo": "https://www.digitalsport.com.ar/files/stores/fdf84e0e45fe2d90772baac67127bd38.png",
+ "afip": "https://servicios1.afip.gov.ar/clavefiscal/qr/mobilePublicInfo.aspx?req=e1ttZXRob2Q9Z2V0UHVibGljSW5mb11bcGVyc29uYT0yMDA1NDEwMDYwNV1bdGlwb2RvbWljaWxpbz0wXVtzZWN1ZW5jaWE9MF1bdXJsPWh0dHA6Ly93d3cuc3BvcnQ3OC5jb21dfQ==",
+ "links": [
+  {
+   "href": "/pages/quienes-somos-1/",
+   "text": "Sobre Nosotros"
+  },
+  {
+   "href": "https://www.digitalsport.com.ar/sport78/pages/como-comprar-2/",
+   "text": "¿Cómo Comprar?"
+  },
+  {
+   "href": "https://www.digitalsport.com.ar/sport78/pages/medios-pago-3/",
+   "text": "Medios de Pago"
+  },
+  {
+   "href": "https://www.digitalsport.com.ar/sport78/pages/costos-envio-12/",
+   "text": "Costos de Envío"
+  },
+  {
+   "href": "https://www.digitalsport.com.ar/sport78/pages/preguntas-frecuentes-13/",
+   "text": "Preguntas Frecuentes"
+  },
+  {
+   "href": "/stores/contact.php",
+   "text": "CONTACTANOS"
+  },
+  {
+   "href": "https://forms.gle/bW7CDrQZvw2UQtsT9",
+   "text": "DEJANOS TU CV"
+  }
+ ],
+ "sections": [
+  {
+   "type": "banners",
+   "id": "w_1026-75",
+   "layout": "grid",
+   "banners": [
+    {
+     "href": "https://www.digitalsport.com.ar/sport78/prods/?",
+     "image": "https://www.digitalsport.com.ar/files/banners/86a775c1f70bb26717574d23df7f8045.jpg",
+     "mobile": "https://www.digitalsport.com.ar/files/banners/86d82e1f01b4c94e1b9c93181c7510d6.jpg",
+     "alt": "SPORT 78 SPOT 1"
+    }
+   ]
+  },
+  {
+   "type": "banners",
+   "id": "w_1028-662",
+   "layout": "grid",
+   "banners": [
+    {
+     "href": "https://www.digitalsport.com.ar/sport78/promociones-bancarias/",
+     "image": "https://www.digitalsport.com.ar/files/banners/e420aa9e39867666391ce2783f3ad411.jpg",
+     "mobile": "https://www.digitalsport.com.ar/files/banners/845fbe7b289984dab398fc81aff76abd.jpg",
+     "alt": "S78 BANCOS"
+    }
+   ]
+  },
+  {
+   "type": "products",
+   "id": "w_994-522",
+   "title": null,
+   "products": [
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "778993",
+     "sku": "IF8517600",
+     "title": "BOTINES VAPOR 17 ACADEMY FG/MG",
+     "brand": "nike",
+     "price": 199999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $33334",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-vapor-17-academy-fg-mg-nike-778993/",
+     "image": "https://www.digitalsport.com.ar/files/products/6afb97e7ce69c-778993-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6afb97e7ce69c-778993-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97e97018d-778993-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97eb4543f-778993-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97ecd5cf9-778993-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6afb97e7ce69c-778993-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97e97018d-778993-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97eb4543f-778993-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97ecd5cf9-778993-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/271410344.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "759436",
+     "sku": "FID202701",
+     "title": "PERFUMES Y KIT NECESER",
+     "brand": "fidji",
+     "price": 69999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $11667",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/perfumes-y-kit-neceser-fidji-759436/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ac3e262abb89-759436-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ac3e262abb89-759436-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac3e25dc387a-759436-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac3e2607b829-759436-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac3e2651c33c-759436-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ac3e262abb89-759436-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac3e25dc387a-759436-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac3e2607b829-759436-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac3e2651c33c-759436-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1688526605.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "759435",
+     "sku": "LAL202703",
+     "title": "PERFUMES Y KIT PORTA COSMETICOS",
+     "brand": "lala",
+     "price": 69999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $11667",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/perfumes-y-kit-porta-cosmeticos-lala-759435/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ab468bf972e8-759435-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ab468bf972e8-759435-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab468bc34fa7-759435-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab468bde9d6c-759435-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab468c1699ee-759435-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ab468bf972e8-759435-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab468bc34fa7-759435-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab468bde9d6c-759435-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ab468c1699ee-759435-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/180473727.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "728113",
+     "sku": "08531201",
+     "title": "PELOTA LALIGA STELLAR NITRO",
+     "brand": "puma",
+     "price": 289999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $48334",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/pelota-laliga-stellar-nitro-puma-728113/",
+     "image": "https://www.digitalsport.com.ar/files/products/6af4d52c2cf61-728113-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6af4d52c2cf61-728113-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af4d52dd839c-728113-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af4d52f94692-728113-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6af4d52c2cf61-728113-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af4d52dd839c-728113-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af4d52f94692-728113-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1704474121.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "729948",
+     "sku": "HJ8485111",
+     "title": "ZAPATILLAS W NIKE REVOLUTION 8",
+     "brand": "nike",
+     "price": 139999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $23334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-w-nike-revolution-8-nike-729948/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ac49bb1f346f-729948-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ac49bb1f346f-729948-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac49bb39cb8f-729948-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac49bb531650-729948-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac49bb6d911a-729948-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ac49bb1f346f-729948-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac49bb39cb8f-729948-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac49bb531650-729948-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ac49bb6d911a-729948-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/271410344.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "722374",
+     "sku": "KJ4150",
+     "title": "ZAPATILLAS DURAMO SL2",
+     "brand": "adidas",
+     "price": 139999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $23334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-duramo-sl2-adidas-722374/",
+     "image": "https://www.digitalsport.com.ar/files/products/6abef33eb7d5b-722374-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6abef33eb7d5b-722374-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abef340872e9-722374-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abef342650a2-722374-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abef3442ef9e-722374-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6abef33eb7d5b-722374-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abef340872e9-722374-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abef342650a2-722374-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6abef3442ef9e-722374-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/16124100.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "754221",
+     "sku": "HQ5249",
+     "title": "ZAPATILLAS RUNNING RESPONSE RUNNER 2",
+     "brand": "adidas",
+     "price": 88999,
+     "oldPrice": 100000,
+     "discount": "-11%",
+     "dues": "6 CUOTAS DE $14834",
+     "freeShipping": false,
+     "tags": [
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-running-response-runner-2-adidas-754221/",
+     "image": "https://www.digitalsport.com.ar/files/products/6b1442d985c79-754221-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6b1442d985c79-754221-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1442dbb5294-754221-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1442dde7bb7-754221-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1442e011109-754221-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6b1442d985c79-754221-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1442dbb5294-754221-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1442dde7bb7-754221-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1442e011109-754221-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/16124100.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "754032",
+     "sku": "KK3188",
+     "title": "ZAPATILLAS ADIZERO EVO SL 2",
+     "brand": "adidas",
+     "price": 299999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $50000",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-adizero-evo-sl-2-adidas-754032/",
+     "image": "https://www.digitalsport.com.ar/files/products/6b0a7b4ba4149-754032-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6b0a7b4ba4149-754032-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b0a7b4d43e01-754032-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b0a7b4edbadf-754032-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b0a7b5085d0e-754032-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6b0a7b4ba4149-754032-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b0a7b4d43e01-754032-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b0a7b4edbadf-754032-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b0a7b5085d0e-754032-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/16124100.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "741289",
+     "sku": "3MF31190462",
+     "title": "ZAPATILLAS CLOUDZONE 99",
+     "brand": "on running",
+     "price": 299999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $50000",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-cloudzone-99-on-running-741289/",
+     "image": "https://www.digitalsport.com.ar/files/products/6b1987bc1aedd-741289-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6b1987bc1aedd-741289-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1987ba35d0e-741289-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1987bde25fd-741289-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1987bfaa1d8-741289-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6b1987bc1aedd-741289-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1987ba35d0e-741289-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1987bde25fd-741289-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b1987bfaa1d8-741289-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1110442021.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "722137",
+     "sku": "HQ5099",
+     "title": "ZAPATILLAS TERREX TRACEFINDER 2",
+     "brand": "adidas",
+     "price": 139999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $23334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/zapatillas-terrex-tracefinder-2-adidas-722137/",
+     "image": "https://www.digitalsport.com.ar/files/products/6aec28e7d1951-722137-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6aec28e7d1951-722137-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec28e9728cb-722137-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec28eb07239-722137-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec28ec95cdf-722137-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6aec28e7d1951-722137-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec28e9728cb-722137-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec28eb07239-722137-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6aec28ec95cdf-722137-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/16124100.png"
+    }
+   ]
+  },
+  {
+   "type": "banners",
+   "id": "w_1218-697",
+   "layout": "slider",
+   "banners": [
+    {
+     "href": "https://www.digitalsport.com.ar/basquet/",
+     "image": "https://www.digitalsport.com.ar/files/banners/be9af74743ba6a94c69478975a7964c1.jpg",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/tienda-futbol-78/",
+     "image": "https://www.digitalsport.com.ar/files/banners/0e2a1dc459018a870e2650951123662c.jpg",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/sport78/natacion/",
+     "image": "https://www.digitalsport.com.ar/files/banners/90b471bdcedcfb5adcfcd69d4447c78c.jpg",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/outdoor/",
+     "image": "https://www.digitalsport.com.ar/files/banners/fcafa747d06fbeb4fdf50b7970e51e2c.jpg",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/sport78/rugby/",
+     "image": "https://www.digitalsport.com.ar/files/banners/30d89ac31d392861ae6d3797fec54ed6.jpg",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/running/",
+     "image": "https://www.digitalsport.com.ar/files/banners/e51aed08726ec686fb78ef4a69ac4eab.jpg",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/sport78/futbol-femenino/?sort=position%20asc",
+     "image": "https://www.digitalsport.com.ar/files/banners/a10ed6fb909348a94ee8e50aa375d458.jpg",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/sport-78-tenis/",
+     "image": "https://www.digitalsport.com.ar/files/banners/f036ade8d073ed19cd6aed7e91d93286.jpg",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/sport78/prods/?discipline=1",
+     "image": "https://www.digitalsport.com.ar/files/banners/730c1db6f7088a4e1b4b00a76b4a4754.jpg",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/sport78/padel/",
+     "image": "https://www.digitalsport.com.ar/files/banners/d51261c9491f061f1a9ca9c64753f9e0.jpg",
+     "mobile": null,
+     "alt": ""
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/sport-78-yoga/",
+     "image": "https://www.digitalsport.com.ar/files/banners/5d9cd9ce13f94438cfa334f493aadd6f.jpg",
+     "mobile": null,
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "type": "banners",
+   "id": "w_1103-338",
+   "layout": "carousel",
+   "banners": [
+    {
+     "href": "https://www.digitalsport.com.ar/sport-78-hace-la-tuya/",
+     "image": "https://www.digitalsport.com.ar/files/banners/5dbae677b02d19c33c22eec8614cd5a9.jpg",
+     "mobile": null,
+     "alt": "HACE LA TUYA S78W"
+    }
+   ]
+  },
+  {
+   "type": "products",
+   "id": "w_1027-721",
+   "title": null,
+   "products": [
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "778993",
+     "sku": "IF8517600",
+     "title": "BOTINES VAPOR 17 ACADEMY FG/MG",
+     "brand": "nike",
+     "price": 199999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $33334",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-vapor-17-academy-fg-mg-nike-778993/",
+     "image": "https://www.digitalsport.com.ar/files/products/6afb97e7ce69c-778993-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6afb97e7ce69c-778993-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97e97018d-778993-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97eb4543f-778993-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97ecd5cf9-778993-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6afb97e7ce69c-778993-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97e97018d-778993-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97eb4543f-778993-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97ecd5cf9-778993-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/271410344.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "728113",
+     "sku": "08531201",
+     "title": "PELOTA LALIGA STELLAR NITRO",
+     "brand": "puma",
+     "price": 289999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $48334",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/pelota-laliga-stellar-nitro-puma-728113/",
+     "image": "https://www.digitalsport.com.ar/files/products/6af4d52c2cf61-728113-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6af4d52c2cf61-728113-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af4d52dd839c-728113-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af4d52f94692-728113-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6af4d52c2cf61-728113-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af4d52dd839c-728113-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6af4d52f94692-728113-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/1704474121.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "719199",
+     "sku": "IQ2389901",
+     "title": "BOTINES FUTSAL TIEMPO STREETGATO PRM",
+     "brand": "nike",
+     "price": 199999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $33334",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-futsal-tiempo-streetgato-prm-nike-719199/",
+     "image": "https://www.digitalsport.com.ar/files/products/6afb97f88c106-719199-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6afb97f88c106-719199-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97fa23588-719199-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97fba8bca-719199-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97fd4453b-719199-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6afb97f88c106-719199-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97fa23588-719199-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97fba8bca-719199-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6afb97fd4453b-719199-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/271410344.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "719185",
+     "sku": "IQ2399900",
+     "title": "BOTINES PHANTOM 6 LOW ACAD TF",
+     "brand": "nike",
+     "price": 148999,
+     "oldPrice": 200000,
+     "discount": "-26%",
+     "dues": "6 CUOTAS DE $24834",
+     "freeShipping": false,
+     "tags": [
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-phantom-6-low-acad-tf-nike-719185/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a42de69bbc94-719185-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a42de69bbc94-719185-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a42de6bbf209-719185-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a42de6deb6e7-719185-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a42de7014c9f-719185-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6a42de69bbc94-719185-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a42de6bbf209-719185-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a42de6deb6e7-719185-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a42de7014c9f-719185-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/271410344.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "698829",
+     "sku": "KF4519",
+     "title": "BOTELLA AFA ARGENTINA METAL",
+     "brand": "adidas",
+     "price": 69999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $11667",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botella-afa-argentina-metal-adidas-698829/",
+     "image": "https://www.digitalsport.com.ar/files/products/690c802600b52-698829-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/690c802600b52-698829-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/69091801a6435-698829-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/690c8027922f3-698829-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/690c802600b52-698829-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/69091801a6435-698829-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/690c8027922f3-698829-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/16124100.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "531547",
+     "sku": "CU8090010",
+     "title": "BOLSO ACADEMY TEAM",
+     "brand": "nike",
+     "price": 109999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $18334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/bolso-academy-team-nike-531547/",
+     "image": "https://www.digitalsport.com.ar/files/products/6101c3cf7298c-531547-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6101c3cf7298c-531547-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6101c3d0c8a07-531547-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6101c3d22b758-531547-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6101c3d39262c-531547-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6101c3cf7298c-531547-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6101c3d0c8a07-531547-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6101c3d22b758-531547-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6101c3d39262c-531547-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/271410344.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "767880",
+     "sku": "HO520568",
+     "title": "GUANTES GUERRERO INITIAL NG",
+     "brand": "ho soccer",
+     "price": 49999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $8334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/guantes-guerrero-initial-ng-ho-soccer-767880/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a7c193fc7ef2-767880-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a7c193fc7ef2-767880-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a7c1941d2f63-767880-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a7c1943edf82-767880-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a7c1945dcd9e-767880-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6a7c193fc7ef2-767880-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a7c1941d2f63-767880-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a7c1943edf82-767880-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a7c1945dcd9e-767880-80x80.jpg"
+     ],
+     "brandLogo": null
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "767623",
+     "sku": "KX7684",
+     "title": "PANTALON BOCA JUNIORS ANIVERSARIO BICAMPEON AMERICA",
+     "brand": "adidas",
+     "price": 159999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $26667",
+     "freeShipping": true,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/pantalon-boca-juniors-aniversario-bicampeon-america-adidas-767623/",
+     "image": "https://www.digitalsport.com.ar/files/products/6a727f8b8f662-767623-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6a727f8b8f662-767623-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a727f8dc0d84-767623-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a727f90456f3-767623-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a727f9300c38-767623-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6a727f8b8f662-767623-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a727f8dc0d84-767623-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a727f90456f3-767623-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6a727f9300c38-767623-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/16124100.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773837",
+     "sku": "U01FB002391",
+     "title": "BOTINES CAMPO ON",
+     "brand": "umbro",
+     "price": 55999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $9334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-campo-on-umbro-773837/",
+     "image": "https://www.digitalsport.com.ar/files/products/6adfec29780b0-773837-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6adfec29780b0-773837-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfec2a75847-773837-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfec2b5ff01-773837-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfec2c47afd-773837-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6adfec29780b0-773837-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfec2a75847-773837-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfec2b5ff01-773837-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfec2c47afd-773837-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/2123641293.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773836",
+     "sku": "A37210492",
+     "title": "CAMISETA RACING AWAY",
+     "brand": "nike",
+     "price": 149999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $25000",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/camiseta-racing-away-nike-773836/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ae1e4eb71b76-773836-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ae1e4eb71b76-773836-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae1e4ed78e65-773836-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae1e4ef376fb-773836-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae1e4f09ace1-773836-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ae1e4eb71b76-773836-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae1e4ed78e65-773836-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae1e4ef376fb-773836-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ae1e4f09ace1-773836-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/271410344.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773796",
+     "sku": "DFAJLU008RWB",
+     "title": "CANILLERAS PRIME 3.0",
+     "brand": "DRIBBLING",
+     "price": 9999,
+     "oldPrice": 12000,
+     "discount": "-17%",
+     "dues": "6 CUOTAS DE $1667",
+     "freeShipping": false,
+     "tags": [
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/canilleras-prime-30-dribbling-773796/",
+     "image": "https://www.digitalsport.com.ar/files/products/6adfe9362beee-773796-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6adfe9362beee-773796-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfe937d56c8-773796-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6adfe9362beee-773796-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfe937d56c8-773796-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/221567637.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773793",
+     "sku": "EZ84/1",
+     "title": "PACK X 12 PICO ROSCA INFLADOR",
+     "brand": "ez life",
+     "price": 8999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $1500",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/pack-x-12-pico-rosca-inflador-ez-life-773793/",
+     "image": "https://www.digitalsport.com.ar/files/products/6b16edb50b489-773793-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6b16edb50b489-773793-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b16edb2f324a-773793-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b16edb406e37-773793-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6b16edb50b489-773793-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b16edb2f324a-773793-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6b16edb406e37-773793-80x80.jpg"
+     ],
+     "brandLogo": null
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773792",
+     "sku": "EZ34",
+     "title": "SILBATO ELECTRONICO",
+     "brand": "ez life",
+     "price": 82999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $13834",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/silbato-electronico-ez-life-773792/",
+     "image": "https://www.digitalsport.com.ar/files/products/6adfe96ee786e-773792-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6adfe96ee786e-773792-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfe970b50b2-773792-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfe9725d09a-773792-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfe973e54d9-773792-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6adfe96ee786e-773792-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfe970b50b2-773792-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfe9725d09a-773792-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6adfe973e54d9-773792-80x80.jpg"
+     ],
+     "brandLogo": null
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773764",
+     "sku": "U01FB00327119",
+     "title": "BOTINES CLASS FOOTBALLER",
+     "brand": "umbro",
+     "price": 54999,
+     "oldPrice": 65000,
+     "discount": "-15%",
+     "dues": "6 CUOTAS DE $9167",
+     "freeShipping": false,
+     "tags": [
+      "Oferta"
+     ],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-class-footballer-umbro-773764/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad8022080ae4-773764-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad8022080ae4-773764-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad80221933ba-773764-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad80222a3b7c-773764-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad80223ad252-773764-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ad8022080ae4-773764-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad80221933ba-773764-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad80222a3b7c-773764-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad80223ad252-773764-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/2123641293.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773695",
+     "sku": "13101201",
+     "title": "BOTINES DEBUT",
+     "brand": "munich",
+     "price": 129999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $21667",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-debut-munich-773695/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad1055144ab0-773695-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad1055144ab0-773695-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1054f5c892-773695-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad105534bfb0-773695-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad105553ee66-773695-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ad1055144ab0-773695-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1054f5c892-773695-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad105534bfb0-773695-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad105553ee66-773695-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/348472169.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773694",
+     "sku": "13101246",
+     "title": "BOTINES DEBUT",
+     "brand": "munich",
+     "price": 115000,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $19167",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-debut-munich-773694/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad1057af087b-773694-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad1057af087b-773694-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad10578eaeaa-773694-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1057cd5bf8-773694-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1057ed0c5b-773694-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ad1057af087b-773694-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad10578eaeaa-773694-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1057cd5bf8-773694-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1057ed0c5b-773694-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/348472169.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773693",
+     "sku": "13101216",
+     "title": "BOTINES DEBUT",
+     "brand": "munich",
+     "price": 129999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $21667",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-debut-munich-773693/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad1056d37a27-773693-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad1056d37a27-773693-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1056b3e8e6-773693-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1056f3dcac-773693-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad10571334db-773693-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ad1056d37a27-773693-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1056b3e8e6-773693-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1056f3dcac-773693-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad10571334db-773693-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/348472169.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773692",
+     "sku": "13101202",
+     "title": "BOTINES DEBUT",
+     "brand": "munich",
+     "price": 129999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $21667",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-debut-munich-773692/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad1055f172cd-773692-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad1055f172cd-773692-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1055d1dd0a-773692-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad10561109ea-773692-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad105631d71d-773692-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ad1055f172cd-773692-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad1055d1dd0a-773692-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad10561109ea-773692-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad105631d71d-773692-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/348472169.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773689",
+     "sku": "13100216",
+     "title": "BOTINES ONE",
+     "brand": "munich",
+     "price": 139999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $23334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-one-munich-773689/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad104e8991fb-773689-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad104e8991fb-773689-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104e6baa1a-773689-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104ea87fc3-773689-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104ec4a15a-773689-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ad104e8991fb-773689-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104e6baa1a-773689-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104ea87fc3-773689-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104ec4a15a-773689-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/348472169.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773688",
+     "sku": "13100201",
+     "title": "BOTINES ONE",
+     "brand": "munich",
+     "price": 139999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $23334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-one-munich-773688/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad104ce2f130-773688-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad104ce2f130-773688-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104cbeee5a-773688-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104d06bb3f-773688-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104d236494-773688-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ad104ce2f130-773688-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104cbeee5a-773688-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104d06bb3f-773688-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104d236494-773688-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/348472169.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773687",
+     "sku": "13100202",
+     "title": "BOTINES ONE",
+     "brand": "munich",
+     "price": 139999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $23334",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-one-munich-773687/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad104dbbcceb-773687-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad104dbbcceb-773687-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104d9d14ae-773687-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104dd8eb75-773687-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104df7cc10-773687-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ad104dbbcceb-773687-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104d9d14ae-773687-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104dd8eb75-773687-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104df7cc10-773687-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/348472169.png"
+    },
+    {
+     "seenAt": "2026-12-10T18:02:32.994Z",
+     "id": "773686",
+     "sku": "13100802",
+     "title": "BOTINES RONDITO",
+     "brand": "munich",
+     "price": 134999,
+     "oldPrice": null,
+     "discount": null,
+     "dues": "6 CUOTAS DE $22500",
+     "freeShipping": false,
+     "tags": [],
+     "href": "https://www.digitalsport.com.ar/sport78/prod/botines-rondito-munich-773686/",
+     "image": "https://www.digitalsport.com.ar/files/products/6ad104f5d4e1e-773686-280x280.jpg",
+     "images": [
+      "https://www.digitalsport.com.ar/files/products/6ad104f5d4e1e-773686-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104f4108d1-773686-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104f78637a-773686-280x280.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104f9463ca-773686-280x280.jpg"
+     ],
+     "thumbs": [
+      "https://www.digitalsport.com.ar/files/products/6ad104f5d4e1e-773686-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104f4108d1-773686-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104f78637a-773686-80x80.jpg",
+      "https://www.digitalsport.com.ar/files/products/6ad104f9463ca-773686-80x80.jpg"
+     ],
+     "brandLogo": "https://www.digitalsport.com.ar/files/brands/348472169.png"
+    }
+   ]
+  },
+  {
+   "type": "banners",
+   "id": "w_1008-832",
+   "layout": "carousel",
+   "banners": [
+    {
+     "href": "https://www.digitalsport.com.ar/tienda-futbol-78/news/que-significan-las-siglas-en-los-botines-de-futbol-881/",
+     "image": "https://www.digitalsport.com.ar/files/banners/bd01f545a556cd6037642f6ab511ae93.jpg",
+     "mobile": null,
+     "alt": "BOTINES S78W"
+    },
+    {
+     "href": "https://www.digitalsport.com.ar/sport78/news/distintos-tipos-de-pisada-en-calzados-de-running-882/",
+     "image": "https://www.digitalsport.com.ar/files/banners/3df7b2f7ed10f1dc3e914f3cab04107e.jpg",
+     "mobile": null,
+     "alt": "RUNNING PISADA S78W"
+    }
+   ]
+  },
+  {
+   "type": "banners",
+   "id": "w_1007-797",
+   "layout": "grid",
+   "banners": [
+    {
+     "href": "http://www.athletescard.com.ar/",
+     "image": "https://www.digitalsport.com.ar/files/banners/757da06c5d3f4b220b6eba48f46026b5.jpg",
+     "mobile": null,
+     "alt": "SPORT 78 WEB ATH"
+    }
+   ]
+  }
+ ]
+}
