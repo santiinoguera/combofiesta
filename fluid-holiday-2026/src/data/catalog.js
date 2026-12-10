@@ -108,7 +108,7 @@ function toProduct(p, group) {
 const productSections = home.sections.filter((s) => s.type === 'products');
 export const featured = (productSections[0]?.products ?? []).map((p) => toProduct(p, 'featured'));
 export const apparel = (productSections[1]?.products ?? []).map((p) => toProduct(p, 'apparel'));
-export const products = [...featured, ...apparel];
+export const products = [...new Map([...featured, ...apparel].map((p) => [p.id, p])).values()];
 
 const byId = new Map(products.map((p) => [p.id, p]));
 /**

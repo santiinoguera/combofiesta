@@ -1,32 +1,275 @@
 ---
+/**
+ * Kingu — "Studios zine". Fanzine callejero gótico: negro, papel y rojo,
+ * letra gótica, grano, cinta, polaroids que se arrastran y stickers.
+ * Precios, cuotas, precio con transferencia, fotos y links salen sin
+ * cambios de kingu.com.ar (Tiendanube).
+ */
 import Base from '../layouts/Base.astro';
-import TopBar from '../components/TopBar.astro';
-import Header from '../components/Header.astro';
-import Hero from '../components/Hero.astro';
-import Marquee from '../components/Marquee.astro';
-import ChristmasSelection from '../components/ChristmasSelection.astro';
-import GiftBanner from '../components/GiftBanner.astro';
-import Categories from '../components/Categories.astro';
-import Catalog from '../components/Catalog.astro';
-import Campaigns from '../components/Campaigns.astro';
-import Footer from '../components/Footer.astro';
-import BrandLogos from '../components/BrandLogos.astro';
-import Community from '../components/Community.astro';
-import { brand } from '../data/catalog.js';
+import {
+  heroProducts, christmasSelection, categories, campaigns, community, video, brandLogos,
+  products, FILTERS, adbar, menuItems, footerColumns, pages, info, logo, STORE_URL, brand, listTitles,
+} from '../data/catalog.js';
+
+const [cover, ...looks] = campaigns;
+const counts = Object.fromEntries(FILTERS.map((f) => [f.id,
+  f.id === 'all' ? products.length : f.id === 'sale' ? products.filter((p) => p.onSale).length : products.filter((p) => p.category === f.id).length]));
+const filters = FILTERS.filter((f) => counts[f.id] > 0);
+const cleanList = (t) => t.replace(/[^\p{L}\p{N}\s]/gu, '').trim();
+const tape = [...adbar, 'Edición Navidad 2026', ...listTitles.map(cleanList)];
+// posiciones "tiradas" sobre la mesa para las polaroids (escritorio)
+const spots = [
+  [2, 4, -7], [26, 0, 4], [50, 6, -3], [74, 1, 6],
+  [8, 52, 5], [32, 48, -5], [56, 54, 3], [78, 50, -8], [42, 26, 9],
+];
+const pad = (n) => String(n + 1).padStart(2, '0');
 ---
 <Base>
-  <TopBar />
-  <Header />
+  <header class="mast" data-nav>
+    <a href="/" class="mast__logo" aria-label="Kingu, inicio"><img src={logo} alt="Kingu" height="30" data-optional /><span>Kingu</span></a>
+    <nav class="mast__nav" aria-label="Principal">
+      <a href="#lista">Lista de regalos</a>
+      <a href="#secciones">Secciones</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#ustedes">Ustedes</a>
+    </nav>
+    <a class="mast__shop" href={STORE_URL}>Tienda ↗</a>
+  </header>
+
   <main id="main">
-    <Hero />
-    <Marquee variant="chrome" items={brand.marquee} speed="40s" />
-    <Campaigns />
-    <ChristmasSelection />
-    <GiftBanner />
-    <Categories />
-    <BrandLogos />
-    <Catalog />
-    <Community />
+    <!-- ============ TAPA ============ -->
+    <section class="cover" aria-labelledby="hero-title">
+      <figure class="cover__photo" data-media>
+        <picture>
+          {cover?.mobile && <source media="(max-width: 699px)" srcset={cover.mobile} />}
+          <img src={cover?.image} alt="Campaña Summer 2026 de Kingu Studios" fetchpriority="high" data-parallax />
+        </picture>
+      </figure>
+      <div class="cover__meta">
+        <span>N°26</span>
+        <span>Edición Navidad</span>
+        <span>Rosario · AR</span>
+      </div>
+      <h1 id="hero-title" class="cover__title">
+        <span class="cover__mark" data-anim="mark">Kingu</span>
+        <span class="cover__sub" data-scramble="Regalá el verano.">Regalá el verano.</span>
+      </h1>
+      <p class="sticker sticker--red cover__sticker" data-anim="sticker">Navidad<br/>2026</p>
+      <p class="sticker sticker--paper cover__est">{brand.tagline}</p>
+      <div class="cover__foot">
+        <p class="cover__lede">{brand.lede}</p>
+        <a class="btn btn--red" href="#lista">Ver la lista ↓</a>
+      </div>
+      <ul class="cover__prints" aria-label="Destacados de tapa">
+        {heroProducts.map((p, i) => (
+          <li class="print" style={`--r:${[-6, 4, -2][i]}deg`} data-anim="print">
+            <a href={p.href} data-cursor-label="Comprar">
+              <span class="print__img" data-media><img src={p.image} alt={`${p.typeLabel} ${p.name}`} loading="eager" /></span>
+              <span class="print__name">{p.typeLabel} {p.name}</span>
+              <span class="print__price">{p.priceLabel}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- ============ CINTAS ============ -->
+    <div class="tapes" aria-label="Avisos de la tienda">
+      <div class="tape tape--red"><div class="tape__track" data-marquee>
+        {[0, 1].map((k) => <span aria-hidden={k ? 'true' : undefined}>{tape.map((t) => <b>{t} ✶ </b>)}</span>)}
+      </div></div>
+      <div class="tape tape--paper" aria-hidden="true"><div class="tape__track" data-marquee data-reverse>
+        {[0, 1].map(() => <span>{tape.map((t) => <b>{t} ✶ </b>)}</span>)}
+      </div></div>
+    </div>
+
+    <!-- ============ LISTA DE REGALOS: polaroids ============ -->
+    <section class="wish" id="lista" aria-labelledby="wish-title">
+      <header class="zhead">
+        <p class="zhead__kicker">01 / La lista</p>
+        <h2 id="wish-title" class="zhead__title">Lista de <em>regalos</em></h2>
+        <p class="zhead__text">{brand.xmasIntro} <span class="only-fine">Arrastrá las fotos para desordenar la mesa.</span><span class="only-touch">Deslizá para ver todas.</span></p>
+      </header>
+      <ol class="table" data-table>
+        {christmasSelection.map((p, i) => (
+          <li class="pola" style={`--x:${spots[i % spots.length][0]}%;--y:${spots[i % spots.length][1]}%;--r:${spots[i % spots.length][2]}deg`} data-pola data-card>
+            <span class="pola__tape" aria-hidden="true"></span>
+            <a class="pola__img" href={p.href} data-media tabindex="-1" aria-hidden="true">
+              <img src={p.image} alt="" loading="lazy" draggable="false" data-main-img />
+              {p.hoverImage && <img class="pola__alt" src={p.hoverImage} alt="" loading="lazy" draggable="false" data-optional />}
+            </a>
+            <div class="pola__body">
+              <p class="pola__n">N°{pad(i)} · {p.typeLabel}</p>
+              <h3 class="pola__name"><a href={p.href}>{p.name}</a></h3>
+              <p class="pola__price">
+                {p.priceLabel}
+                {p.oldPriceLabel && <s>{p.oldPriceLabel}</s>}
+              </p>
+              {p.duesLabel && <p class="pola__fine">{p.duesLabel}</p>}
+              {p.transferLabel && <p class="pola__fine pola__fine--red">{p.transferLabel}</p>}
+              <a class="pola__buy" href={p.href}>Comprar ↗</a>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <!-- ============ CAMPAÑA: tira de contactos ============ -->
+    {looks.length > 0 && (
+      <section class="contact" aria-labelledby="contact-title">
+        <header class="zhead zhead--light">
+          <p class="zhead__kicker">02 / Hoja de contactos</p>
+          <h2 id="contact-title" class="zhead__title">Summer <em>2026</em></h2>
+          <p class="zhead__text">Las fotos de campaña de la home de Kingu. <span class="only-fine">Agarrá la tira y arrastrala.</span></p>
+        </header>
+        <div class="contact__viewport" data-strip-viewport>
+          <ul class="contact__strip" data-strip data-cursor-label="Arrastrá">
+            {looks.map((b, i) => (
+              <li class="frame" data-media>
+                <img src={b.image} alt={`Foto de campaña Kingu ${i + 1}`} loading="lazy" draggable="false" />
+                <span class="frame__n">{pad(i)}A</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    <!-- ============ SECCIONES: afiches ============ -->
+    <section class="posters" id="secciones" aria-labelledby="posters-title">
+      <header class="zhead">
+        <p class="zhead__kicker">03 / Secciones</p>
+        <h2 id="posters-title" class="zhead__title">Elegí tu <em>sección</em></h2>
+      </header>
+      <ul class="posters__row">
+        {categories.map((c) => (
+          <li class="poster">
+            <a href={c.href} data-media data-cursor-label="Entrar">
+              <img src={c.image} alt="" loading="lazy" />
+              <span class="poster__n">{c.index}</span>
+              <span class="poster__label">{c.label}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <nav class="ransom" aria-label="Todas las categorías de la tienda">
+        {menuItems.filter((m) => !m.href.startsWith('#')).map((m, i) => (
+          <a href={m.href} class={`ransom__w ransom__w--${i % 5}`}>{m.label}</a>
+        ))}
+      </nav>
+    </section>
+
+    <!-- ============ CATÁLOGO ============ -->
+    <section class="cat" id="catalogo" aria-labelledby="cat-title" data-catalog>
+      <header class="zhead">
+        <p class="zhead__kicker">04 / Catálogo</p>
+        <h2 id="cat-title" class="zhead__title">Todo lo <em>nuevo</em></h2>
+        <p class="zhead__text">{listTitles.map(cleanList).join(' + ')}: {products.length} productos de la home de Kingu.</p>
+      </header>
+      <div class="cat__tools">
+        <div class="chips" role="group" aria-label="Filtrar">
+          {filters.map((f, i) => (
+            <button type="button" class="chip" data-filter={f.id} aria-pressed={i === 0 ? 'true' : 'false'}>{f.label}<sup>{counts[f.id]}</sup></button>
+          ))}
+        </div>
+        <label class="sort">Orden
+          <select data-sort>
+            <option value="featured">Destacados</option>
+            <option value="asc">Menor precio</option>
+            <option value="desc">Mayor precio</option>
+          </select>
+        </label>
+      </div>
+      <p class="sr-only" aria-live="polite" data-status></p>
+      <ul class="grid" data-grid>
+        {products.map((p, i) => (
+          <li class="zc" data-card data-category={p.category} data-price={p.price} data-sale={p.onSale ? '1' : '0'} style={`--r:${[-1.2, 0.8, -0.4, 1.4][i % 4]}deg`} data-reveal>
+            <a class="zc__img" href={p.href} data-media tabindex="-1" aria-hidden="true" data-cursor-label="Ver">
+              <img src={p.image} alt="" loading="lazy" data-main-img />
+              {p.hoverImage && <img class="zc__alt" src={p.hoverImage} alt="" loading="lazy" data-optional />}
+              {p.discount && <span class="zc__off">{p.discount}</span>}
+              {p.badges.map((t) => <span class="zc__tag">{t}</span>)}
+            </a>
+            <div class="zc__body">
+              <p class="zc__type">{p.typeLabel}</p>
+              <h3 class="zc__name"><a href={p.href}>{p.name}</a></h3>
+              <p class="zc__price">{p.priceLabel}{p.oldPriceLabel && <s>{p.oldPriceLabel}</s>}</p>
+              {p.duesLabel && <p class="zc__fine">{p.duesLabel}</p>}
+              {p.transferLabel && <p class="zc__fine zc__fine--red">{p.transferLabel}</p>}
+            </div>
+          </li>
+        ))}
+      </ul>
+      <p class="cat__empty" hidden data-empty>No hay productos con ese filtro.</p>
+      <div class="cat__more">
+        <button type="button" class="btn btn--paper" data-more>Ver más</button>
+        <a class="btn btn--red" href={STORE_URL}>Toda la tienda ↗</a>
+      </div>
+    </section>
+
+    <!-- ============ USTEDES ============ -->
+    {(community.banners.length > 0 || video) && (
+      <section class="crew" id="ustedes" aria-labelledby="crew-title">
+        <header class="zhead zhead--light">
+          <p class="zhead__kicker">05 / {community.title}</p>
+          <h2 id="crew-title" class="zhead__title zhead__title--huge">{community.title.toLowerCase()}</h2>
+          <p class="zhead__text">Fotos y video publicados en la home de Kingu.</p>
+        </header>
+        {video && (
+          <div class="crew__video">
+            <button type="button" class="crew__play" data-yt={video} aria-label="Reproducir el video de Kingu" data-cursor-label="Play">
+              <img src={`https://img.youtube.com/vi/${video}/hqdefault.jpg`} alt="" loading="lazy" data-optional />
+              <span class="crew__btn" aria-hidden="true">▶ Play</span>
+            </button>
+          </div>
+        )}
+        <ul class="crew__wall">
+          {community.banners.map((b, i) => (
+            <li class="snap" style={`--r:${[-3, 2, -1, 4, -4, 1, 3, -2][i % 8]}deg`} data-media data-reveal>
+              <span class="snap__tape" aria-hidden="true"></span>
+              <img src={b.image} alt={`Comunidad Kingu ${i + 1}`} loading="lazy" />
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <!-- ============ MEDIOS DE PAGO ============ -->
+    {brandLogos.length > 0 && (
+      <section class="pay" aria-label="Medios de pago">
+        <p class="pay__title">Medios de pago</p>
+        <ul>
+          {brandLogos.map((l) => <li><img src={l.src} alt={l.name} loading="lazy" data-optional /></li>)}
+        </ul>
+      </section>
+    )}
   </main>
-  <Footer />
+
+  <footer class="back">
+    <p class="back__mark" aria-hidden="true">Kingu</p>
+    <div class="back__cols">
+      {footerColumns.map((col) => (
+        <div>
+          <h2>{col.title}</h2>
+          {col.items.map((it) => <a href={it.href}>{it.text}</a>)}
+        </div>
+      ))}
+      <div>
+        <h2>Seguinos</h2>
+        {info.instagram && <a href={info.instagram} rel="noopener" target="_blank">Instagram ↗</a>}
+        {info.tiktok && <a href={info.tiktok} rel="noopener" target="_blank">TikTok ↗</a>}
+      </div>
+    </div>
+    <div class="back__legal">
+      <span>{brand.legal}</span>
+      {pages.consumer && <a href={pages.consumer} rel="noopener" target="_blank">Defensa de las y los consumidores</a>}
+    </div>
+  </footer>
+
+  <nav class="dock" aria-label="Accesos rápidos" data-dock>
+    <a href="#lista">Regalos</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href={STORE_URL}>Tienda ↗</a>
+  </nav>
+  <div class="cursor" aria-hidden="true" data-cursor><span data-cursor-text></span></div>
 </Base>

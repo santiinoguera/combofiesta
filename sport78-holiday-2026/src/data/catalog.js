@@ -199,3 +199,15 @@ export const campaigns = allBanners.filter((b) => !categories.some((c) => c.href
 export const brandLogos = [...new Map(products.filter((p) => p.brandLogo).map((p) => [p.brandLogo, { src: p.brandLogo, name: p.brandName }])).values()];
 
 export const syncedAt = home.syncedAt;
+
+/* ---------- Matchday ---------- */
+
+/** Formación titular 4-3-3: la selección navideña completada a 11 con productos publicados. */
+const POSITIONS = ['Arquero', 'Defensor', 'Defensor', 'Defensor', 'Defensor', 'Mediocampista', 'Mediocampista', 'Mediocampista', 'Delantero', 'Delantero', 'Delantero'];
+export const lineup = pickIds(
+  ['728113', '531547', '698829', '767880', '773796', '754221', '729948', '722137', '719185', '778993', '773836'],
+  products,
+).map((p, i) => ({ ...p, number: i + 1, position: POSITIONS[i] }));
+
+/** Ofertas reales (precio anterior publicado) para el zócalo "en vivo". */
+export const liveOffers = products.filter((p) => p.oldPrice);

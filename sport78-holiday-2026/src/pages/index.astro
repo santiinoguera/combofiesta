@@ -1,30 +1,290 @@
 ---
+/**
+ * Sport 78 — "Matchday". Estadio de noche, reflectores, césped y marcador LED.
+ * La selección navideña es una formación titular 4-3-3 y cada producto es una
+ * figurita. Todo dato comercial (precios, cuotas, envíos, links) viene sin
+ * cambios de la tienda real.
+ */
 import Base from '../layouts/Base.astro';
-import TopBar from '../components/TopBar.astro';
-import Header from '../components/Header.astro';
-import Hero from '../components/Hero.astro';
-import Marquee from '../components/Marquee.astro';
-import ChristmasSelection from '../components/ChristmasSelection.astro';
-import GiftBanner from '../components/GiftBanner.astro';
-import Categories from '../components/Categories.astro';
-import Catalog from '../components/Catalog.astro';
-import Campaigns from '../components/Campaigns.astro';
-import Footer from '../components/Footer.astro';
-import BrandLogos from '../components/BrandLogos.astro';
-import { brand } from '../data/catalog.js';
+import Figurita from '../components/Figurita.astro';
+import {
+  heroProducts, lineup, liveOffers, budgets, categories, campaigns, brandLogos,
+  products, FILTERS, pages, info, logo, STORE_URL, brand,
+} from '../data/catalog.js';
+
+const [hero] = heroProducts;
+const heroData = heroProducts.map((p) => ({
+  name: `${p.typeLabel} ${p.name}`, brand: p.brandName, price: p.priceLabel,
+  dues: p.duesLabel, ship: p.freeShipping, image: p.image, href: p.href,
+}));
+const lineupData = lineup.map((p) => ({
+  number: p.number, position: p.position, name: `${p.typeLabel} ${p.name}`, brand: p.brandName,
+  price: p.priceLabel, old: p.oldPriceLabel, off: p.discount, dues: p.duesLabel, ship: p.freeShipping,
+  image: p.image, href: p.href, logo: p.brandLogo,
+}));
+const [star] = lineup.slice(-2);
+const counts = Object.fromEntries(FILTERS.map((f) => [f.id,
+  f.id === 'all' ? products.length : f.id === 'sale' ? products.filter((p) => p.onSale).length : products.filter((p) => p.category === f.id).length]));
+const filters = FILTERS.filter((f) => counts[f.id] > 0);
+const leagues = ['Ascenso', 'Primera', 'Champions'];
+const tel = info.phone.replace(/\D/g, '');
+const cap = (s) => s.toLowerCase().replace(/^\w/, (c) => c.toUpperCase());
+const strip = (alt) => (alt ?? '').replace(brand.campaignStrip, ' ').replace(/\s+/g, ' ').trim();
+const ticker = [
+  ...liveOffers.map((p) => ({ text: `${p.typeLabel} ${p.name} · ${p.priceLabel} · antes ${p.oldPriceLabel}${p.discount ? ` (${p.discount})` : ''}`, href: p.href, hot: true })),
+  { text: 'Medios de pago', href: pages.payments },
+  { text: 'Promociones bancarias', href: pages.bankPromos },
+  { text: 'Costos de envío', href: pages.shipping },
+  { text: `Atención ${info.phone} · ${info.scheduleDays} ${info.scheduleHours}`.toLowerCase(), href: `tel:${tel}` },
+];
 ---
 <Base>
-  <TopBar />
-  <Header />
+  <header class="top" data-nav>
+    <a href="/" class="top__logo" aria-label="Sport 78, inicio"><img src={logo} alt="Sport 78" height="26" data-optional /><span>SPORT 78</span></a>
+    <nav class="top__nav" aria-label="Principal">
+      <a href="#formacion">Formación</a>
+      <a href="#album">Disciplinas</a>
+      <a href="#mercado">Mercado</a>
+    </nav>
+    <a class="top__shop" href={STORE_URL}>Tienda <span aria-hidden="true">→</span></a>
+  </header>
+
   <main id="main">
-    <Hero />
-    <Marquee variant="chrome" items={brand.marquee} speed="40s" />
-    <Campaigns />
-    <ChristmasSelection />
-    <GiftBanner />
-    <Categories />
-    <BrandLogos />
-    <Catalog />
+    <!-- ============ HERO: el estadio ============ -->
+    <section class="stadium" aria-labelledby="hero-title">
+      <div class="stadium__lights" aria-hidden="true"><i></i><i></i></div>
+      <div class="stadium__crowd" aria-hidden="true"></div>
+
+      <div class="board" data-board>
+        <div class="board__row">
+          <span class="board__team">SPORT 78</span>
+          <span class="board__vs">VS</span>
+          <span class="board__team">NAVIDAD</span>
+        </div>
+        <div class="board__clock" aria-live="off">
+          <span class="board__tag">Faltan</span>
+          <span data-countdown aria-label="Tiempo que falta para Navidad">--D --:--:--</span>
+        </div>
+        <p class="board__msg"><span data-board-msg>EDICIÓN NAVIDAD 2026</span></p>
+      </div>
+
+      <h1 class="stadium__title" id="hero-title">
+        <span class="line" data-split>Salí a la cancha</span>
+        <span class="line line--stroke" data-split>esta Navidad</span>
+      </h1>
+
+      <div class="stadium__play">
+        <figure class="star" data-star>
+          <img src={hero.image} alt={`${hero.typeLabel} ${hero.name} de ${hero.brandName}`} width="280" height="280" fetchpriority="high" decoding="async" data-hero-img />
+        </figure>
+        <div class="mvp" aria-live="polite">
+          <p class="mvp__tag">Jugador del partido</p>
+          <p class="mvp__brand" data-spot-brand>{hero.brandName}</p>
+          <p class="mvp__name" data-spot-name>{hero.typeLabel} {hero.name}</p>
+          <p class="mvp__price" data-spot-price>{hero.priceLabel}</p>
+          <p class="mvp__dues" data-spot-dues>{hero.duesLabel}{hero.freeShipping ? ' · Envío gratis' : ''}</p>
+          <div class="mvp__row">
+            <a class="btn btn--orange" href={hero.href} data-spot-link>Comprar →</a>
+            <div class="subs" role="group" aria-label="Elegir producto destacado">
+              {heroProducts.map((p, i) => (
+                <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-hero-pick={i} aria-label={`${p.typeLabel} ${p.name}`}>
+                  <img src={p.gallery[0]?.thumb ?? p.image} alt="" width="44" height="44" loading="lazy" data-optional />
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="stadium__lede">{brand.lede}</p>
+      <div class="pitch-floor" aria-hidden="true"></div>
+      <script type="application/json" id="hero-data" set:html={JSON.stringify(heroData)}></script>
+    </section>
+
+    <!-- zócalo de transmisión con ofertas reales -->
+    <div class="lower" role="region" aria-label="Ofertas e información comercial">
+      <span class="lower__live">En vivo</span>
+      <div class="lower__view">
+        <div class="lower__track">
+          {[0, 1].map((n) => (
+            <div class="lower__group" aria-hidden={n === 1 ? 'true' : undefined}>
+              {ticker.map((t) => <a href={t.href} class:list={{ hot: t.hot }} tabindex={n ? -1 : undefined}>{t.text}</a>)}
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ FORMACIÓN TITULAR ============ -->
+    <section class="lineup" id="formacion" aria-labelledby="lineup-title">
+      <header class="sec-head">
+        <p class="kicker">01 · La selección navideña</p>
+        <h2 class="sec-title" id="lineup-title" data-reveal>Formación <span class="o">titular</span></h2>
+        <p class="sec-intro">{brand.xmasIntro} Tocá cada jugador para ver su ficha.</p>
+      </header>
+      <div class="lineup__grid">
+        <div class="pitch" role="group" aria-label="Formación 4-3-3 de regalos">
+          <div class="pitch__lines" aria-hidden="true"><i class="mid"></i><i class="circle"></i><i class="box a"></i><i class="box b"></i><i class="spot"></i></div>
+          {lineup.map((p, i) => (
+            <button type="button" class="player" style={`--i:${i}`} data-player={i} aria-pressed={p.number === star.number ? 'true' : 'false'} aria-controls="ficha" aria-label={`${p.number}, ${p.position}: ${p.typeLabel} ${p.name}, ${p.priceLabel}`}>
+              <span class="player__photo"><img src={p.image} alt="" width="80" height="80" loading="lazy" decoding="async" data-optional /></span>
+              <span class="player__num">{p.number}</span>
+              <span class="player__name">{p.name}</span>
+            </button>
+          ))}
+        </div>
+        <aside class="ficha" id="ficha" aria-live="polite" data-ficha>
+          <p class="ficha__pos"><span data-f-num>{star.number}</span> · <span data-f-pos>{star.position}</span></p>
+          <div class="ficha__media" data-media><img src={star.image} alt="" width="280" height="280" data-f-img /></div>
+          <p class="ficha__brand" data-f-brand>{star.brandName}</p>
+          <p class="ficha__name" data-f-name>{star.typeLabel} {star.name}</p>
+          <p class="ficha__price"><span data-f-price>{star.priceLabel}</span> <s data-f-old>{star.oldPriceLabel ?? ''}</s></p>
+          <p class="ficha__dues" data-f-dues>{star.duesLabel}{star.freeShipping ? ' · Envío gratis' : ''}</p>
+          <a class="btn btn--orange" href={star.href} data-f-link>Fichar · Comprar →</a>
+        </aside>
+      </div>
+      <script type="application/json" id="lineup-data" set:html={JSON.stringify(lineupData)}></script>
+    </section>
+
+    <!-- ============ JUMBOTRON: campañas reales ============ -->
+    {campaigns.length > 0 && (
+      <section class="jumbo" aria-labelledby="jumbo-title">
+        <header class="sec-head">
+          <p class="kicker">02 · Pantalla gigante</p>
+          <h2 class="sec-title" id="jumbo-title" data-reveal>Campañas <span class="o">y beneficios</span></h2>
+        </header>
+        <div class="jumbo__grid">
+          {campaigns.map((b, i) => (
+            <a class:list={['screen', { 'screen--wide': i === 0 }]} href={b.href} data-reveal data-media data-cursor-label="Ver">
+              <picture>
+                {b.mobile && <source media="(max-width: 951px)" srcset={b.mobile} />}
+                <img src={b.image} alt={strip(b.alt) || `Campaña ${brand.name}`} loading="lazy" decoding="async" />
+              </picture>
+              <span class="screen__label" aria-hidden="true">{strip(b.alt) || 'Sport 78'}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- ============ ÁLBUM DE DISCIPLINAS ============ -->
+    <section class="album" id="album" aria-labelledby="album-title">
+      <header class="sec-head">
+        <p class="kicker">03 · Comprá por disciplina</p>
+        <h2 class="sec-title" id="album-title" data-reveal>Álbum <span class="o">de disciplinas</span></h2>
+      </header>
+      <div class="album__grid">
+        {categories.map((c) => (
+          <a class="sticker" href={c.href} data-reveal data-media data-cursor-label="Ir">
+            <span class="sticker__num">{c.index}</span>
+            {c.image && <img src={c.image} alt="" loading="lazy" decoding="async" />}
+            <span class="sticker__name">{c.label}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <!-- ============ TABLA: regalos por presupuesto ============ -->
+    <section class="league" aria-labelledby="league-title">
+      <header class="sec-head">
+        <p class="kicker">04 · Regalos por presupuesto</p>
+        <h2 class="sec-title" id="league-title" data-reveal>Elegí <span class="o">tu liga</span></h2>
+      </header>
+      <div class="table" role="tablist" aria-label="Presupuesto">
+        {budgets.map((b, i) => (
+          <button class="row" role="tab" id={`tab-${b.id}`} aria-controls={`panel-${b.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>
+            <span class="row__pos">{i + 1}</span>
+            <span class="row__league">{leagues[i]}</span>
+            <span class="row__range">{b.label}</span>
+            <span class="row__pts">{b.items.length} <small>productos</small></span>
+          </button>
+        ))}
+      </div>
+      {budgets.map((b, i) => (
+        <div class="rail" role="tabpanel" id={`panel-${b.id}`} aria-labelledby={`tab-${b.id}`} hidden={i !== 0} tabindex="0">
+          {b.items.map((p) => <Figurita product={p} headingLevel={4} />)}
+        </div>
+      ))}
+    </section>
+
+    {brandLogos.length > 0 && (
+      <section class="sponsors" aria-label="Marcas">
+        <div class="sponsors__track">
+          {[0, 1].map((n) => (
+            <ul aria-hidden={n === 1 ? 'true' : undefined}>
+              {brandLogos.map((b) => <li title={b.name}><img src={b.src} alt={n === 0 ? b.name : ''} loading="lazy" decoding="async" data-optional /></li>)}
+            </ul>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- ============ MERCADO DE PASES: catálogo ============ -->
+    <section class="market" id="mercado" aria-labelledby="market-title" data-catalog>
+      <header class="sec-head sec-head--row">
+        <div>
+          <p class="kicker">05 · Destacados de la tienda</p>
+          <h2 class="sec-title" id="market-title" data-reveal>Mercado <span class="o">de pases</span></h2>
+        </div>
+        <label class="select"><span class="sr-only">Ordenar</span>
+          <select data-sort>
+            <option value="featured">Destacados</option>
+            <option value="asc">Menor precio</option>
+            <option value="desc">Mayor precio</option>
+          </select>
+        </label>
+      </header>
+      <div class="filters" role="group" aria-label="Filtrar por categoría">
+        {filters.map((f, i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-filter={f.id}>{f.label}<small>{counts[f.id]}</small></button>)}
+      </div>
+      <p class="market__status" aria-live="polite" data-status>{products.length} productos</p>
+      <div class="market__grid" data-grid>
+        {products.map((p, i) => <Figurita product={p} index={i + 1} />)}
+      </div>
+      <p class="market__empty" hidden data-empty>No hay productos en esta categoría por ahora.</p>
+      <button class="btn btn--line market__more" type="button" data-more>Ver más productos +</button>
+    </section>
   </main>
-  <Footer />
+
+  <footer class="foot">
+    <div class="foot__pitch" aria-hidden="true"></div>
+    <div class="foot__cols">
+      <div>
+        <h2>Atención</h2>
+        <a class="foot__phone" href={`tel:${tel}`}>{info.phone}</a>
+        <p>{cap(info.scheduleDays)} · {cap(info.scheduleHours)}</p>
+        <a href={pages.contact}>Contactanos</a>
+      </div>
+      <div>
+        <h2>Ayuda</h2>
+        <a href={pages.howToBuy}>¿Cómo comprar?</a>
+        <a href={pages.payments}>Medios de pago</a>
+        <a href={pages.shipping}>Costos de envío</a>
+        <a href={pages.faq}>Preguntas frecuentes</a>
+      </div>
+      <div>
+        <h2>Sport 78</h2>
+        <a href={pages.about}>Sobre nosotros</a>
+        <a href={pages.cv}>Dejanos tu CV</a>
+        <a href={STORE_URL}>Ir a la tienda</a>
+      </div>
+      <div>
+        <h2>Seguinos</h2>
+        {info.instagram && <a href={info.instagram} rel="noopener" target="_blank">Instagram →</a>}
+        {info.facebook && <a href={info.facebook} rel="noopener" target="_blank">Facebook →</a>}
+        {info.twitter && <a href={info.twitter} rel="noopener" target="_blank">X (Twitter) →</a>}
+      </div>
+    </div>
+    <p class="foot__mark" aria-hidden="true">SPORT 78</p>
+    <div class="foot__legal">
+      <span>© {new Date().getFullYear()} {brand.legal}</span>
+      {pages.afip && <a href={pages.afip} rel="noopener" target="_blank">Data fiscal</a>}
+    </div>
+  </footer>
+
+  <nav class="dock" aria-label="Accesos rápidos" data-dock>
+    <a href="#formacion">Regalos</a>
+    <a href="#mercado">Catálogo</a>
+    <a href={STORE_URL}>Tienda →</a>
+  </nav>
+  <div class="cursor" aria-hidden="true" data-cursor><span data-cursor-text></span></div>
 </Base>

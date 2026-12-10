@@ -1,0 +1,49 @@
+---
+/**
+ * Tarjeta de producto FLUID. Variante "board" (arco de tabla de surf, para la
+ * selección navideña) o "pebble" (canto rodado, para el catálogo). Precio,
+ * cuotas, etiquetas, fotos y link de compra vienen sin cambios de la tienda.
+ */
+const { product: p, variant = 'pebble', eager = false, headingLevel = 3 } = Astro.props;
+const H = `h${headingLevel}`;
+---
+<article
+  class:list={['pc', `pc--${variant}`]}
+  data-card
+  data-category={p.category}
+  data-price={p.price}
+  data-sale={p.onSale ? '1' : '0'}
+  data-tone={p.stage}
+>
+  <a class="pc__media" href={p.href} tabindex="-1" aria-hidden="true" data-media data-cursor-label="Ver" data-ripple>
+    <span class="pc__ghost">{p.brandName}</span>
+    <img class="pc__img" src={p.image} alt="" width="280" height="280" loading={eager ? 'eager' : 'lazy'} decoding="async" data-main-img />
+    {p.brandLogo && <img class="pc__logo" src={p.brandLogo} alt="" loading="lazy" decoding="async" data-optional />}
+    <span class="pc__tags">
+      {p.discount && <span class="chip chip--sale">{p.discount}</span>}
+      {p.badges.map((t) => <span class="chip">{t.toLowerCase() === 'blackfriday' ? 'Black Friday' : t.toLowerCase()}</span>)}
+    </span>
+  </a>
+  <div class="pc__body">
+    <p class="pc__type">{p.typeLabel} · {p.brandName}</p>
+    <H class="pc__name"><span class="sr-only">{p.typeLabel} </span>{p.name}</H>
+    {p.gallery.length > 1 && (
+      <div class="pc__dots" role="group" aria-label={`Fotos de ${p.name}`}>
+        {p.gallery.map((g, i) => (
+          <button type="button" class="pc__dot" aria-pressed={i === 0 ? 'true' : 'false'} aria-label={`Ver foto ${i + 1} de ${p.gallery.length}`} data-photo={g.src}>
+            <img src={g.thumb} alt="" width="40" height="40" loading="lazy" decoding="async" data-optional />
+          </button>
+        ))}
+      </div>
+    )}
+    <p class="pc__prices">
+      <span class="pc__price"><span class="sr-only">Precio: </span>{p.priceLabel}</span>
+      {p.oldPriceLabel && <s class="pc__old"><span class="sr-only">Antes: </span>{p.oldPriceLabel}</s>}
+    </p>
+    <p class="pc__meta">
+      {p.duesLabel && <span>{p.duesLabel}</span>}
+      {p.freeShipping && <span class="pc__ship">Envío gratis</span>}
+    </p>
+    <a class="pc__cta" href={p.href} aria-label={`Comprar ${p.typeLabel} ${p.name} de ${p.brandName}, ${p.priceLabel}`}>Comprar <span aria-hidden="true">↗</span></a>
+  </div>
+</article>

@@ -1,0 +1,40 @@
+---
+/**
+ * Figurita de producto Sport 78: marco de tarjeta coleccionable con brillo
+ * holográfico que sigue al puntero. Precio, cuotas, envío, fotos y link de
+ * compra vienen sin cambios de la tienda real.
+ */
+const { product: p, index = null, headingLevel = 3, eager = false } = Astro.props;
+const H = `h${headingLevel}`;
+---
+<article class="fig" data-card data-holo data-category={p.category} data-price={p.price} data-sale={p.onSale ? '1' : '0'}>
+  <div class="fig__frame">
+    <header class="fig__top">
+      {index !== null && <span class="fig__num">{String(index).padStart(2, '0')}</span>}
+      <span class="fig__type">{p.typeLabel}</span>
+      {p.brandLogo ? <img class="fig__logo" src={p.brandLogo} alt={p.brandName} loading="lazy" decoding="async" data-optional /> : <span class="fig__brand">{p.brandName}</span>}
+    </header>
+    <a class="fig__media" href={p.href} tabindex="-1" aria-hidden="true" data-media data-cursor-label="Fichar">
+      <span class="fig__ghost">{p.brandName}</span>
+      <img src={p.image} alt="" width="280" height="280" loading={eager ? 'eager' : 'lazy'} decoding="async" data-main-img />
+      {p.discount && <span class="fig__off">{p.discount}</span>}
+    </a>
+    {p.gallery.length > 1 && (
+      <div class="fig__thumbs" role="group" aria-label={`Fotos de ${p.name}`}>
+        {p.gallery.map((g, i) => (
+          <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} aria-label={`Ver foto ${i + 1} de ${p.gallery.length}`} data-photo={g.src}>
+            <img src={g.thumb} alt="" width="40" height="40" loading="lazy" decoding="async" data-optional />
+          </button>
+        ))}
+      </div>
+    )}
+    <H class="fig__name"><span class="sr-only">{p.typeLabel} </span>{p.name} <small>{p.brandName}</small></H>
+    <dl class="fig__stats">
+      <div><dt>Precio</dt><dd class="fig__price">{p.priceLabel}</dd></div>
+      {p.oldPriceLabel && <div><dt>Antes</dt><dd><s>{p.oldPriceLabel}</s></dd></div>}
+      {p.duesLabel && <div><dt>Cuotas</dt><dd>{p.duesLabel}</dd></div>}
+      {p.freeShipping && <div><dt>Envío</dt><dd class="fig__ship">Gratis</dd></div>}
+    </dl>
+    <a class="fig__cta" href={p.href} aria-label={`Comprar ${p.typeLabel} ${p.name} de ${p.brandName}, ${p.priceLabel}`}>Comprar <span aria-hidden="true">→</span></a>
+  </div>
+</article>

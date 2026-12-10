@@ -1,9 +1,8 @@
 ---
-import '@fontsource/anton/400.css';
+import '@fontsource-variable/big-shoulders-display';
+import '@fontsource-variable/doto';
 import '@fontsource-variable/inter-tight';
-import '@fontsource/jetbrains-mono/400.css';
-import '@fontsource/jetbrains-mono/500.css';
-import '../styles/global.css';
+import '../styles/matchday.css';
 import { info, SITE_URL, STORE_URL, brand } from '../data/catalog.js';
 
 const {
@@ -32,11 +31,10 @@ const jsonLd = {
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#060708" />
+    <meta name="theme-color" content="#06110b" />
     <link rel="canonical" href={SITE_URL} />
     {demo && <meta name="robots" content="noindex, nofollow" />}
     <link rel="icon" href={brand.favicon} />
-    <style is:inline set:html={`html:root{--ice:${brand.accent}}`}></style>
     {brand.imageHosts.map((h) => <link rel="preconnect" href={h} crossorigin />)}
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_AR" />

@@ -1,9 +1,9 @@
 ---
-import '@fontsource/anton/400.css';
-import '@fontsource-variable/inter-tight';
-import '@fontsource/jetbrains-mono/400.css';
-import '@fontsource/jetbrains-mono/500.css';
-import '../styles/global.css';
+import '@fontsource/pirata-one/400.css';
+import '@fontsource-variable/archivo/wdth.css';
+import '@fontsource/space-mono/400.css';
+import '@fontsource/space-mono/700.css';
+import '../styles/zine.css';
 import { info, SITE_URL, STORE_URL, brand } from '../data/catalog.js';
 
 const {
@@ -26,17 +26,16 @@ const jsonLd = {
 };
 ---
 <!doctype html>
-<html lang="es-AR" data-photos={brand.photos} data-logo={brand.logoTone}>
+<html lang="es-AR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#060708" />
+    <meta name="theme-color" content="#0a0a0a" />
     <link rel="canonical" href={SITE_URL} />
     {demo && <meta name="robots" content="noindex, nofollow" />}
     <link rel="icon" href={brand.favicon} />
-    <style is:inline set:html={`html:root{--ice:${brand.accent}}`}></style>
     {brand.imageHosts.map((h) => <link rel="preconnect" href={h} crossorigin />)}
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_AR" />

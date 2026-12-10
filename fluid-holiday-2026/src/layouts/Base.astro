@@ -1,13 +1,14 @@
 ---
-import '@fontsource/anton/400.css';
+import '@fontsource-variable/unbounded';
+import '@fontsource/instrument-serif/400.css';
+import '@fontsource/instrument-serif/400-italic.css';
 import '@fontsource-variable/inter-tight';
 import '@fontsource/jetbrains-mono/400.css';
-import '@fontsource/jetbrains-mono/500.css';
-import '../styles/global.css';
+import '../styles/fluid.css';
 import { info, SITE_URL, STORE_URL } from '../data/catalog.js';
 
 const {
-  title = 'FLUID | Skate, surf y urbano — Edición Navidad 2026',
+  title = 'FLUID | Navidad en verano — Skate, surf y urbano 2026',
   description = 'Tienda FLUID: calzado, indumentaria y accesorios para skate, surf, snowboard y longboard. Nike SB, Vans, adidas, DC Shoes, Rip Curl, Volcom y más. Regalos de Navidad 2026.',
 } = Astro.props;
 
@@ -32,7 +33,7 @@ const jsonLd = {
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#060708" />
+    <meta name="theme-color" content="#f4ecdf" />
     <link rel="canonical" href={SITE_URL} />
     {demo && <meta name="robots" content="noindex, nofollow" />}
     <link rel="icon" href="https://www.fluid.com.ar/stores/img/favicon.ico" />
