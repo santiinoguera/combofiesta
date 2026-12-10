@@ -1,0 +1,19 @@
+---
+/** Cinta de texto en movimiento controlado. Se duplica el grupo para el loop. */
+const { items = [], variant = '', reverse = false, speed = '36s' } = Astro.props;
+const cls = ['marquee', variant && `marquee--${variant}`, reverse && 'marquee--reverse'].filter(Boolean).join(' ');
+---
+<div class={cls} style={`--speed:${speed}`} aria-hidden="true">
+  <div class="marquee__track">
+    {[0, 1].map(() => (
+      <div class="marquee__group">
+        {items.map((item, i) => (
+          <>
+            <span class={i % 2 ? 'outline' : ''}>{item}</span>
+            <span class="star">✦</span>
+          </>
+        ))}
+      </div>
+    ))}
+  </div>
+</div>

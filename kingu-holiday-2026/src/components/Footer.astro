@@ -1,0 +1,39 @@
+---
+import { info, pages, STORE_URL, logo, brand, footerColumns } from '../data/catalog.js';
+---
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      {footerColumns.map((col) => (
+        <div>
+          <h2>{col.title}</h2>
+          <ul>
+            {col.items.map((it) => <li><a href={it.href}>{it.text}</a></li>)}
+          </ul>
+        </div>
+      ))}
+      <div>
+        <h2>Seguinos</h2>
+        <div class="footer__social">
+          {info.instagram && <a href={info.instagram} aria-label={`Instagram de ${brand.name}`} rel="noopener" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>}
+          {info.tiktok && <a href={info.tiktok} aria-label={`TikTok de ${brand.name}`} rel="noopener" target="_blank"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.2 1.9 3.9 4.4 4.1v3.3c-1.6 0-3.1-.5-4.4-1.3v6.4c0 3.6-2.6 6.5-6.3 6.5S4 19.1 4 15.6c0-3.6 3-6.4 6.8-6.1v3.4c-1.8-.3-3.4.9-3.4 2.7 0 1.6 1.2 2.9 2.9 2.9 1.8 0 3-1.3 3-3.2V3h3.3Z"/></svg></a>}
+          {info.whatsapp && <a href={info.whatsapp} aria-label={`WhatsApp de ${brand.name}`} rel="noopener" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>}
+        </div>
+      </div>
+    </div>
+    <div class="footer__logo"><span class="brandmark brandmark--lg"><img src={logo} alt={brand.name} loading="lazy" /><span class="wordmark brandmark__text" aria-hidden="true">{brand.name}</span></span></div>
+    <p class="footer__mark" aria-hidden="true" style={`--mark-len:${Math.max(5, (brand.mark ?? brand.name).length)}`}>{brand.mark ?? brand.name}</p>
+  </div>
+  <div class="wrap footer__legal">
+    <span>© {new Date().getFullYear()} {brand.legal}</span>
+    {pages.consumer && <a href={pages.consumer} rel="noopener" target="_blank">Defensa de las y los consumidores</a>}
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Accesos rápidos" data-dock>
+  <a href="#christmas">Regalos</a>
+  <a href="#catalogo">Catálogo</a>
+  <a href={STORE_URL}>Tienda ↗</a>
+</nav>
+<div class="cursor" aria-hidden="true" data-cursor-el><span class="cursor__label">Ver</span></div>
+<div class="cursor-dot" aria-hidden="true" data-cursor-dot></div>

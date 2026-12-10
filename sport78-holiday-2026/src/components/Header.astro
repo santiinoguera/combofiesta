@@ -4,7 +4,7 @@ import { STORE_URL, categories, pages, info, logo, brand } from '../data/catalog
 const menu = [
   { label: 'Selección navideña', href: '#christmas', note: 'Regalos' },
   { label: 'Catálogo', href: '#catalogo', note: 'Destacados' },
-  ...categories.filter((c) => c.alt).map((c) => ({ label: c.label, href: c.href, note: c.index })),
+  ...categories.filter((c) => c.href).map((c) => ({ label: c.label, href: c.href, note: c.index })),
 ];
 ---
 <header class="header" data-header>

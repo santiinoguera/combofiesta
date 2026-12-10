@@ -1,0 +1,21 @@
+---
+import { adbar, pages, brand } from '../data/catalog.js';
+// Los mensajes de la barra de la web, tal cual, más la campaña y los links de ayuda.
+const items = [
+  { text: `${brand.name} · Edición Navidad 2026`, href: '#christmas' },
+  ...adbar.map((text) => ({ text, href: '#catalogo' })),
+  { text: 'Políticas de envío', href: pages.shipping },
+  { text: 'Políticas de cambio', href: pages.returns },
+];
+---
+<div class="topbar" role="region" aria-label="Información comercial">
+  <div class="topbar__track">
+    {[0, 1].map((n) => (
+      <div class="topbar__group" aria-hidden={n === 1 ? 'true' : undefined}>
+        {items.map((it) => (
+          <a href={it.href} tabindex={n === 1 ? -1 : undefined}><span class="topbar__dot"></span>{it.text}</a>
+        ))}
+      </div>
+    ))}
+  </div>
+</div>

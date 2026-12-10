@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import TopBar from '../components/TopBar.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Marquee from '../components/Marquee.astro';
+import ChristmasSelection from '../components/ChristmasSelection.astro';
+import GiftBanner from '../components/GiftBanner.astro';
+import Categories from '../components/Categories.astro';
+import Catalog from '../components/Catalog.astro';
+import Campaigns from '../components/Campaigns.astro';
+import Footer from '../components/Footer.astro';
+import BrandLogos from '../components/BrandLogos.astro';
+import Community from '../components/Community.astro';
+import { brand } from '../data/catalog.js';
+---
+<Base>
+  <TopBar />
+  <Header />
+  <main id="main">
+    <Hero />
+    <Marquee variant="chrome" items={brand.marquee} speed="40s" />
+    <Campaigns />
+    <ChristmasSelection />
+    <GiftBanner />
+    <Categories />
+    <BrandLogos />
+    <Catalog />
+    <Community />
+  </main>
+  <Footer />
+</Base>
