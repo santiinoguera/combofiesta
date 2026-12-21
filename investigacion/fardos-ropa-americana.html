@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fardos de ropa americana</title>
-<meta name="claude:search" content="Informe y plan de negocio para comprar y revender fardos de ropa americana usada de marca en Argentina. Incluye la norma de importación vigente, precios de referencia por fardo y por kilo, proveedores, una calculadora de ganancia por fardo, ideas de venta y marketing con textos listos para copiar, e ideas para una tienda web. Estética de etiqueta de precio y denim azul.">
+<meta name="claude:search" content="Informe y plan de negocio para comprar y revender fardos de ropa americana usada de marca en Argentina. Tiene la norma de importación, precios y rendimientos reales por fardo, proveedores, una calculadora de ganancia y un simulador con gráfico de velas tipo trading de la caja, ingresos, gastos y ganancia. Suma ideas de venta, marketing, un calendario de contenido de 30 días, ganchos para videos e ideas para una tienda web. Estética denim azul con etiqueta amarilla.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <style>
@@ -111,6 +111,47 @@ ul.src{columns:2 320px;padding-left:1.1em;font-size:15px}
 ul.src li{break-inside:avoid;margin:.3em 0}
 footer{background:var(--denim);color:#d7e2f5;font-size:14px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+.tv{background:#0b1220;color:#d6deeb}
+.tv .note{color:#8c9ab3}
+.tv h2{color:#fff}
+.tvbox{background:#111a2c;border:1px solid #1f2b44;border-radius:14px;overflow:hidden}
+.tvbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px;border-bottom:1px solid #1f2b44}
+.tvbar .sym{font-weight:800;font-size:17px;color:#fff;margin-right:8px}
+.seg{display:inline-flex;border:1px solid #2a3a5c;border-radius:9px;overflow:hidden}
+.seg button{background:transparent;color:#c6d0e2;border-radius:0;min-height:40px;padding:6px 12px;font-weight:650}
+.seg button[aria-pressed=true]{background:#2962ff;color:#fff}
+.tvbar .tg2{background:transparent;color:#c6d0e2;border:1px solid #2a3a5c;min-height:40px;padding:6px 12px}
+.tvbar .tg2[aria-pressed=true]{border-color:currentColor}
+.legend{padding:8px 14px 0;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px;font-variant-numeric:tabular-nums;min-height:52px}
+.legend b{font-weight:650}
+#chart{width:100%;height:clamp(340px,52vw,520px);display:block;touch-action:pan-y;cursor:crosshair}
+#chart:focus-visible{outline:3px solid #2962ff;outline-offset:-3px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));border-top:1px solid #1f2b44}
+.kpis div{padding:14px 16px;border-right:1px solid #1f2b44;border-bottom:1px solid #1f2b44}
+.kpis span{display:block;font-size:13px;color:#8c9ab3}
+.kpis b{font-size:clamp(22px,2.6vw,30px);font-stretch:80%;font-weight:800;font-variant-numeric:tabular-nums}
+.up{color:#26a69a}.dn{color:#ef5350}.yl{color:#f5c542}.bl{color:#5b9cff}
+.tvctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:4px 26px;padding:16px 16px 6px}
+.tvctl label{grid-template-columns:minmax(0,1fr) 8.5em;color:#c6d0e2}
+.tvctl input,.tvctl select{background:#0b1220;color:#fff;border-color:#2a3a5c}
+.rng{display:grid;gap:12px;margin:16px 0}
+.rng .r{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:12px;align-items:center}
+.rng .t{position:relative;height:30px;background:var(--card);border-radius:6px}
+.rng .t i{position:absolute;top:0;bottom:0;background:var(--denim2);border-radius:6px;color:#fff;font-style:normal;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+@media(max-width:600px){.rng .r{grid-template-columns:1fr;gap:4px}}
+.quote{border-left:5px solid var(--tag);padding:6px 0 6px 18px;margin:0 0 16px;font-size:18px;max-width:60ch}
+.quote small{display:block;font-size:14px;color:var(--soft);margin-top:4px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.cal div{background:var(--card);border-radius:10px;padding:8px;font-size:13px;line-height:1.35;min-height:92px}
+.cal div b{display:block;font-size:14px;margin-bottom:2px}
+.cal .k{border-top:4px solid var(--red)}.cal .v{border-top:4px solid var(--tag)}.cal .e{border-top:4px solid var(--denim2)}.cal .c{border-top:4px solid #3c6e4a}
+.calh{font-size:13px;font-weight:700;color:var(--soft);text-align:center}
+@media(max-width:760px){.cal{grid-template-columns:1fr 1fr}.calh{display:none}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.chips span{background:var(--card);border-radius:99px;padding:6px 12px;font-size:14px}
+#pf label{color:inherit}#pf input{background:#fff;color:#0f1a2e;border-color:#9fb0cf}#moat{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.kw{display:flex;gap:14px;flex-wrap:wrap;margin:6px 0 14px;font-size:14px}
+.kw span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -173,7 +214,7 @@ footer{background:var(--denim);color:#d7e2f5;font-size:14px}
 </header>
 
 <nav class="scroll" aria-label="Secciones">
- <a href="#legal">Lo legal</a><a href="#precios">Precios</a><a href="#proveedores">Proveedores</a><a href="#calculadora">Calculadora</a><a href="#venta">Ideas de venta</a><a href="#marketing">Marketing</a><a href="#web">Ideas para la web</a><a href="#riesgos">Riesgos</a><a href="#plan">Plan de 30 días</a><a href="#fuentes">Fuentes</a>
+ <a href="#legal">Lo legal</a><a href="#precios">Precios</a><a href="#rendimientos">Rendimientos</a><a href="#proveedores">Proveedores</a><a href="#calculadora">Calculadora</a><a href="#simulador">Simulador</a><a href="#anios">3 años</a><a href="#venta">Ideas de venta</a><a href="#marketing">Marketing</a><a href="#contenido">Contenido</a><a href="#web">Ideas para la web</a><a href="#riesgos">Riesgos</a><a href="#plan">Plan de 30 días</a><a href="#fuentes">Fuentes</a>
 </nav>
 
 <section class="band" id="legal">
@@ -214,6 +255,33 @@ footer{background:var(--denim);color:#d7e2f5;font-size:14px}
   <p class="note">Los mayoristas casi nunca publican el precio en la web: lo pasan por WhatsApp. Desde acá no pude abrir sus sitios, así que estos números salen de notas periodísticas y de buscadores. Antes de comprar, pedí cotización actual a cada uno.</p>
  </div>
 </section>
+<section class="band" id="rendimientos">
+ <div class="in">
+  <h2>Lo que rinde un fardo de verdad: entre 60% y 95% se puede vender, y se paga con las primeras 20 o 30 prendas</h2>
+  <p class="quote">"Un fardo se paga con las primeras 20 o 30 prendas vendidas."<small>Vendedores del sector citados por El Cronista. Es el dato de rendimiento real más repetido en Argentina.</small></p>
+  <p>No hay estudios independientes con ventas reales: los porcentajes que circulan son de proveedores, que tienen interés en vender fardos, o de declaraciones de comerciantes. Coinciden en el orden, no en el número exacto. Por eso conviene anotar los resultados de tus propios fardos.</p>
+  <h3>Qué parte del fardo se puede vender, según la calidad</h3>
+  <div class="rng" id="rng"></div>
+  <p class="note">Rangos de blogs de proveedores internacionales (Indetexx, Vintage Supplier). Un exportador agrega que un fardo sin clasificar puede traer hasta 25% de descarte.</p>
+
+  <div class="figs" style="margin-top:28px">
+   <div><span class="big">60–70%</span><small>De las prendas buenas que se venden en los primeros 30 días a precio completo. El resto pasa a liquidación.</small></div>
+   <div><span class="big">x3</span><small>Lo mínimo que se multiplica el costo de cada prenda al revenderla, según revendedores citados por BAE Negocios.</small></div>
+   <div><span class="big">US$ 260</span><small>Lo que paga por fardo una comerciante de San Salvador de Jujuy, en dólares (TodoJujuy y Chequeado).</small></div>
+   <div><span class="big">US$ 300–400</span><small>Precio en la zona franca de Iquique de un fardo premium de 45–50 kg con 50–60 jeans de primera (La Tercera).</small></div>
+  </div>
+
+  <h3>Cuánto cuesta vender: los costos de 2026 que entran en el simulador</h3>
+  <div class="card" style="padding:6px 14px">
+  <table class="stack">
+   <thead><tr><th>Costo</th><th>Valor</th><th>Detalle</th></tr></thead>
+   <tbody id="ctab"></tbody>
+  </table>
+  </div>
+  <p class="note">Las fuentes de comisiones y de publicidad no coinciden entre sí. Antes de fijar precios, revisá la calculadora oficial de Mercado Libre y tu propio administrador de anuncios.</p>
+ </div>
+</section>
+
 
 <section class="band" id="proveedores">
  <div class="in">
@@ -290,6 +358,76 @@ footer{background:var(--denim);color:#d7e2f5;font-size:14px}
   </div>
  </div>
 </section>
+<section class="band tv" id="simulador">
+ <div class="in">
+  <h2>Así se movería tu caja durante 6 meses: cada vela es una semana del negocio</h2>
+  <p>Cada vela muestra la plata en caja: abre con lo que tenías el lunes y cierra con lo que tenés el domingo. Las velas rojas largas son las semanas en que comprás un fardo; las verdes son las de venta. Las líneas muestran los ingresos, los gastos y la ganancia acumulados, y las barras de abajo las prendas vendidas. Pasá el dedo o el mouse por el gráfico para ver el detalle.</p>
+  <div class="tvbox">
+   <div class="tvbar">
+    <span class="sym">CAJA · FARDOS</span>
+    <span class="seg" role="group" aria-label="Período de cada vela"><button type="button" data-tf="1" aria-pressed="false">1D</button><button type="button" data-tf="7" aria-pressed="true">1S</button><button type="button" data-tf="30" aria-pressed="false">1M</button></span>
+    <span class="seg" role="group" aria-label="Escenario"><button type="button" data-sc="pes" aria-pressed="false">Pesimista</button><button type="button" data-sc="rea" aria-pressed="true">Realista</button><button type="button" data-sc="opt" aria-pressed="false">Optimista</button></span>
+    <button type="button" class="tg2" data-ln="inc" aria-pressed="true" style="color:#26a69a">Ingresos</button>
+    <button type="button" class="tg2" data-ln="exp" aria-pressed="true" style="color:#ef5350">Gastos</button>
+    <button type="button" class="tg2" data-ln="pro" aria-pressed="true" style="color:#f5c542">Ganancia</button>
+   </div>
+   <div class="legend" id="lg"></div>
+   <svg id="chart" tabindex="0" role="img" aria-label="Gráfico de velas de la caja del negocio, con líneas de ingresos, gastos y ganancia acumulados y barras de prendas vendidas"></svg>
+   <div class="kpis" id="kp"></div>
+   <form class="tvctl" id="sf" autocomplete="off">
+    <label for="s_cap">Capital inicial ($)<input id="s_cap" type="number" min="0" step="50000" value="1000000"></label>
+    <label for="s_fpm">Fardos por mes<select id="s_fpm"><option value="1" selected>1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
+    <label for="s_pf">Precio del fardo ($)<input id="s_pf" type="number" min="0" step="10000" value="700000"></label>
+    <label for="s_np">Prendas por fardo<input id="s_np" type="number" min="10" step="1" value="180"></label>
+    <label for="s_pa">Precio venta A ($)<input id="s_pa" type="number" min="0" step="500" value="22000"></label>
+    <label for="s_pb">Precio venta B ($)<input id="s_pb" type="number" min="0" step="500" value="11000"></label>
+    <label for="s_pc">Precio venta C ($)<input id="s_pc" type="number" min="0" step="500" value="4500"></label>
+    <label for="s_ads">Publicidad por semana ($)<input id="s_ads" type="number" min="0" step="5000" value="40000"></label>
+    <label for="s_ml">Ventas por Mercado Libre, %<input id="s_ml" type="number" min="0" max="100" step="5" value="25"></label>
+    <label for="s_wk">Semanas a simular<select id="s_wk"><option value="13">13 (3 meses)</option><option value="26" selected>26 (6 meses)</option><option value="52">52 (1 año)</option><option value="156">156 (3 años)</option></select></label>
+    <label for="s_re">Reinvertir: comprar 2 fardos si sobra caja<select id="s_re"><option value="1" selected>Sí</option><option value="0">No</option></select></label>
+   </form>
+   <p class="note" style="padding:0 16px 16px;margin:0">Simulación con supuestos, no resultados reales. El escenario realista usa 80% vendible y 18% de prendas A; el pesimista, 65% vendible, precios 20% más bajos y ventas más lentas; el optimista, 88% vendible, 22% de prendas A, precios 10% más altos y ventas más rápidas. Costos fijos: monotributo categoría A ($49.527 por mes), publicidad, lavado de $60.000 y envío de $45.000 por fardo, bolsas por prenda. Comisión de 15% más IVA en lo vendido por Mercado Libre y 1% en el resto. Las prendas A salen en el drop del viernes, las B a lo largo de las semanas y las C los sábados por kilo. En las últimas 4 semanas no se compran fardos, y la publicidad baja a medida que se achica el stock. Si la caja no alcanza para otro fardo, el negocio se queda quieto: por eso el capital inicial importa tanto.</p>
+  </div>
+ </div>
+</section>
+<section class="band" id="anios">
+ <div class="in">
+  <h2>Puede ser un negocio de años si dejás de ser "una revendedora más" y pasás a ser la marca de vintage de marca de Rosario</h2>
+  <p>El primer mes casi no deja nada, y está bien: es el mes en que aprendés cuánto rinde un fardo. La plata grande no está en un fardo, está en <b>repetir el ciclo cada vez más rápido</b> y en tener clientas que vuelven. La proyección de abajo usa los precios y costos del simulador, arranca con 1 fardo por mes y va subiendo: 2 por mes desde el mes 4, 3 desde el año 2 y 4 desde el año 3, siempre que la caja alcance. El supuesto más fuerte es que vas a tener clientas para vender unas 600 prendas por mes en el año 3, unas 150 por semana: eso se construye con los pasos del plan, no llega solo.</p>
+
+  <div class="card" style="margin:18px 0">
+   <div class="tvctl" style="padding:0" id="pf">
+    <label for="p_cap">Capital inicial ($)<input id="p_cap" type="number" min="0" step="50000" value="1500000"></label>
+    <label for="p_sal">Sueldo que te retirás por mes, desde el mes 4 ($)<input id="p_sal" type="number" min="0" step="50000" value="400000"></label>
+   </div>
+   <div class="kw" style="margin-top:10px"><span style="--c:#ef5350">Pesimista</span><span style="--c:#2b5293">Realista</span><span style="--c:#26a69a">Optimista</span><span style="--c:#9aa6bd">Plata total que te retiraste (realista)</span></div>
+   <svg id="pchart" style="width:100%;height:clamp(260px,36vw,380px);display:block" role="img" aria-label="Ganancia acumulada en 36 meses en tres escenarios"></svg>
+   <p class="note" style="margin:6px 0 0" id="pnote"></p>
+  </div>
+
+  <h3>Año por año, escenario realista</h3>
+  <div class="card scroll" style="padding:6px 14px">
+   <table><thead><tr><th>Año</th><th>Fardos</th><th>Prendas vendidas</th><th>Ventas netas</th><th>Gastos</th><th>Ganancia del año</th><th>Por mes</th><th>Te retiraste</th></tr></thead><tbody id="ytab"></tbody></table>
+  </div>
+  <p class="note">Proyección con supuestos, sin inflación: los montos están en pesos de hoy. No contempla que los precios de los fardos suban más que los de venta, que entre más competencia o que cambie la ley. Tampoco Ingresos Brutos de Santa Fe ni el salto de monotributo a responsable inscripto: cuando las ventas pasen la categoría más alta del monotributo, hablá con un contador.</p>
+
+  <h3 style="margin-top:30px">Qué hay en Rosario hoy</h3>
+  <div class="grid3">
+   <div class="card"><h3>Mucho vintage, poco de marca americana</h3><p>La Municipalidad ya relevó más de 60 proyectos de moda vintage y de segunda mano en su Programa Vintage, y la feria Tesoro Vintage junta más de 30 marcas locales. La mayoría vende ropa seleccionada de a una, no fardos de marca americana. Ese hueco existe, pero no está vacío: competís por la misma clienta.</p></div>
+   <div class="card"><h3>Quiénes ya están</h3><p>Reusar importa de Estados Unidos y tiene locales. Vestite de Rosas vende vintage online y en local desde 2020, con unos 20 mil seguidores en Instagram. El Roperito es la feria americana histórica de Pichincha. Mirá qué hacen bien y en qué no llegan.</p></div>
+   <div class="card"><h3>Tu ventaja posible</h3><p>Especializarte en <b>marca americana curada</b> (deportivo, outdoor, denim, 90s) y ser también <b>proveedora</b> de los otros 60 proyectos: ellos necesitan stock clasificado, y vos comprás fardos enteros a precio de mayorista.</p></div>
+  </div>
+
+  <h3 style="margin-top:30px">El plan para tres años</h3>
+  <div class="steps" id="road"></div>
+
+  <h3 style="margin-top:30px">Lo que hace que dure: las cinco defensas del negocio</h3>
+  <div class="grid3" id="moat"></div>
+ </div>
+</section>
+
+
 
 <section class="band" id="venta">
  <div class="in">
@@ -317,6 +455,50 @@ footer{background:var(--denim);color:#d7e2f5;font-size:14px}
   <div class="grid2" id="tpls"></div>
  </div>
 </section>
+<section class="band" id="contenido">
+ <div class="in">
+  <h2>Un plan de contenido de 30 días para que el perfil venda solo</h2>
+  <div class="figs">
+   <div><span class="big">40%</span><small>De los usuarios argentinos de TikTok la usan como primer buscador de ropa y accesorios. Dato de la propia TikTok, diciembre de 2026.</small></div>
+   <div><span class="big">9 de 10</span><small>Usuarios de TikTok en Argentina que dicen estar abiertos a comprar durante un vivo. Es intención declarada, no ventas medidas.</small></div>
+   <div><span class="big">~70</span><small>Productos que muestra en promedio un vendedor en un vivo. TikTok Shop no funciona en Argentina: se vende en vivo y se cierra por mensaje (Forbes Argentina).</small></div>
+  </div>
+
+  <h3>El camino de la clienta</h3>
+  <div class="steps" id="fun" style="margin-bottom:30px"></div>
+
+  <h3>Calendario de 30 días</h3>
+  <div class="kw"><span style="--c:var(--red)">Apertura y venta</span><span style="--c:var(--tag)">Entretenimiento</span><span style="--c:var(--denim2)">Educativo</span><span style="--c:#3c6e4a">Comunidad</span></div>
+  <div class="cal" id="cal"></div>
+
+  <h3 style="margin-top:34px">Banco de 40 ideas de contenido</h3>
+  <div class="grid2" id="bank"></div>
+
+  <h3 style="margin-top:34px">20 ganchos para los primeros 2 segundos</h3>
+  <div class="grid2"><ol id="hooks" style="margin:0;padding-left:1.4em;columns:2 280px;column-gap:30px"></ol></div>
+
+  <h3 style="margin-top:34px">Publicidad paga, paso a paso</h3>
+  <div class="grid3" id="ads"></div>
+
+  <h3 style="margin-top:34px">Precios que venden más</h3>
+  <div class="grid3" id="psy"></div>
+
+  <h3 style="margin-top:34px">Fechas fuertes del año</h3>
+  <div class="card" style="padding:6px 14px">
+   <table class="stack"><thead><tr><th>Cuándo</th><th>Qué pasa</th><th>Qué hacer</th></tr></thead><tbody id="fech"></tbody></table>
+  </div>
+
+  <h3 style="margin-top:34px">Qué medir cada semana</h3>
+  <div class="card" style="padding:6px 14px">
+   <table class="stack"><thead><tr><th>Número</th><th>Cómo se calcula</th><th>Meta para arrancar</th></tr></thead><tbody id="kpi"></tbody></table>
+  </div>
+  <p class="note">Las metas son puntos de partida razonables, no promedios del rubro: ajustalas con tus primeros tres fardos.</p>
+
+  <h3 style="margin-top:34px">Palabras y etiquetas para que te encuentren</h3>
+  <div class="chips" id="tags"></div>
+ </div>
+</section>
+
 
 <section class="band" id="web">
  <div class="in">
@@ -353,7 +535,7 @@ footer{background:var(--denim);color:#d7e2f5;font-size:14px}
 <section class="band" id="fuentes">
  <div class="in">
   <h2>Fuentes</h2>
-  <p class="note">Búsqueda hecha el 19 de diciembre de 2026. Varias fuentes son blogs comerciales o publicaciones de venta, y lo aclaro donde corresponde.</p>
+  <p class="note">Búsquedas hechas el 19 y el 21 de diciembre de 2026. Varias fuentes son blogs comerciales o publicaciones de venta, y lo aclaro donde corresponde.</p>
   <ul class="src" id="src"></ul>
  </div>
 </section>
@@ -554,13 +736,245 @@ const src=[
  ['iProfesional: fardos de 20 kilos en TikTok','https://www.iprofesional.com/negocios/434075-boom-ropa-china-tiktok-venden-fardos-20-kilos-por-800000-pesos'],
  ['Indetexx: precios y tendencias 2026 (blog comercial)','https://es.indetexx.com/fardos-de-ropa-americana-panorama-del-producto-y-del-sector-de-la-moda-usada/'],
  ['Tiendanube: guía de venta de ropa usada','https://www.tiendanube.com/blog/venta-de-ropa-usada/'],
- ['Mercado Libre: fardo ropa americana premium','https://listado.mercadolibre.com.ar/fardo-ropa-americana-premium']];
+ ['Mercado Libre: fardo ropa americana premium','https://listado.mercadolibre.com.ar/fardo-ropa-americana-premium'],
+ ['Chequeado: ropa usada, frontera y crisis textil (Jujuy)','https://chequeado.com/el-explicador/ropa-usada-frontera-y-crisis-textil-que-hay-detras-del-fenomeno-que-tiene-a-jujuy-como-principal-puerta-de-entrada/'],
+ ['TodoJujuy: ropa usada y frontera','https://www.todojujuy.com/jujuy/ropa-usada-frontera-y-crisis-textil-que-hay-detras-del-fenomeno-que-tiene-jujuy-como-principal-puerta-entrada-n288317'],
+ ['La Tercera: exportaciones de ropa usada desde Iquique a Argentina','https://www.latercera.com/pulso/noticia/las-exportaciones-de-ropa-usada-desde-iquique-que-inundan-el-mercado-argentino/'],
+ ['Aduana de Chile: réplicas incautadas en fardos de ropa','https://www.aduana.cl/en-quillagua-incautan-replicas-de-alta-gama-en-fardos-de-ropa/aduana/2026-11-09/110356.html'],
+ ['Indetexx: Grade A vs Grade B (blog de proveedor)','https://www.indetexx.com/grade-a-vs-grade-b-used-clothing/'],
+ ['Vintage Supplier: costo por prenda de un fardo (blog de proveedor)','https://vintagesupplier.com/how-to-calculate-cost-per-piece-vintage-bales/'],
+ ['Cambio Uruguay: ropa por kilo y fardos, cuánto se gana','https://cambio-uruguay.com/en/ropa-por-kilo-uruguay'],
+ ['Mellium10: comisiones de Mercado Libre en ropa, Argentina 2026','https://melium10.com/herramientas/calculadora-comisiones-mercadolibre/argentina/ropa-calzados-y-accesorios'],
+ ['Administrado: simulador de costos de Mercado Libre 2026','https://www.administrado.net/calculadora-mercado-libre'],
+ ['Profitar: calculadora de comisiones de Mercado Libre','https://profitar.app/ar/calculadora-comisiones-mercadolibre'],
+ ['Ámbito: monotributo de diciembre de 2026','https://www.ambito.com/informacion-general/ultima-cuota-del-monotributo-del-ano-cuanto-hay-que-pagar-arca-diciembre-2026-n6351669'],
+ ['Elonce: monotributo, categorías A, B y C','https://www.elonce.com/economia/monotributo-de-diciembre-cuanto-se-paga-en-las-categorias-a-y-b-y-que-cambia-desde-la-c.htm'],
+ ['Web360: publicidad en Instagram en Argentina 2026','https://web360.com/blog/marketing-digital/cuanto-cuesta-publicidad-instagram-argentina-2026/'],
+ ['Acuc Group: precios de Meta Ads en Argentina 2026','https://acucgroup.com/blog/cuanto-cuesta-publicidad-meta-ads-argentina/'],
+ ['Mejor Digital: publicidad en Instagram y Facebook','https://mejordigital.com.ar/publicidad-en-instagram-y-facebook/'],
+ ['iProfesional: 3 de cada 5 argentinos eligen regalos en TikTok','https://www.iprofesional.com/actualidad/470817-tiktok-y-las-compras-de-navidad-3-de-cada-5-usuarios-deciden-en-la-app'],
+ ['MDZ: TikTok y las compras de Navidad en Argentina','https://www.mdzol.com/tecnologia/2026/12/3/tiktok-asi-influye-en-las-compras-de-navidad-en-argentina-1999481.html'],
+ ['CEC Rosario: convocatoria del Programa Vintage','https://www.cecrosario.gob.ar/events/convocatoria-vintage/'],
+ ['El Ciudadano: Tesoro Vintage en Rosario','https://elciudadanoweb.com/tesoro-vintage-el-arte-de-vestir-prendas-con-historia/'],
+ ['FashionNetwork: Rosario impulsa la moda circular con Tesoro Vintage','https://co.fashionnetwork.com/news/La-ciudad-argentina-de-rosario-impulsa-la-moda-circular-con-una-nueva-edicion-de-tesoro-vintage,1863444.html'],
+ ['El Ciudadano: la ropa usada como alternativa al fast fashion','https://elciudadanoweb.com/lo-viejo-funciona-la-ropa-usada-como-una-alternativa-al-fast-fashion/'],
+ ['Forbes Argentina: live shopping en Argentina','https://www.forbesargentina.com/negocios/live-shopping-fenomeno-global-factura-miles-millones-esta-desembarcando-argentina-n101547']];
 $('src').innerHTML=src.map(s=>`<li><a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a></li>`).join('');
 
 /* copy buttons */
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const t=$(b.dataset.copy).textContent,o=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copiado'}catch{b.textContent='Seleccioná y copiá a mano'}setTimeout(()=>b.textContent=o,1800)});
 
 addEventListener('claude:export',e=>e.detail.setRows('#ptab',pt.map(r=>({'Qué':r[0],'Precio':r[1],'Por prenda o kilo':r[2],'Fuente':r[3]}))));
+}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const fmt=n=>(n<0?'−':'')+'$'+Math.round(Math.abs(n)).toLocaleString('es-AR');
+const cmp=n=>{const a=Math.abs(n),s=n<0?'−':'';return a>=1e6?s+'$'+(a/1e6).toLocaleString('es-AR',{maximumFractionDigits:a>=1e7?1:2})+' M':a>=1e3?s+'$'+Math.round(a/1e3)+' mil':s+'$'+Math.round(a)};
+
+/* rendimientos */
+const rg=[['Crema o elegido a mano',90,98],['Grado A (primera)',80,95],['Mixto o grado B',60,85],['Sin clasificar',40,70]];
+$('rng').innerHTML=rg.map(r=>`<div class="r"><span>${r[0]}: <b>${r[1]}–${r[2]}%</b></span><div class="t"><i style="left:${r[1]}%;width:${r[2]-r[1]}%"></i></div></div>`).join('');
+const ct=[
+ ['Comisión de Mercado Libre, ropa','12% a 15,5% en publicación clásica; 16% a 20,5% en premium','Más IVA sobre la comisión. Las fuentes no coinciden; una da 28,4% en premium'],
+ ['Cargo fijo de Mercado Libre','$1.150 a $2.810 por venta','En productos de menos de $33.000. En una prenda de $11.000 pesa más que la comisión'],
+ ['Monotributo, categoría A','$49.527 por mes','Ventas de hasta $12.009.410 por año. B: $56.379 (hasta $17,6 M); C: $64.531 (hasta $24,7 M)'],
+ ['Publicidad en Instagram y Facebook','$150 a $620 por clic','Para campañas de mensajes, recomiendan no bajar de $8.300 a $10.400 por día'],
+ ['Costo por venta con publicidad','USD 5 a 30','Promedio de tiendas online según una agencia; depende del producto y del remarketing'],
+ ['Envío de un fardo a Rosario','unos $45.000','Supuesto del simulador: pedí el costo real al mayorista'],
+ ['Lavado, vapor y arreglos','unos $60.000 por fardo','Supuesto del simulador: depende de si lavás en casa o en lavadero']];
+$('ctab').innerHTML=ct.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+
+/* simulador */
+const SC={pes:{sell:.65,a:.12,b:.43,pm:.8,sp:.7},rea:{sell:.8,a:.18,b:.45,pm:1,sp:1},opt:{sell:.88,a:.22,b:.46,pm:1.1,sp:1.2}};
+const st={tf:7,sc:'rea',ln:{inc:1,exp:1,pro:1},hov:-1};
+const num=i=>Math.max(0,parseFloat($(i).value)||0);
+function rnd(seed){return()=>{seed=(seed*1664525+1013904223)%4294967296;return seed/4294967296}}
+function sim(o={}){
+ const s=SC[o.sc||st.sc],R=rnd(11),cap=o.cap??num('s_cap'),fpm=Math.max(1,num('s_fpm')),pf=num('s_pf'),np=Math.max(10,num('s_np')),
+  ads=num('s_ads')/7,ml=Math.min(100,num('s_ml'))/100,wk=o.wk||num('s_wk')||26,re=o.re??$('s_re').value==='1',fpmAt=o.fpmAt||(()=>fpm),sal=o.sal||0;
+ const pr=[num('s_pa')*s.pm,num('s_pb')*s.pm,num('s_pc')*s.pm],env=45000,lav=60000,cost=pf+env+lav;
+ const comR=ml*(.15*1.21)+(1-ml)*.01,fixed=ml*1900;
+ let cash=cap,inc=0,exp=0,next=0,stock=0,ret=0;const coh=[],days=[],hist=[];
+ for(let d=0;d<wk*7;d++){
+  const dow=d%7,open=cash;let out=0,inn=0,sold=0,bought=0;
+  if(d>=next&&d<wk*7-28){let n=re&&cash>=3*cost?2:1;while(n-->0&&cash-out>=cost){out+=cost;bought++;const u=np*s.sell;coh.push({st:d+5,q:[u*s.a,u*s.b,u*(1-s.a-s.b)],drop:0})}next+=30/fpmAt(d)}
+  out+=bought?ads:ads*Math.min(1,stock/(np*s.sell*.4));if(d%30===0){const rr=hist.slice(-90).reduce((a,x)=>a+x,0)*365/Math.max(30,Math.min(90,d));out+=rr<=12009410?49527:rr<=17595183?56379:rr<=24670494?64531:82565;if(sal&&d>=90&&cash-out>sal+cost){out+=sal;ret+=sal}}
+  for(const c of coh){if(d<c.st)continue;const t=d-c.st,f=.75+R()*.5;
+   const k=[0,0,0];
+   if(dow===4&&!c.drop){k[0]=.55;c.drop=1}else if(c.drop)k[0]=.06*s.sp;
+   k[1]=(dow===4?.07:.035)*s.sp;
+   if(dow===5)k[2]=.3*s.sp;
+   for(let j=0;j<3;j++){const q=Math.min(c.q[j],c.q[j]*k[j]*f);c.q[j]-=q;sold+=q;const g=q*pr[j];inn+=g-g*comR-(j<2?q*(400+fixed):q*100)}}
+  const low=open-out;cash=open-out+inn;inc+=inn;exp+=out;hist.push(inn);
+  stock=coh.reduce((a,c)=>a+c.q[0]+c.q[1]+c.q[2],0);
+  days.push({o:open,c:cash,h:Math.max(open,cash),l:Math.min(open,low,cash),v:sold,inc,exp,pro:inc-exp+ret,b:bought,stock,d,ret})}
+ return {days,cap,cost,np,s};
+}
+function agg(days,tf){const out=[];for(let i=0;i<days.length;i+=tf){const g=days.slice(i,i+tf),z=g[g.length-1];out.push({o:g[0].o,c:z.c,h:Math.max(...g.map(x=>x.h)),l:Math.min(...g.map(x=>x.l)),v:g.reduce((a,x)=>a+x.v,0),b:g.reduce((a,x)=>a+x.b,0),inc:z.inc,exp:z.exp,pro:z.pro,stock:z.stock,i:i/tf})}return out}
+let R0=null,bars=[];
+const svg=$('chart'),NS='http://www.w3.org/2000/svg';
+const lbl=b=>st.tf===1?`Día ${b.i+1}`:st.tf===7?`Semana ${b.i+1}`:`Mes ${b.i+1}`;
+function legend(b){
+ if(!b){$('lg').innerHTML='';return}
+ const ch=b.c-b.o,cl=ch>=0?'up':'dn';
+ $('lg').innerHTML=`<span><b>${lbl(b)}</b></span><span>A <b class="${cl}">${cmp(b.o)}</b></span><span>M <b class="${cl}">${cmp(b.h)}</b></span><span>m <b class="${cl}">${cmp(b.l)}</b></span><span>C <b class="${cl}">${cmp(b.c)} (${ch>=0?'+':''}${cmp(ch)})</b></span><span>Prendas <b>${Math.round(b.v)}</b></span>${b.b?`<span class="dn"><b>Compra de ${b.b} fardo${b.b>1?'s':''}</b></span>`:''}<span class="up">Ingresos ${cmp(b.inc)}</span><span class="dn">Gastos ${cmp(b.exp)}</span><span class="yl">Ganancia ${cmp(b.pro)}</span>`;
+}
+function draw(){
+ const W=svg.clientWidth,H=svg.clientHeight;if(!W||!bars.length)return;
+ const P={l:6,r:74,t:12,b:24},vh=H*.17,ph=H-P.t-P.b-vh-8,n=bars.length,cw=(W-P.l-P.r)/n,bw=Math.max(1,Math.min(cw*.68,22));
+ const vals=[];bars.forEach(b=>{vals.push(b.h,b.l);for(const k in st.ln)if(st.ln[k])vals.push(b[k])});
+ let mn=Math.min(...vals),mx=Math.max(...vals);const pd=(mx-mn)*.06||1;mn-=pd;mx+=pd;
+ const y=v=>P.t+(mx-v)/(mx-mn)*ph,x=i=>P.l+cw*(i+.5),vmax=Math.max(...bars.map(b=>b.v))||1;
+ let h='';
+ const step=(mx-mn)/5;for(let k=0;k<=5;k++){const v=mn+step*k,yy=y(v);h+=`<line x1="${P.l}" x2="${W-P.r}" y1="${yy}" y2="${yy}" stroke="#1c2740"/><text x="${W-P.r+6}" y="${yy+4}" fill="#8c9ab3" font-size="12">${cmp(v)}</text>`}
+ if(mn<0&&mx>0)h+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(0)}" y2="${y(0)}" stroke="#3a4a6a" stroke-dasharray="4 4"/>`;
+ const ev=Math.max(1,Math.ceil(n/Math.max(2,Math.floor(W/90))));
+ bars.forEach((b,i)=>{if(i%ev===0)h+=`<text x="${x(i)}" y="${H-6}" fill="#8c9ab3" font-size="12" text-anchor="middle">${st.tf===1?'D':st.tf===7?'S':'M'}${b.i+1}</text>`});
+ const vb=H-P.b;
+ bars.forEach((b,i)=>{const up=b.c>=b.o,c=up?'#26a69a':'#ef5350',vH=b.v/vmax*vh;
+  h+=`<rect x="${x(i)-bw/2}" y="${vb-vH}" width="${bw}" height="${vH}" fill="${c}" opacity=".35"/>`;
+  h+=`<line x1="${x(i)}" x2="${x(i)}" y1="${y(b.h)}" y2="${y(b.l)}" stroke="${c}" stroke-width="1.2"/>`;
+  const t=y(Math.max(b.o,b.c)),bt=y(Math.min(b.o,b.c));h+=`<rect x="${x(i)-bw/2}" y="${t}" width="${bw}" height="${Math.max(1,bt-t)}" fill="${c}"/>`});
+ const L={inc:'#26a69a',exp:'#ef5350',pro:'#f5c542'};
+ for(const k in L)if(st.ln[k])h+=`<polyline fill="none" stroke="${L[k]}" stroke-width="2" ${k==='pro'?'':'stroke-dasharray="6 4"'} points="${bars.map((b,i)=>x(i)+','+y(b[k])).join(' ')}"/>`;
+ const z=bars[n-1],zc=z.c>=z.o?'#26a69a':'#ef5350';
+ h+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(z.c)}" y2="${y(z.c)}" stroke="${zc}" stroke-dasharray="2 3"/><rect x="${W-P.r+1}" y="${y(z.c)-10}" width="${P.r-2}" height="20" rx="3" fill="${zc}"/><text x="${W-P.r+6}" y="${y(z.c)+4}" fill="#fff" font-size="12" font-weight="700">${cmp(z.c)}</text>`;
+ if(st.hov>=0&&st.hov<n){const b=bars[st.hov];h+=`<line x1="${x(st.hov)}" x2="${x(st.hov)}" y1="${P.t}" y2="${vb}" stroke="#9fb0cf" stroke-dasharray="3 3"/>`;if(st.my!=null&&st.my<P.t+ph){const v=mx-(st.my-P.t)/ph*(mx-mn);h+=`<line x1="${P.l}" x2="${W-P.r}" y1="${st.my}" y2="${st.my}" stroke="#9fb0cf" stroke-dasharray="3 3"/><rect x="${W-P.r+1}" y="${st.my-10}" width="${P.r-2}" height="20" rx="3" fill="#2a3a5c"/><text x="${W-P.r+6}" y="${st.my+4}" fill="#fff" font-size="12">${cmp(v)}</text>`}legend(b)}else legend(z);
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=h;svg._g={P,cw,n};
+}
+function kpis(){
+ const d=R0.days,z=d[d.length-1],cap=R0.cap;let pk=cap,dd=0,pay=-1,bestW=null;
+ d.forEach((x,i)=>{pk=Math.max(pk,x.c);dd=Math.max(dd,pk-x.c);if(pay<0&&i>7&&x.c>=cap)pay=i});
+ const wk=agg(d,7);wk.forEach(w=>{const g=w.c-w.o;if(!bestW||g>bestW.g)bestW={g,i:w.i}});
+ const prof=z.c-cap,roi=cap?prof/cap*100:0,fardos=d.reduce((a,x)=>a+x.b,0),sold=d.reduce((a,x)=>a+x.v,0);
+ const k=[['Caja final',cmp(z.c),prof>=0?'up':'dn'],['Ganancia neta',(prof>=0?'+':'')+cmp(prof),prof>=0?'up':'dn'],['Retorno sobre el capital',(roi>=0?'+':'')+Math.round(roi)+'%',roi>=0?'up':'dn'],['Fardos comprados',fardos,'bl'],['Prendas vendidas',Math.round(sold).toLocaleString('es-AR'),'bl'],['Stock sin vender',Math.round(z.stock)+' prendas · '+cmp(z.stock*R0.cost/(num('s_np')*SC[st.sc].sell))+' a costo','yl'],['Peor caída de caja','−'+cmp(dd),'dn'],['Recuperás el capital',pay<0?'no llega':'día '+(pay+1),pay<0?'dn':'up'],['Mejor semana',bestW?'+'+cmp(bestW.g)+' (S'+(bestW.i+1)+')':'—','up']];
+ $('kp').innerHTML=k.map(x=>`<div><span>${x[0]}</span><b class="${x[2]}">${x[1]}</b></div>`).join('');
+}
+window.fardoSim=sim;
+function run(){R0=sim();bars=agg(R0.days,st.tf);st.hov=-1;kpis();draw()}
+document.querySelectorAll('[data-tf]').forEach(b=>b.addEventListener('click',()=>{st.tf=+b.dataset.tf;document.querySelectorAll('[data-tf]').forEach(x=>x.setAttribute('aria-pressed',x===b));bars=agg(R0.days,st.tf);st.hov=-1;draw()}));
+document.querySelectorAll('[data-sc]').forEach(b=>b.addEventListener('click',()=>{st.sc=b.dataset.sc;document.querySelectorAll('[data-sc]').forEach(x=>x.setAttribute('aria-pressed',x===b));run()}));
+document.querySelectorAll('[data-ln]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.ln;st.ln[k]=st.ln[k]?0:1;b.setAttribute('aria-pressed',!!st.ln[k]);draw()}));
+$('sf').addEventListener('input',run);$('sf').addEventListener('change',run);$('sf').addEventListener('submit',e=>e.preventDefault());
+svg.addEventListener('pointermove',e=>{const g=svg._g;if(!g)return;const r=svg.getBoundingClientRect();st.hov=Math.max(0,Math.min(g.n-1,Math.floor((e.clientX-r.left-g.P.l)/g.cw)));st.my=e.clientY-r.top;draw()});
+svg.addEventListener('pointerleave',()=>{st.hov=-1;st.my=null;draw()});
+svg.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();st.my=null;st.hov=Math.max(0,Math.min(bars.length-1,(st.hov<0?bars.length-1:st.hov)+(e.key==='ArrowRight'?1:-1)));draw()});
+const chartRO=new ResizeObserver(draw);chartRO.observe(svg);
+run();
+
+/* contenido */
+$('fun').innerHTML=[
+ ['Te descubre','TikTok y Reels','Videos de apertura y "lo que salió del fardo". Objetivo: que te sigan.'],
+ ['Te mira el perfil','Instagram','Historias destacadas: "Cómo comprar", "Medidas", "Envíos", "Opiniones". Fijá 3 posteos con el próximo drop.'],
+ ['Te compra','WhatsApp y drop','Mensaje armado, reserva por 24 h y pago por transferencia o Mercado Pago.'],
+ ['Vuelve','Lista de difusión','Aviso anticipado de drops, tarjeta de fidelidad y pedidos por marca.']].map((s,i)=>`<div><h3><span>Paso ${i+1} · ${s[1]}</span>${s[0]}</h3><p style="margin:0">${s[2]}</p></div>`).join('');
+
+const cal=[
+ ['k','Llega el fardo','Reel: video de la apertura'],['e','Cómo medir','Carrusel: axila a axila, largo y talle US'],['v','Encuesta','Historias: ¿qué marca querés ver?'],['k','Adelanto','Carrusel: 5 prendas del drop'],['k','DROP 20 h','Posteo y vivo de venta'],['k','Venta por kilo','Historias en vivo desde la feria'],['c','Clientas','Repost de fotos con permiso'],
+ ['e','¿Es original?','Reel: cómo reconocer una etiqueta real'],['v','Precio nuevo vs. el tuyo','Reel: comparación lado a lado'],['c','Pedidos por marca','Historias: anotá tu talle'],['k','Adelanto','Carrusel: camperas'],['k','DROP 20 h','Vivo: apertura y venta'],['v','Armando outfits','Reel: 3 looks con 1 jean'],['c','Detrás de escena','Historias: lavado y planchado'],
+ ['k','Segundo fardo','TikTok: "¿valió la pena?"'],['e','Guía de talles','Posteo fijo: tabla US a AR'],['v','Lo más raro del fardo','Reel humor'],['k','Adelanto','Carrusel: deportivo'],['k','DROP 20 h','Posteo y difusión'],['k','Bolsones','Historias: bolsón 10 prendas'],['c','Sorteo','Seguir + etiquetar 2 amigas'],
+ ['e','Cómo cuidar el jean','Reel: lavado y secado'],['v','Antes y después','Reel: prenda arreglada'],['c','Preguntas','Historias: caja de preguntas'],['k','Adelanto','Carrusel: lo mejor del mes'],['k','DROP aniversario','Vivo largo, 1 hora'],['k','Liquidación','Lo que quedó al 50%'],['c','Resumen del mes','Reel: números y gracias'],
+ ['e','Moda circular','Carrusel: por qué comprar usado'],['v','Próximo mes','Historias: votá la temática']];
+$('cal').innerHTML=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].map(d=>`<div class="calh" style="background:none;min-height:0;padding:0">${d}</div>`).join('')+cal.map((c,i)=>`<div class="${c[0]}"><b>Día ${i+1} · ${c[1]}</b>${c[2]}</div>`).join('');
+
+const bank=[
+ ['Apertura y venta',['Abrir el fardo en vivo y vender en el momento','"Lo más caro que salió de un fardo"','Clasificar en cámara rápida: A, B, C y descarte','Ranking de las 10 mejores prendas del fardo','Drop con cuenta regresiva en historias','"Esta campera nueva sale $X, acá $Y"','Mystery box: abrir una frente a cámara','Probador: la misma prenda en 3 cuerpos distintos','Último llamado: "quedan 3 prendas del drop"','Venta por kilo en vivo desde la feria']],
+ ['Educativo',['Cómo reconocer una etiqueta original','Talles de Estados Unidos explicados','Cómo medir una prenda en casa','Qué es un fardo y cómo llega a Argentina','Cómo sacar manchas y olor a guardado','Las décadas por la etiqueta: 80, 90, 2000','Cómo cuidar una campera técnica','Diferencias entre Levi\'s 501, 505 y 550','Por qué la ropa usada es más sustentable','Cuánto ahorrás comprando usado (con números)']],
+ ['Entretenimiento',['"Adiviná el precio" de una prenda','La prenda más rara que salió','Reaccionando a lo que piden en los comentarios','Armar un outfit de $30.000','"POV: abrís un fardo y sale…"','Antes y después de un arreglo','Desafío: 3 looks con 1 sola prenda','Tendencia de audio del momento con prendas','La historia de una prenda vintage','Un día en la vida de una revendedora']],
+ ['Comunidad',['Fotos de clientas (con permiso)','Encuesta: qué marca va al próximo drop','Sorteo para la lista de WhatsApp','Pedidos por marca y talle','Respuestas a preguntas frecuentes','Detrás de escena: lavado y empaque','Colaboración con una tienda o feria de Rosario','Resumen del mes con números reales','Canje: traé ropa y llevate crédito','Agradecimiento por los primeros 1.000 seguidores']]];
+$('bank').innerHTML=bank.map(g=>`<div class="card"><h3>${g[0]}</h3><ul>${g[1].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+$('hooks').innerHTML=['Pagué $700.000 por este fardo. Veamos si valió la pena','Esto salió de un fardo de ropa usada','No vas a creer la marca de esta campera','Cuánto gané con mi primer fardo (números reales)','Esta prenda nueva cuesta 5 veces más','Lo que nadie te dice de los fardos','Abrí un fardo de 45 kg: parte 1','¿Original o réplica? Mirá la etiqueta','Armé un outfit completo por menos de $30.000','La peor prenda que me tocó','Si tenés talle M, mirá esto','Último drop del mes: quedan 3','Así llega la ropa americana a Rosario','El jean que todos buscan salió hoy','POV: encontrás una The North Face en el fardo','3 señales de que un fardo es bueno','Tu placard, pero con marcas, a mitad de precio','Lo que más vendo y lo que nunca se vende','Respondo: ¿la ropa viene lavada?','Este fardo me hizo perder plata (y qué aprendí)'].map(x=>`<li style="margin:.3em 0">${x}</li>`).join('');
+
+$('ads').innerHTML=[
+ ['1. Empezá sin pagar','Las primeras 4 semanas, solo contenido orgánico: así descubrís qué video funciona antes de invertir en él.'],
+ ['2. Promocioná lo que ya funcionó','Pagá para mostrar el reel con más guardados o compartidos. Es más barato que crear un anuncio desde cero.'],
+ ['3. Campaña de mensajes a WhatsApp','Objetivo "mensajes", Rosario y 15 km alrededor, de 18 a 40 años, intereses: ropa vintage, streetwear, marcas deportivas. Unos $10.000 por día durante el drop.'],
+ ['4. Volvé a mostrarte','Remarketing a quienes vieron el 50% de tus videos o te escribieron: anuncio del próximo drop. Suele ser lo que más convierte.'],
+ ['5. Medí el costo por conversación','Gasto ÷ conversaciones iniciadas. Si una de cada 5 conversaciones compra y gastás $3.000 por conversación, cada venta te cuesta $15.000 en publicidad: solo sirve para prendas A.'],
+ ['6. Cortá lo que no rinde','Revisá cada semana. Un anuncio que no bajó de tu costo meta en 3 días se apaga y se prueba otro video.']].map(i=>`<div class="card"><h3>${i[0]}</h3><p>${i[1]}</p></div>`).join('');
+
+$('psy').innerHTML=[
+ ['Precio ancla','Mostrá el precio de la prenda nueva al lado del tuyo. El ahorro se ve sin explicarlo.'],
+ ['Precio que baja','Una prenda que no se vende en 7 días baja 20%, y a los 14 días otro 20%. Anunciarlo genera visitas diarias.'],
+ ['Combos','Tres prendas B por el precio de dos, o bolsón de 10 prendas a precio cerrado. Sube el ticket promedio.'],
+ ['Envío gratis desde un monto','Por ejemplo, desde $60.000. La gente agrega una prenda para llegar.'],
+ ['Terminá en 900','$21.900 en vez de $22.000 para prendas sueltas; números redondos para bolsones y kilo.'],
+ ['Descuento por transferencia','10% menos que con tarjeta. Te ahorra la comisión y cobrás en el momento.']].map(i=>`<div class="card"><h3>${i[0]}</h3><p>${i[1]}</p></div>`).join('');
+
+$('fech').innerHTML=[
+ ['Marzo','Llega el frío y vuelven las clases','Comprá fardos de camperas y buzos en febrero'],
+ ['Mayo','Hot Sale','Drop especial con precios bajos por 3 días'],
+ ['Junio y julio','Pleno invierno y vacaciones','Camperas técnicas y abrigos premium: los precios más altos del año'],
+ ['Octubre','Día de la Madre','Combos de regalo y gift cards'],
+ ['Noviembre','Cyber Monday','Liquidación de invierno y lanzamiento de verano'],
+ ['Diciembre','Fiestas y aguinaldo','Camisas, vestidos y mystery boxes para regalar']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+
+$('kpi').innerHTML=[
+ ['Porcentaje vendible','Prendas para vender ÷ prendas del fardo','80% o más en fardos premium'],
+ ['Venta en 30 días','Vendidas en 30 días ÷ prendas para vender','60% o más'],
+ ['Ticket promedio','Ventas ÷ cantidad de compras','Que suba mes a mes'],
+ ['Costo por conversación','Gasto en anuncios ÷ conversaciones','Menos de 1/5 del precio de una prenda A'],
+ ['Conversaciones que compran','Compras ÷ conversaciones','1 de cada 5 o mejor'],
+ ['Días hasta recuperar el fardo','Desde que llega hasta que las ventas cubren lo pagado','Menos de 21 días'],
+ ['Clientas que vuelven','Compras repetidas ÷ compras totales','30% o más a los 3 meses']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+
+$('tags').innerHTML=['#ropaamericana','#fardosderopa','#ropaamericanarosario','#vintagerosario','#ropademarca','#segundamano','#modacircular','#thriftargentina','#feriaamericana','#rosario','#streetwearargentina','#levis501','#vintagestyle','#ropausada','#outfitrosario','"ropa americana Rosario" en la bio'].map(t=>`<span>${t}</span>`).join('');
+}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const cmp=n=>{const a=Math.abs(n),s=n<0?'−':'';return a>=1e6?s+'$'+(a/1e6).toLocaleString('es-AR',{maximumFractionDigits:a>=1e7?1:2})+' M':a>=1e3?s+'$'+Math.round(a/1e3)+' mil':s+'$'+Math.round(a)};
+const phase=d=>{const m=d/30;return m<3?1:m<12?2:m<24?3:4};
+const pv=i=>Math.max(0,parseFloat($(i).value)||0);
+let P={};
+function proj(){
+ const o={cap:pv('p_cap'),sal:pv('p_sal'),wk:156,re:false,fpmAt:phase};
+ for(const sc of ['pes','rea','opt'])P[sc]=window.fardoSim({...o,sc});
+ const r=P.rea.days,rows=[];
+ for(let y=0;y<3;y++){const a=y?r[y*364-1]:{inc:0,exp:0,ret:0},z=r[y*364+363]||r[r.length-1],g=r.slice(y*364,y*364+364);
+  const ven=z.inc-a.inc,gas=(z.exp-z.ret)-(a.exp-a.ret),gan=ven-gas;
+  rows.push(`<tr><td><b>Año ${y+1}</b></td><td>${g.reduce((s,x)=>s+x.b,0)}</td><td>${Math.round(g.reduce((s,x)=>s+x.v,0)).toLocaleString('es-AR')}</td><td>${cmp(ven)}</td><td>${cmp(gas)}</td><td class="n ${gan>=0?'':'dn'}">${cmp(gan)}</td><td>${cmp(gan/12)}</td><td>${cmp(z.ret-a.ret)}</td></tr>`)}
+ $('ytab').innerHTML=rows.join('');
+ const zf=k=>P[k].days[P[k].days.length-1];
+ $('pnote').textContent=`A los 3 años, ganancia acumulada (incluye lo que te retiraste): pesimista ${cmp(zf('pes').pro)}, realista ${cmp(zf('rea').pro)}, optimista ${cmp(zf('opt').pro)}. En el realista te retiraste ${cmp(zf('rea').ret)} en total.`;
+ pdraw();
+}
+const ps=$('pchart');
+function pdraw(){
+ const W=ps.clientWidth,H=ps.clientHeight;if(!W||!P.rea)return;
+ const L={pes:'#ef5350',rea:'#2b5293',opt:'#26a69a'},pad={l:8,r:70,t:10,b:24};
+ const ser={};for(const k in L)ser[k]=P[k].days.filter((x,i)=>i%30===29).map(x=>x.pro);
+ const rt=P.rea.days.filter((x,i)=>i%30===29).map(x=>x.ret);
+ const all=[...Object.values(ser).flat(),...rt,0];let mn=Math.min(...all),mx=Math.max(...all);const pd=(mx-mn)*.06||1;mn-=pd;mx+=pd;
+ const n=ser.rea.length,x=i=>pad.l+(W-pad.l-pad.r)*i/(n-1),y=v=>pad.t+(mx-v)/(mx-mn)*(H-pad.t-pad.b);
+ let h='';for(let k=0;k<=4;k++){const v=mn+(mx-mn)*k/4;h+=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".12"/><text x="${W-pad.r+6}" y="${y(v)+4}" font-size="12" fill="currentColor" opacity=".7">${cmp(v)}</text>`}
+ h+=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(0)}" y2="${y(0)}" stroke="currentColor" opacity=".5"/>`;
+ [12,24,36].forEach(m=>{const i=m-1;if(i<n)h+=`<line x1="${x(i)}" x2="${x(i)}" y1="${pad.t}" y2="${H-pad.b}" stroke="currentColor" opacity=".15" stroke-dasharray="3 3"/><text x="${x(i)}" y="${H-6}" font-size="12" text-anchor="end" fill="currentColor" opacity=".7">Año ${m/12}</text>`});
+ h+=`<polyline fill="none" stroke="#9aa6bd" stroke-width="2" stroke-dasharray="5 4" points="${rt.map((v,i)=>x(i)+','+y(v)).join(' ')}"/>`;
+ for(const k in L)h+=`<polyline fill="none" stroke="${L[k]}" stroke-width="3" points="${ser[k].map((v,i)=>x(i)+','+y(v)).join(' ')}"/><circle cx="${x(n-1)}" cy="${y(ser[k][n-1])}" r="4" fill="${L[k]}"/>`;
+ ps.setAttribute('viewBox',`0 0 ${W} ${H}`);ps.innerHTML=h;
+}
+const projRO=new ResizeObserver(pdraw);projRO.observe(ps);
+$('pf').addEventListener('input',proj);
+document.getElementById('sf').addEventListener('input',proj);document.getElementById('sf').addEventListener('change',proj);
+proj();
+
+$('road').innerHTML=[
+ ['Meses 1 a 3','Validar','1 fardo por mes. Reinvertís todo. Objetivo: saber tu % vendible real, tu precio promedio y qué categoría rota más. Meta: 1.000 seguidores y 100 personas en la lista de WhatsApp.'],
+ ['Meses 4 a 12','Ordenar y crecer','2 fardos por mes, drop fijo todos los viernes, monotributo al día y primer sueldo chico. Puesto en Tesoro Vintage y ferias. Empezás a vender mini-fardos clasificados a otras revendedoras de Rosario.'],
+ ['Año 2','Marca y canal mayorista','3 fardos por mes. Showroom con turnos o local chico en zona de paso (Pichincha o centro). Envíos a todo el país con tienda online. Acuerdo fijo con un importador para tener precio y prioridad en los mejores fardos.'],
+ ['Año 3','Escalar con lo que funciona','4 o más fardos por mes. Una persona que te ayude a clasificar y fotografiar. Evaluar importar con despachante o asociarte con un importador. Línea premium curada (outdoor, 90s) con precio alto y pop-ups en otras ciudades.']].map(s=>`<div><h3><span>${s[0]}</span>${s[1]}</h3><p style="margin:0">${s[2]}</p></div>`).join('');
+
+$('moat').innerHTML=[
+ ['Curaduría','No vendas "ropa de fardo": vendé "lo mejor de cada fardo, elegido a mano". Eso no se copia comprando un fardo.'],
+ ['Comunidad','La lista de WhatsApp y las clientas que vuelven valen más que cualquier fardo. Cuidalas con aviso anticipado y fidelidad.'],
+ ['Proveedor fijo','Comprarle siempre al mismo importador te da prioridad y mejores fardos. Si sube la competencia, el que tiene mejor stock gana.'],
+ ['Dos negocios en uno','Venta al público y venta a revendedoras. Si un canal se frena, el otro sostiene la caja.'],
+ ['Todo en regla','Factura, monotributo y fardos con certificado. Cuando haya controles (los está habiendo), los informales caen y vos seguís.']].map(i=>`<div class="card"><h3>${i[0]}</h3><p>${i[1]}</p></div>`).join('');
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
