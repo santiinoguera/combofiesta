@@ -4,6 +4,7 @@
    naranja de la marca. Big Shoulders (estadio) + Doto (LED).
    ========================================================= */
 :root {
+  color-scheme: only dark;
   --night: #050d08;
   --night-2: #0a1a10;
   --grass: #0f3d22;

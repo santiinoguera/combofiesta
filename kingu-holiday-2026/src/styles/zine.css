@@ -3,6 +3,7 @@
    ancha + máquina de escribir. Grano, cinta y stickers.
    ========================================================= */
 :root {
+  color-scheme: only dark;
   --ink: #0a0a0a;
   --ink-2: #161514;
   --paper: #efebe3;

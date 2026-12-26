@@ -4,6 +4,7 @@
    Instrument Serif itálica + Inter Tight.
    ========================================================= */
 :root {
+  color-scheme: only light;
   --sand: #f4ecdf;
   --sand-2: #eadfcb;
   --foam: #fffdf8;
